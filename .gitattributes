@@ -1,0 +1,6 @@
+/Stick3D-Pack/99-exports/v5/hybrid/HybridShort-base.mp4 filter=lfs diff=lfs merge=lfs -text
+/Stick3D-Pack/99-exports/v5/hybrid/HybridShort.mp4 filter=lfs diff=lfs merge=lfs -text
+/Stick3D-V5-hybrid-repeat.zip filter=lfs diff=lfs merge=lfs -text
+/Stick3D-V5-hybrid.zip filter=lfs diff=lfs merge=lfs -text
+/Stick3D-V5-release-repeat.zip filter=lfs diff=lfs merge=lfs -text
+/Stick3D-V5-release.zip filter=lfs diff=lfs merge=lfs -text

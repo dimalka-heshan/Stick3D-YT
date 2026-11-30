@@ -1,0 +1,44 @@
+{
+  "composition": "CharacterV5Demo",
+  "scale": 0.5,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "output": "..\\99-exports\\v5\\stills\\f0000.png",
+      "sha256": "e0fe1bc53bf674ea0f6b69adcd5c1833049b380bbfa9f5e19d625fd42ba1086e",
+      "seconds": 0.8787404999999999
+    },
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\stills\\f0030.png",
+      "sha256": "fc3563c7a7f8b327f68873c0dcd16be4352337e1b35de66b68e4662169e32267",
+      "seconds": 1.7283179
+    },
+    {
+      "frame": 90,
+      "output": "..\\99-exports\\v5\\stills\\f0090.png",
+      "sha256": "c97045c5c60254d2c13438f4c94f1bdd2aacb257b27f1cd057b89abb36a93241",
+      "seconds": 1.7046151
+    },
+    {
+      "frame": 150,
+      "output": "..\\99-exports\\v5\\stills\\f0150.png",
+      "sha256": "e69f42b380e3c21f057738a2cebfb22bff75efcefd0cf391ec9308af89e35de2",
+      "seconds": 1.5231195000000006
+    },
+    {
+      "frame": 210,
+      "output": "..\\99-exports\\v5\\stills\\f0210.png",
+      "sha256": "d00d06195c9f1086aafaf953912266bafd7ae0d97604257b593bd11740561774",
+      "seconds": 1.6785666000000001
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

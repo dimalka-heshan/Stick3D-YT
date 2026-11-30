@@ -1,0 +1,563 @@
+{
+  "version": 1,
+  "id": "MysteryV5",
+  "title": "The Light in the Archive",
+  "context": "A detective spots a moving light between archive pillars. A wary approach gives way to relief when the camera reveals a student returning a folio.",
+  "duration": 30,
+  "fps": 30,
+  "quality": "cinema",
+  "captions": false,
+  "actors": [
+    {
+      "id": "detective",
+      "profile": "detective",
+      "position": [
+        -0.55,
+        0.025,
+        -1
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "travel": [
+        {
+          "start": 0,
+          "end": 5,
+          "gait": "walk",
+          "speed": 0.3,
+          "turn": 0
+        }
+      ],
+      "gestures": [
+        {
+          "start": 0,
+          "end": 6,
+          "id": "looking",
+          "intensity": 0.3
+        },
+        {
+          "start": 7,
+          "end": 12,
+          "id": "fear",
+          "intensity": 0.4
+        },
+        {
+          "start": 12,
+          "end": 16,
+          "id": "thinking",
+          "intensity": 0.4
+        },
+        {
+          "start": 18,
+          "end": 22,
+          "id": "reaction",
+          "intensity": 0.4
+        },
+        {
+          "start": 23,
+          "end": 30,
+          "id": "happiness",
+          "intensity": 0.45
+        }
+      ],
+      "reaches": []
+    },
+    {
+      "id": "visitor",
+      "profile": "student",
+      "position": [
+        2.15,
+        0.025,
+        -3
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "travel": [
+        {
+          "start": 15,
+          "end": 21,
+          "gait": "walk",
+          "speed": 0.4,
+          "turn": 0
+        }
+      ],
+      "gestures": [
+        {
+          "start": 22,
+          "end": 27,
+          "id": "waving",
+          "intensity": 0.45
+        }
+      ],
+      "reaches": [
+        {
+          "start": 0,
+          "end": 30,
+          "side": "L",
+          "space": "actor",
+          "keys": [
+            {
+              "time": 0,
+              "value": [
+                0.4,
+                1.24,
+                0.4
+              ]
+            },
+            {
+              "time": 30,
+              "value": [
+                0.4,
+                1.24,
+                0.4
+              ]
+            }
+          ],
+          "ramp": 0.8
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "light",
+      "asset": "lantern",
+      "position": [
+        0,
+        -0.07,
+        0.05
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.6,
+      "anchor": "grip",
+      "orientation": "upright",
+      "heldBy": {
+        "actor": "visitor",
+        "socket": "handL"
+      },
+      "ownership": [],
+      "solid": false,
+      "materials": {
+        "glow": {
+          "color": "#ffd18b",
+          "emission": 1.2
+        }
+      },
+      "practical": {
+        "color": "#ffd18b",
+        "intensity": 0.65,
+        "offset": [
+          0,
+          -0.3,
+          0
+        ]
+      }
+    },
+    {
+      "id": "parcel",
+      "asset": "folio",
+      "position": [
+        0,
+        -0.1,
+        0.04
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.65,
+      "anchor": "grip",
+      "orientation": "socket",
+      "heldBy": {
+        "actor": "visitor",
+        "socket": "handR"
+      },
+      "ownership": [],
+      "solid": false
+    },
+    {
+      "id": "box",
+      "asset": "crate",
+      "position": [
+        1.2,
+        0.025,
+        -1.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "anchor": "base",
+      "orientation": "socket",
+      "ownership": [],
+      "supportY": 0.025,
+      "solid": true
+    },
+    {
+      "id": "stack",
+      "asset": "crate",
+      "position": [
+        1.2,
+        0.92,
+        -1.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "anchor": "base",
+      "orientation": "socket",
+      "ownership": [],
+      "supportObject": "box",
+      "solid": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "archive",
+      "start": 0,
+      "end": 30,
+      "objective": "Resolve the apparently unexplained light by showing its ordinary owner.",
+      "environment": "underground",
+      "lighting": "night",
+      "actors": [
+        "detective",
+        "visitor"
+      ],
+      "objects": [
+        "light",
+        "parcel",
+        "box",
+        "stack"
+      ],
+      "lightAdjustment": {
+        "keyOffset": [
+          -3,
+          2,
+          5
+        ],
+        "fillIntensity": 1.25,
+        "ambient": 1.1,
+        "exposure": 0.05
+      },
+      "obstacles": [],
+      "effects": [
+        {
+          "kind": "motes",
+          "start": 0,
+          "duration": 30,
+          "origin": [
+            0,
+            0,
+            -5
+          ],
+          "extent": [
+            5,
+            4,
+            8
+          ],
+          "count": 70,
+          "strength": 0.35,
+          "seed": 19,
+          "wind": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "concepts": [],
+      "shots": [
+        {
+          "id": "entry",
+          "start": 0,
+          "end": 5,
+          "intent": "suspense",
+          "motivation": "Follow the detective into a deep archive.",
+          "subject": {
+            "actor": "detective",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "detective",
+              "point": "head"
+            },
+            {
+              "actor": "detective",
+              "point": "root"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.15,
+                "pitch": 0.06,
+                "distance": 10.4,
+                "fov": 39
+              },
+              {
+                "time": 5,
+                "yaw": -0.1,
+                "distance": 9.7
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "unexplained",
+          "start": 5,
+          "end": 10,
+          "intent": "detail",
+          "motivation": "Isolate the lantern before its carrier is revealed.",
+          "subject": {
+            "object": "light",
+            "offset": [
+              0,
+              -0.32,
+              0
+            ]
+          },
+          "protect": [
+            {
+              "object": "light",
+              "offset": [
+                0,
+                -0.32,
+                0
+              ]
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.18,
+                "distance": 1.9,
+                "fov": 30
+              },
+              {
+                "time": 5,
+                "yaw": -0.12,
+                "distance": 1.8
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "fear",
+          "start": 10,
+          "end": 15,
+          "intent": "reaction",
+          "motivation": "The detective considers the unexplained light.",
+          "subject": {
+            "position": [
+              -0.55,
+              2.65,
+              0.29
+            ]
+          },
+          "protect": [
+            {
+              "actor": "detective",
+              "point": "head"
+            },
+            {
+              "position": [
+                -0.55,
+                2.2,
+                0.29
+              ]
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.14,
+                "distance": 6,
+                "fov": 36
+              },
+              {
+                "time": 5,
+                "yaw": 0.2,
+                "distance": 5.7
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "ordinary-owner",
+          "start": 15,
+          "end": 21,
+          "intent": "reveal",
+          "motivation": "Pull back as a student emerges with lantern and folio.",
+          "subject": {
+            "position": [
+              0.8,
+              1.6,
+              -0.6
+            ]
+          },
+          "protect": [
+            {
+              "actor": "detective",
+              "point": "head"
+            },
+            {
+              "actor": "visitor",
+              "point": "head"
+            },
+            {
+              "object": "light"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.04,
+                "distance": 12.8,
+                "fov": 44
+              },
+              {
+                "time": 6,
+                "yaw": 0.06,
+                "pitch": 0.12,
+                "distance": 13.8
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "greeting",
+          "start": 21,
+          "end": 26,
+          "intent": "action",
+          "motivation": "A friendly wave explains the visitor; the detective relaxes.",
+          "subject": {
+            "position": [
+              0.75,
+              1.65,
+              -0.2
+            ]
+          },
+          "protect": [
+            {
+              "actor": "detective",
+              "point": "head"
+            },
+            {
+              "actor": "visitor",
+              "point": "head"
+            },
+            {
+              "actor": "visitor",
+              "point": "root"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.04,
+                "distance": 13.1,
+                "fov": 44
+              },
+              {
+                "time": 5,
+                "yaw": 0.1,
+                "distance": 12.6
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "resolution",
+          "start": 26,
+          "end": 30,
+          "intent": "reveal",
+          "motivation": "Hold the resolved geography: both people, the books and the light.",
+          "subject": {
+            "position": [
+              0.75,
+              1.6,
+              -0.2
+            ]
+          },
+          "protect": [
+            {
+              "actor": "detective",
+              "point": "head"
+            },
+            {
+              "actor": "detective",
+              "point": "root"
+            },
+            {
+              "actor": "visitor",
+              "point": "head"
+            },
+            {
+              "actor": "visitor",
+              "point": "root"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.1,
+                "distance": 13.2,
+                "fov": 44
+              },
+              {
+                "time": 4,
+                "yaw": 0.03,
+                "pitch": 0.14,
+                "distance": 14.1
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        }
+      ]
+    }
+  ],
+  "continuity": {
+    "maxRootSpeed": 8,
+    "maxPropSpeed": 10
+  }
+}

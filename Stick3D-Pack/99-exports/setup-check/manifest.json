@@ -1,0 +1,20 @@
+{
+  "composition": "Main",
+  "scale": 0.5,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 20,
+      "output": "..\\99-exports\\setup-check\\f0020.png",
+      "sha256": "bce7c60e815cb27c9314837f0dde78e9690da0860b58f15be9de87d199658ee4",
+      "seconds": 1.2960371999999998
+    }
+  ],
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+}

@@ -1,0 +1,32 @@
+{
+  "composition": "CinematicV5Showcase60",
+  "scale": 0.4,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 288,
+      "output": "..\\99-exports\\v5\\phase4\\software60\\f0288.png",
+      "sha256": "ddf253e210a98c05066d94f8b83db4e460a406a30a108375589088e9330f257f",
+      "seconds": 5.9337725
+    },
+    {
+      "frame": 822,
+      "output": "..\\99-exports\\v5\\phase4\\software60\\f0822.png",
+      "sha256": "cf15a8e8d4f15e4b3363a401a03ab048c5507dcac2f5ee023ce85479bc5edb07",
+      "seconds": 23.323924899999998
+    },
+    {
+      "frame": 288,
+      "output": "..\\99-exports\\v5\\phase4\\software60\\f0288.png",
+      "sha256": "ddf253e210a98c05066d94f8b83db4e460a406a30a108375589088e9330f257f",
+      "seconds": 18.240755999999998
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 60
+}

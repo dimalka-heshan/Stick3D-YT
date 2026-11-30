@@ -1,0 +1,4 @@
+# Existing Python versions validated by the hybrid tests and real English alignment.
+pocketsphinx==5.1.1
+numpy==2.5.5
+Pillow==13.0.0

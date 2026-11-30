@@ -1,0 +1,20 @@
+{
+  "composition": "CharacterV5Demo",
+  "scale": 0.5,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\phase2\\regression\\f0030.png",
+      "sha256": "fc3563c7a7f8b327f68873c0dcd16be4352337e1b35de66b68e4662169e32267",
+      "seconds": 0.8780600999999997
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

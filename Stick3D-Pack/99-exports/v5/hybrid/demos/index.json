@@ -1,0 +1,63 @@
+[
+  {
+    "file": "Rainforest.mp4",
+    "source": "../HybridShort.mp4",
+    "range": [
+      0,
+      179
+    ],
+    "frames": 180,
+    "seconds": 6,
+    "method": "Exact-time excerpt with CRF18 encoding; same shared production architecture"
+  },
+  {
+    "file": "HistoricalCity.mp4",
+    "source": "../HybridShort.mp4",
+    "range": [
+      180,
+      359
+    ],
+    "frames": 180,
+    "seconds": 6,
+    "method": "Exact-time excerpt with CRF18 encoding; same shared production architecture"
+  },
+  {
+    "file": "NeonCity.mp4",
+    "source": "../HybridShort.mp4",
+    "range": [
+      360,
+      539
+    ],
+    "frames": 180,
+    "seconds": 6,
+    "method": "Exact-time excerpt with CRF18 encoding; same shared production architecture"
+  },
+  {
+    "file": "Interior.mp4",
+    "source": "../HybridShort.mp4",
+    "range": [
+      540,
+      719
+    ],
+    "frames": 180,
+    "seconds": 6,
+    "method": "Exact-time excerpt with CRF18 encoding; same shared production architecture"
+  },
+  {
+    "file": "Storm.mp4",
+    "source": "../HybridShort.mp4",
+    "range": [
+      720,
+      899
+    ],
+    "frames": 180,
+    "seconds": 6,
+    "method": "Exact-time excerpt with CRF18 encoding; same shared production architecture"
+  },
+  {
+    "file": "../HybridMotion.mp4",
+    "frames": 1560,
+    "seconds": 52,
+    "capability": "Natural animation,13motion/contact studies"
+  }
+]

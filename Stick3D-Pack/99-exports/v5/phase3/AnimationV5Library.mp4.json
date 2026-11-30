@@ -1,0 +1,13 @@
+{
+  "output": "C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\99-exports\\v5\\phase3\\AnimationV5Library.mp4",
+  "frames": 1650,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "method": "Two original ranges plus corrected celebration frames 1380-1469; H.264 CRF18 re-encode.",
+  "parts": [
+    "patch-celebration.mp4"
+  ],
+  "muted": true,
+  "verifiedDecodedFrames": 1650
+}

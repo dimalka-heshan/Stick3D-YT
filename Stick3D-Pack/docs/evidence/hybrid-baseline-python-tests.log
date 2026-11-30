@@ -1,0 +1,25 @@
+test_duplicate_id_rejected_without_replacing_original (test_hybrid_assets.AssetTests.test_duplicate_id_rejected_without_replacing_original) ... ok
+test_extension_must_match_file_content (test_hybrid_assets.AssetTests.test_extension_must_match_file_content) ... ok
+test_glb_bad_buffer_view_rejected (test_hybrid_assets.AssetTests.test_glb_bad_buffer_view_rejected) ... ok
+test_glb_embedded_buffers_accepted_and_external_uris_rejected (test_hybrid_assets.AssetTests.test_glb_embedded_buffers_accepted_and_external_uris_rejected) ... ok
+test_glb_truncated_chunk_rejected (test_hybrid_assets.AssetTests.test_glb_truncated_chunk_rejected) ... ok
+test_invalid_normalization_and_unknown_channels_rejected (test_hybrid_assets.AssetTests.test_invalid_normalization_and_unknown_channels_rejected) ... ok
+test_missing_commercial_permission_fails_before_cache_mutation (test_hybrid_assets.AssetTests.test_missing_commercial_permission_fails_before_cache_mutation) ... ok
+test_register_copies_to_content_addressed_cache_and_records_integrity (test_hybrid_assets.AssetTests.test_register_copies_to_content_addressed_cache_and_records_integrity) ... ok
+test_registry_traversal_rejected_even_when_hash_matches (test_hybrid_assets.AssetTests.test_registry_traversal_rejected_even_when_hash_matches) ... ok
+test_same_content_is_deduplicated_across_records_and_reported (test_hybrid_assets.AssetTests.test_same_content_is_deduplicated_across_records_and_reported) ... ok
+test_search_filters_registered_metadata_offline (test_hybrid_assets.AssetTests.test_search_filters_registered_metadata_offline) ... ok
+test_tampered_file_fails_validation (test_hybrid_assets.AssetTests.test_tampered_file_fails_validation) ... ok
+test_archive_excludes_runtime_and_verifies_source_hashes (test_package_v5.PackageTests.test_archive_excludes_runtime_and_verifies_source_hashes) ... ok
+test_actual_decode_and_sheet_paths_ignore_untrusted_story_identifiers (test_verify_v5_production.InspectionTests.test_actual_decode_and_sheet_paths_ignore_untrusted_story_identifiers) ... ok
+test_dark_and_clipped_images_are_measured_without_claiming_semantic_quality (test_verify_v5_production.InspectionTests.test_dark_and_clipped_images_are_measured_without_claiming_semantic_quality) ... ok
+test_full_decode_count_and_fps_cannot_be_substituted_by_container_duration (test_verify_v5_production.InspectionTests.test_full_decode_count_and_fps_cannot_be_substituted_by_container_duration) ... ok
+test_alignment_uses_distinct_writable_temporary_paths (test_voice_portability.VoicePortabilityTests.test_alignment_uses_distinct_writable_temporary_paths) ... ok
+test_conversion_failure_cleans_temporary_audio (test_voice_portability.VoicePortabilityTests.test_conversion_failure_cleans_temporary_audio) ... ok
+test_preparation_keeps_same_python_dependency_context (test_voice_portability.VoicePortabilityTests.test_preparation_keeps_same_python_dependency_context) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 5.981s
+
+OK
+{"frames": 30, "fps": 30, "seconds": 1, "audio_streams": 0, "samples": 6, "warnings": 0, "output": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpjhs5npln\\qa"}

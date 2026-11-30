@@ -1,0 +1,13 @@
+engine/node_modules/
+engine/.test-build/
+engine/build/
+*.log
+!docs/evidence/*.log
+**/__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+engine/.production-build/

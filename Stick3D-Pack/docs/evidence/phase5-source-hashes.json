@@ -1,0 +1,37 @@
+[
+  {
+    "path": "engine/src/v5/sceneSpec.ts",
+    "bytes": 12186,
+    "sha256": "C8F2430FB1BB2C2F3E45D5FED428BD92F51CDA143B52E97C9597E009F13EAC9F"
+  },
+  {
+    "path": "engine/src/v5/director.ts",
+    "bytes": 11620,
+    "sha256": "B5A34C5D48F7E6857DB02F342628114A8CB5C885E098CA752C37D82EA99DB63D"
+  },
+  {
+    "path": "engine/src/v5/sceneValidation.ts",
+    "bytes": 9376,
+    "sha256": "99492143BCAFAC72EE2D4DF4AFF8353EB8EFECF090BF82918BCAE412A73E0CA4"
+  },
+  {
+    "path": "engine/src/v5/DirectedProduction.tsx",
+    "bytes": 4372,
+    "sha256": "2A7B24ABFBD996014FD44C462462CEA01BB85BE7CE73137F5026EA2A0EBBAFE7"
+  },
+  {
+    "path": "engine/src/v5/ConceptVisuals.tsx",
+    "bytes": 2480,
+    "sha256": "5EEAACB1A8BF569FDFD9689967BBC97E8285A499B3C72D7BE455BEDD39FED324"
+  },
+  {
+    "path": "engine/src/v5/concepts.ts",
+    "bytes": 445,
+    "sha256": "F1984A09BD59B126CC9902BA95566CA216C26DAB6119231FF931226E83274BF3"
+  },
+  {
+    "path": "engine/src/v5/productions.ts",
+    "bytes": 12733,
+    "sha256": "0CC3F86329CC6C0B160FBA27C35AECEFBE125BAB54DA9A694F3966DD6218D8A6"
+  }
+]

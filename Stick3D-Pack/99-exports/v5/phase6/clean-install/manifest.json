@@ -1,0 +1,21 @@
+{
+  "composition": "ReleaseV5Standard",
+  "scale": 0.25,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    },
+    "browserExecutable": "C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\engine\\node_modules\\.remotion\\chrome-headless-shell\\win64\\chrome-headless-shell-win64\\chrome-headless-shell.exe"
+  },
+  "frames": [
+    {
+      "frame": 30,
+      "output": "C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\99-exports\\v5\\phase6\\clean-install\\f0030.png",
+      "sha256": "c784caffae8546a4146dbc018dea47f174c9a60d84dfb2dd9c431edb232aba0a",
+      "seconds": 7.1339054
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

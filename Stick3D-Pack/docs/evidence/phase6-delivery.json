@@ -1,0 +1,236 @@
+{
+  "date": "2026-11-28",
+  "films": [
+    {
+      "path": "99-exports/v5/phase6/ReleaseV5Standard.mp4",
+      "sha256": "701deb4edb6f216b859e43a126c44e527623225a094eb998e28df2df9021a285",
+      "bytes": 1033340,
+      "metadata": {
+        "frames": 120,
+        "fps": 30,
+        "seconds": 4,
+        "audio_streams": 1
+      },
+      "warnings": 0,
+      "decodedAllFrames": true,
+      "visualReview": "ordered strip inspected; synthetic technical fixture"
+    },
+    {
+      "path": "99-exports/v5/phase6/ReleaseV5Preview.mp4",
+      "sha256": "a1eb52607e71884b785613fa73a32e27f7cc6dd704b8ce78fd431140bbb0bac0",
+      "bytes": 606692,
+      "metadata": {
+        "frames": 120,
+        "fps": 30,
+        "seconds": 4,
+        "audio_streams": 1
+      },
+      "warnings": 0,
+      "decodedAllFrames": true,
+      "visualReview": "ordered strip inspected; synthetic technical fixture"
+    },
+    {
+      "path": "99-exports/v5/phase6/ReleaseV5Cinematic.mp4",
+      "sha256": "213af60d203178a2e33ddba572c13db1b9605363a9b9a48553ea1dde9a203dc1",
+      "bytes": 981582,
+      "metadata": {
+        "frames": 120,
+        "fps": 30,
+        "seconds": 4,
+        "audio_streams": 1
+      },
+      "warnings": 0,
+      "decodedAllFrames": true,
+      "visualReview": "ordered strip inspected; synthetic technical fixture"
+    }
+  ],
+  "sources": [
+    {
+      "path": "engine/src/v5/acting.ts",
+      "sha256": "da49af6a21c509e536505d205a7fc49a4ac2b7afcf25a2cf8e191779c69f6c4c"
+    },
+    {
+      "path": "engine/src/v5/animation.ts",
+      "sha256": "b04809cee9aa0f01848dc8200eb429a37efd95b5cf3ea9e55cff6ae3782b0b0f"
+    },
+    {
+      "path": "engine/src/v5/assetCatalog.ts",
+      "sha256": "0af8e69946858f34175a91d6c48af7a5322adac73c9b622754028e8c28e53205"
+    },
+    {
+      "path": "engine/src/v5/Assets.tsx",
+      "sha256": "c0c95d818bd7777b40884f08e17bd372e72f8316f2e06cce9aad8a193eda547e"
+    },
+    {
+      "path": "engine/src/v5/camera.ts",
+      "sha256": "b0d6d2463893ac52632f66f8965132cc3da4ba80174cf6cc36885d4fc669ebf9"
+    },
+    {
+      "path": "engine/src/v5/Character.tsx",
+      "sha256": "43f6a1d401844f8273ee42e24f93258e6b8010852367aeaa27cd42f453f17dd6"
+    },
+    {
+      "path": "engine/src/v5/characterPresets.ts",
+      "sha256": "e683433537f8727825373784be033423209e5021863db21fa1df7be4964d59db"
+    },
+    {
+      "path": "engine/src/v5/CinemaPost.tsx",
+      "sha256": "889aba0a53ae0d7063f1994abe8a96d85d4188f634579fef4d6d84b76e9ca34c"
+    },
+    {
+      "path": "engine/src/v5/cinematicEffects.ts",
+      "sha256": "4869e7c112341a4075bdf77b24abee97c6062a53af0f2e8d4644070c9132bc50"
+    },
+    {
+      "path": "engine/src/v5/cinematicLight.ts",
+      "sha256": "a68543a9731fff9eafe2b9d4fc47be8c797342a1cbc8cbf7b81ab341653f7121"
+    },
+    {
+      "path": "engine/src/v5/CinematicLights.tsx",
+      "sha256": "cbc45150c416c17d4640601c7284755148a3a2d2c50586a9916217f180ef0b99"
+    },
+    {
+      "path": "engine/src/v5/CinematicScene.tsx",
+      "sha256": "7cf81b525953134aea772535349a87e1f77efc3805a854d5548d984d286c0091"
+    },
+    {
+      "path": "engine/src/v5/cinematicTimeline.ts",
+      "sha256": "a04ef32e8818ed21b993b32dd8bc45d234b4ced02b249fa08174c95c8bad1eaf"
+    },
+    {
+      "path": "engine/src/v5/composition.ts",
+      "sha256": "0d4863d7cba1f4dd917ad9e8e537aa0abc1a63c4dac27a779c30270975c41d0c"
+    },
+    {
+      "path": "engine/src/v5/concepts.ts",
+      "sha256": "f1984a09bd59b126cc9902ba95566ca216c26dab6119231ff931226e83274bf3"
+    },
+    {
+      "path": "engine/src/v5/ConceptVisuals.tsx",
+      "sha256": "5eeaacb1a8bf569fdfd9689967bbc97e8285a499b3c72d7be455bedd39fed324"
+    },
+    {
+      "path": "engine/src/v5/DirectedProduction.tsx",
+      "sha256": "1eaceebf26f2a87641925175c7cf6934ba31f279fcc104fae187492fd857a93f"
+    },
+    {
+      "path": "engine/src/v5/director.ts",
+      "sha256": "801b4dd3e6c8ae775294d75fd84ddd9cb61caf184df8cfe0ec1122efc11f3c83"
+    },
+    {
+      "path": "engine/src/v5/Environment.tsx",
+      "sha256": "4cb8431e3360ad8e85e5407519976771539b1318c9f0fa8a81fe2941250217f1"
+    },
+    {
+      "path": "engine/src/v5/EnvironmentalEffects.tsx",
+      "sha256": "14599fd02c2f5a35025ad8997b4da5efd847c9476ae03b38f7d8a94ee8d4b45e"
+    },
+    {
+      "path": "engine/src/v5/environments.ts",
+      "sha256": "4aaa040683563ada2d32d96780a06be6ad2acf72f2e3033fdf097e466517f4b3"
+    },
+    {
+      "path": "engine/src/v5/ik.ts",
+      "sha256": "c1df0a30df94aa07b768b083cff7255b6360da78b44714d18b4a3468df62de36"
+    },
+    {
+      "path": "engine/src/v5/interactions.ts",
+      "sha256": "38b81825e9187b7701b2ea784e3109189494ee3a1d78ec5b4426ce87c5aa4581"
+    },
+    {
+      "path": "engine/src/v5/legIK.ts",
+      "sha256": "b6c5d5072c3aa2a6c9a0e7580b1434607db20299856542491f19ba7e0ca1777c"
+    },
+    {
+      "path": "engine/src/v5/locomotion.ts",
+      "sha256": "0773335b370d7843cf02acb86aba36e2650754ce6bc5a4bf33291869656fec4c"
+    },
+    {
+      "path": "engine/src/v5/materials.tsx",
+      "sha256": "c5952622312c6aa335f7ee0436a6f3bbc3175c59a565c97a873a78be0a6ae334"
+    },
+    {
+      "path": "engine/src/v5/media.ts",
+      "sha256": "e39c7cec37975976a96a898853f36afc107faa4bb739411fe536fe119a25d743"
+    },
+    {
+      "path": "engine/src/v5/motionCore.ts",
+      "sha256": "d4465d80356d8adbc2d047a66dead78f58b7d47d7bf122cb69c6d96bbfa83108"
+    },
+    {
+      "path": "engine/src/v5/motionDiagnostics.ts",
+      "sha256": "2ee918020f1b2e9a1a79663d3f675f1d9b200ebbe6807d4de3f4de8cb1dc0905"
+    },
+    {
+      "path": "engine/src/v5/motions.ts",
+      "sha256": "b981e3c37e3ec0c8899f717640ff4df1c2b3f67fcd46d5d9b622a7d749d012c7"
+    },
+    {
+      "path": "engine/src/v5/motionTimeline.ts",
+      "sha256": "f1b57bfcd768e758c19e8db1944d3e6f3a698d4a93e0a6e48fec00e3072bb25f"
+    },
+    {
+      "path": "engine/src/v5/PremiumCharacter.tsx",
+      "sha256": "a3ddb21e4af9562063e1ef78e1f3fd13023467b7ed717ce4f46809a99835fb5b"
+    },
+    {
+      "path": "engine/src/v5/ProductionMedia.tsx",
+      "sha256": "c7d69dbc7be31a4ab1835b4c1f5080a903b6077d0612d585abc20c50aed35804"
+    },
+    {
+      "path": "engine/src/v5/productions.ts",
+      "sha256": "0cc3f86329cc6c0b160fba27c35aecefbe125bab54da9a694f3966dd6218d8a6"
+    },
+    {
+      "path": "engine/src/v5/releaseProduction.ts",
+      "sha256": "a8e43d7a3fbbfed97ff9936b23689e9d5df9b6b8fd6a5c481db4944c44bd51c3"
+    },
+    {
+      "path": "engine/src/v5/rig.ts",
+      "sha256": "00489122a89aa30dcc6fef2058673d1244b2e1a51a57c2307480eb9bf870eb98"
+    },
+    {
+      "path": "engine/src/v5/scene.tsx",
+      "sha256": "f971a6cd4156473a1757f1b83e3ae33a7efe652ee6cb392477c1ce051b481889"
+    },
+    {
+      "path": "engine/src/v5/sceneSpec.ts",
+      "sha256": "d1482a998eea0b047f75040abfbc508c665c76aae54c1ad6ef4b4010e2f55092"
+    },
+    {
+      "path": "engine/src/v5/sceneValidation.ts",
+      "sha256": "95f2e6cb116c597812a61da7a940adda64d53dabff1078cd02d9d84b8279b945"
+    },
+    {
+      "path": "engine/src/v5/stairs.ts",
+      "sha256": "49e4425a4398d277ea8d4c7065db86da9ad96d2b06a5793b230c70baa51d1681"
+    },
+    {
+      "path": "engine/src/v5/surfaceDefs.ts",
+      "sha256": "acac872de0dc36a27e958bbb423f59a16d1aa51cef2e69b3c904fece8139f3f3"
+    },
+    {
+      "path": "engine/src/v5/surfaces.tsx",
+      "sha256": "930ed35301496935f59edcf2f1de56477f06abff26687e81d103133fc2eb5d4a"
+    },
+    {
+      "path": "engine/src/v5/themes.ts",
+      "sha256": "83e9311ae3f870a6e3bacde25ec7c907f0d0f6caaaf952deabdb0372fce0b4ca"
+    },
+    {
+      "path": "engine/src/v5/torso.ts",
+      "sha256": "0c959b86d6710036c947dcec81a40c9c5b52c81dc1e0d9c81f668a2de08668cb"
+    }
+  ],
+  "nodeTests": 65,
+  "pythonTests": 4,
+  "typecheck": "passed",
+  "review": "V5_RELEASE.md",
+  "benchmark": "phase6-benchmark.json",
+  "sync": "phase6-sync-final.log",
+  "limits": [
+    "Linux/cloud unverified",
+    "No new real narration alignment",
+    "Long-session GPU memory not certified"
+  ]
+}

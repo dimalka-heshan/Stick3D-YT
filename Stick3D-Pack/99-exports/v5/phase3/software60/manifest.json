@@ -1,0 +1,32 @@
+{
+  "composition": "AnimationV5Showcase60",
+  "scale": 0.5,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 60,
+      "output": "..\\99-exports\\v5\\phase3\\software60\\f0060.png",
+      "sha256": "504cf6e39344e0f9a599f16f8c7e162d907a2ef4709765e17258f8799b4d7196",
+      "seconds": 1.2905134999999996
+    },
+    {
+      "frame": 3108,
+      "output": "..\\99-exports\\v5\\phase3\\software60\\f3108.png",
+      "sha256": "c5a2ab79896b67929fb3fe0811117f9433bcc044ec08ef2db98d9496bee81375",
+      "seconds": 5.173006700000001
+    },
+    {
+      "frame": 60,
+      "output": "..\\99-exports\\v5\\phase3\\software60\\f0060.png",
+      "sha256": "504cf6e39344e0f9a599f16f8c7e162d907a2ef4709765e17258f8799b4d7196",
+      "seconds": 4.8992608
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 60
+}

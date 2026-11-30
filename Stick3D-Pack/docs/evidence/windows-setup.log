@@ -1,0 +1,52 @@
+v26.5.0
+
+added 204 packages in 17s
+npm warn allow-scripts 1 package has install scripts not yet covered by allowScripts:
+npm warn allow-scripts   esbuild@0.24.0 (postinstall: node install.js)
+npm warn allow-scripts
+npm warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow.
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Getting Headless Shell - 9.5 Mb/85.2 Mb
+Getting Headless Shell - 19.1 Mb/85.2 Mb
+Getting Headless Shell - 28.6 Mb/85.2 Mb
+Getting Headless Shell - 38.2 Mb/85.2 Mb
+Getting Headless Shell - 47.7 Mb/85.2 Mb
+Getting Headless Shell - 57.3 Mb/85.2 Mb
+Getting Headless Shell - 66.8 Mb/85.2 Mb
+Getting Headless Shell - 76.4 Mb/85.2 Mb
+Got Headless Shell
+Repairing incomplete Chromium extraction from the existing downloaded ZIP.
+
+> engine@1.0.0 typecheck
+> tsc --noEmit
+
+
+> engine@1.0.0 test
+> tsc -p tsconfig.test.json && node --test tests/*.test.cjs
+
+✔ video preflight exposes missing required audio instead of entering a stalled render (7.8013ms)
+✔ archived V4 production and all reusable components remain byte-identical (3.6588ms)
+✔ portable renderer validates backend and explicit browser failures (2.7068ms)
+✔ hierarchy has one root and every joint connects to an earlier parent (1.1662ms)
+✔ neutral sole is grounded and head top matches configured height (1.2072ms)
+✔ FK inherits parent rotation without stretching a single bone (1.0393ms)
+✔ world transform and socket inherit translation, yaw and uniform scale exactly once (0.612ms)
+✔ socket offsets rotate with wrist and reject missing sockets (0.4408ms)
+✔ constraints prevent elbow hyperextension and invalid input fails explicitly (0.8162ms)
+✔ two bone IK reaches targets and preserves lengths at singular/unreachable targets (0.513ms)
+✔ arm IK operates under a rotated torso and reports constrained residual (1.0027ms)
+✔ pose blending has exact endpoints without mutating presets (0.4315ms)
+✔ timeline is random-access deterministic and equivalent at 30/60 fps (1.1801ms)
+✔ demo transitions keep feet grounded and hands continuous, including entering/leaving IK (41.9139ms)
+✔ single torso skin follows instance transform and can seek back without cumulative deformation (9.0097ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 196.5603
+Render options: {"chromiumOptions":{"gl":"swangle"}}
+{"frame":20,"output":"..\\99-exports\\setup-check\\f0020.png","sha256":"bce7c60e815cb27c9314837f0dde78e9690da0860b58f15be9de87d199658ee4","seconds":1.2960371999999998}
+V5 graphics setup verified with swangle. This script does not install the optional voice pipeline.

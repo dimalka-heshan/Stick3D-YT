@@ -1,0 +1,44 @@
+{
+  "composition": "NvidiaV4",
+  "scale": 0.4,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 45,
+      "output": "..\\99-exports\\compatibility\\v4\\f0045.png",
+      "sha256": "fe6067d380d6c81c77ec2284bf581d402af2f5f195e92cf0a5605cb2a6905dc2",
+      "seconds": 7.3062012
+    },
+    {
+      "frame": 210,
+      "output": "..\\99-exports\\compatibility\\v4\\f0210.png",
+      "sha256": "22a6e978b5a80a2c8e81858aefead6035574fea221f8fed121f5dc74c9bd11c8",
+      "seconds": 8.158237300000001
+    },
+    {
+      "frame": 330,
+      "output": "..\\99-exports\\compatibility\\v4\\f0330.png",
+      "sha256": "ddd065fd20b1e12f7a4eb88b47154d54f0d837f2438dd52decff84f4c3cf5935",
+      "seconds": 8.233376099999997
+    },
+    {
+      "frame": 480,
+      "output": "..\\99-exports\\compatibility\\v4\\f0480.png",
+      "sha256": "623392739db5253b3f04cade19bc6301deeb477d1453a2d52e6ffd4a10cbf6e6",
+      "seconds": 8.628789000000001
+    },
+    {
+      "frame": 630,
+      "output": "..\\99-exports\\compatibility\\v4\\f0630.png",
+      "sha256": "06f77cd0f1d8e2367e703b912f8592f8aa6e74cf9e31ad9e636710d8ddc02209",
+      "seconds": 10.161588499999999
+    }
+  ],
+  "width": 720,
+  "height": 1280,
+  "fps": 30
+}

@@ -1,0 +1,18 @@
+{
+  "id": "HybridShort60",
+  "output": "../99-exports/v5/hybrid/HybridShort60-sample.mp4",
+  "width": 1080,
+  "height": 1920,
+  "scale": 1,
+  "fps": 60,
+  "frames": 12,
+  "concurrency": 2,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "muted": true,
+  "audioPipeline": "remotion",
+  "elapsedSeconds": 11.9648802
+}

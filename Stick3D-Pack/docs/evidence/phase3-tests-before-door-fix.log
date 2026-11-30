@@ -1,0 +1,72 @@
+
+> engine@1.0.0 test
+> tsc -p tsconfig.test.json && node --test tests/*.test.cjs
+
+✔ video preflight exposes missing required audio instead of entering a stalled render (24.1643ms)
+✔ archived V4 production and all reusable components remain byte-identical (14.4397ms)
+✔ portable renderer validates backend and explicit browser failures (10.9468ms)
+✔ motion core crosses the quaternion wrap by the short arc (13.2446ms)
+✔ masked layers preserve legs, add reference deltas and reject ambiguous ownership (32.4409ms)
+✔ curves and timed transitions have exact endpoints and reject invalid keys (1.1324ms)
+✔ leg IK places a flat sole under a rotated pelvis without changing lengths (28.8754ms)
+✔ locomotion locks stance feet in world space for every cast and gait (6458.9633ms)
+✔ locomotion root speed, stops, malformed plans and random seeking are explicit (8.1622ms)
+✔ idle, crouch, seated transition and jump keep contact and have continuous motion (1590.7195ms)
+✔ acting is masked, deterministic and includes all requested gestures (7.176ms)
+✔ attachment ownership changes preserve world transforms under yaw and scale (5.1289ms)
+✔ interaction grips stay coincident and unreachable reaches report residuals (2016.0235ms)
+✔ anomaly checks catch limit, slide, ground, velocity, displacement and attachment faults (7.451ms)
+✔ gait stance contacts and start-stop boundaries pass temporal diagnostics (324.1317ms)
+✔ crawl and authored ladder traversal do not penetrate ground or slide support feet (682.7545ms)
+✔ authored stairs respect tread contacts both uphill and downhill (865.8073ms)
+✔ motion tracks blend root, poses and contacts at deterministic state boundaries (16.1175ms)
+✔ head-only acting preserves gait arms and bounded easing never produces negative weights (11.4932ms)
+✔ interaction samples expose constrained wrist orientation and world-space pair feet (7.3528ms)
+✖ door contact is on the projecting handle outside the leaf surface (13.0822ms)
+✔ asset grip alignment keeps the named handle at the requested pose after rotation and scaling (4.4183ms)
+✔ colored glass stays transparent while paint overrides preserve opaque surfaces (0.7367ms)
+✔ age and build presets ground their neutral ankles against a shared floor (5.1985ms)
+✔ authored sets use existing assets, themes and declared material slots (2.0303ms)
+✔ hierarchy has one root and every joint connects to an earlier parent (4.9407ms)
+✔ neutral sole is grounded and head top matches configured height (3.8477ms)
+✔ FK inherits parent rotation without stretching a single bone (4.1906ms)
+✔ world transform and socket inherit translation, yaw and uniform scale exactly once (2.1019ms)
+✔ socket offsets rotate with wrist and reject missing sockets (1.3461ms)
+✔ constraints prevent elbow hyperextension and invalid input fails explicitly (2.3039ms)
+✔ two bone IK reaches targets and preserves lengths at singular/unreachable targets (1.4308ms)
+✔ arm IK operates under a rotated torso and reports constrained residual (2.8283ms)
+✔ pose blending has exact endpoints without mutating presets (1.4301ms)
+✔ timeline is random-access deterministic and equivalent at 30/60 fps (4.3334ms)
+✔ demo transitions keep feet grounded and hands continuous, including entering/leaving IK (177.8619ms)
+✔ single torso skin follows instance transform and can seek back without cumulative deformation (42.6001ms)
+ℹ tests 37
+ℹ suites 0
+ℹ pass 36
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12520.3738
+
+✖ failing tests:
+
+test at tests\motion.test.cjs:179:1
+✖ door contact is on the projecting handle outside the leaf surface (13.0822ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(new Vector3(...sample.handContacts[0].target).distanceTo(new Vector3(...target))<1e-8)
+  
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\motion.test.cjs:182:9)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

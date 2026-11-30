@@ -1,0 +1,7 @@
+{"id":"AnimationV5Showcase","output":"../99-exports/v5/phase3/patch-sit.mp4","frameRange":[600,719],"concurrency":1,"chromiumOptions":{"gl":"angle"}}
+{"renderedFrames":0,"encodedFrames":0,"elapsedSeconds":3}
+{"renderedFrames":30,"encodedFrames":0,"elapsedSeconds":8}
+{"renderedFrames":60,"encodedFrames":0,"elapsedSeconds":13}
+{"renderedFrames":90,"encodedFrames":4,"elapsedSeconds":18}
+{"renderedFrames":120,"encodedFrames":28,"elapsedSeconds":23}
+{"id":"AnimationV5Showcase","output":"../99-exports/v5/phase3/patch-sit.mp4","width":1080,"height":1920,"fps":30,"frames":120,"concurrency":1,"options":{"chromiumOptions":{"gl":"angle"}},"muted":true,"elapsedSeconds":23.8747264}

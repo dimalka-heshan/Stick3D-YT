@@ -1,0 +1,146 @@
+import type {ProductionInput} from './sceneSpec';
+
+const body=(actor:string)=>({actor,point:'body' as const});
+const head=(actor:string)=>({actor,point:'head' as const});
+const root=(actor:string)=>({actor,point:'root' as const});
+const position=(x:number,y:number,z:number)=>({position:[x,y,z] as [number,number,number]});
+
+/** Original stories are data. Their renderer, contacts, cinematography and checks are shared. */
+export const PRODUCTIONS={
+  ScienceV5:{
+    version:1,id:'ScienceV5',title:'A Bridge for the Current',duration:30,fps:30,
+    context:'An engineer shows a student that a lamp needs a complete circuit. Close, open, then restore the bridge.',
+    actors:[
+      {id:'engineer',profile:'engineer',position:[0,.025,-1.188],travel:[{start:0,end:4,gait:'walk',speed:.36}],
+        gestures:[{id:'looking',start:0,end:4,intensity:.3},{id:'explaining',start:25,end:30,intensity:.45}],
+        reaches:[{side:'L',start:5,end:25,concept:'experiment',ramp:.8}]},
+      {id:'student',profile:'student',position:[-1.65,.025,.05],yaw:.2,
+        gestures:[{id:'thinking',start:1,end:7,intensity:.4},{id:'happiness',start:11,end:15,intensity:.5},
+          {id:'confusion',start:18,end:21,intensity:.45},{id:'celebrating',start:25,end:30,intensity:.35}]},
+    ],
+    objects:[{id:'notes',asset:'folio',position:[-.07,-.08,.02],anchor:'grip',scale:.55,heldBy:{actor:'student',socket:'handL'}}],
+    scenes:[{id:'experiment',start:0,end:30,objective:'Show that an interrupted conducting path stops the current.',
+      environment:'laboratory',lighting:'laboratory',actors:['engineer','student'],objects:['notes'],
+      concepts:[{id:'experiment',kind:'circuit',position:[1.3,.025,-.55],switch:[
+        {time:0,value:0},{time:8,value:0},{time:10,value:1},{time:16,value:1},
+        {time:18,value:0},{time:20,value:0},{time:22,value:1},{time:30,value:1}]}],
+      shots:[
+        {id:'arrival',start:0,end:5,intent:'establish',motivation:'Locate teacher, learner and apparatus together.',
+          subject:position(.2,1.65,.1),protect:[head('engineer'),root('engineer'),head('student'),root('student'),position(1.85,2.9,.25)],
+          camera:{keys:[{time:0,distance:13,pitch:.12,yaw:.08,fov:44},{time:5,distance:12,pitch:.08,yaw:.03}]}},
+        {id:'bridge',start:5,end:10,intent:'action',motivation:'See the hand close the copper bridge.',
+          subject:position(.65,1.8,.25),protect:[head('engineer'),position(1.85,2.9,.25),position(.5,1.65,.4)],
+          camera:{keys:[{time:0,distance:10.2,yaw:-.12,fov:40},{time:5,distance:9.4,yaw:-.08}]}},
+        {id:'current',start:10,end:15,intent:'detail',motivation:'Follow charge markers around the complete loop to the glowing bulb.',
+          subject:position(.65,2,-.15),protect:[head('engineer'),position(.28,1.25,-.55),position(2.32,2.9,-.55)],
+          camera:{keys:[{time:0,distance:9.6,fov:39,yaw:.04},{time:5,distance:9.3,yaw:.12}]}},
+        {id:'interruption',start:15,end:20,intent:'action',motivation:'Opening the same switch extinguishes the lamp.',
+          subject:position(.6,1.95,.25),protect:[head('engineer'),position(1.95,2.9,.25),position(.1,1.25,.25)],
+          camera:{keys:[{time:0,distance:9.8,fov:40,yaw:-.17},{time:5,distance:9.4,yaw:-.10}]}},
+        {id:'restoration',start:20,end:25,intent:'detail',motivation:'Repeat the controlled change; the bulb lights again.',
+          subject:position(.65,2,-.15),protect:[head('engineer'),position(.28,1.25,-.55),position(2.32,2.9,-.55)],
+          camera:{keys:[{time:0,distance:9.5,fov:40,yaw:.1},{time:5,distance:9.8,yaw:.04}]}},
+        {id:'understanding',start:25,end:30,intent:'reveal',motivation:'The student celebrates a repeatable result.',
+          subject:position(.1,1.7,.1),protect:[head('engineer'),root('engineer'),head('student'),root('student'),position(1.95,2.9,.25)],
+          camera:{keys:[{time:0,distance:12.4,fov:44,yaw:.02},{time:5,distance:13.1,yaw:.12}]}},
+      ]}],
+  },
+  HistoryV5:{
+    version:1,id:'HistoryV5',title:'The Last Beacon',duration:30,fps:30,
+    context:'A fictional ancient watchkeeper carries a lantern to a courtyard beacon. A second keeper repeats the signal before darkness closes in.',
+    actors:[
+      {id:'keeper',profile:'curator',position:[0,.025,-1.485],travel:[{start:0,end:4,gait:'walk',speed:.45}],
+        gestures:[{id:'looking',start:4,end:8,intensity:.45},{id:'waving',start:21,end:26,intensity:.45}],
+        reaches:[{side:'R',start:0,end:30,ramp:.9,keys:[
+          {time:0,value:[-.5,1.45,.4]},{time:6,value:[-.5,1.45,.4]},
+          {time:8,value:[-.6,2.30,.35]},{time:9,value:[-.6,2.30,.35]},
+          {time:12,value:[-.68,1.69,.42]},{time:15,value:[-.68,1.69,.42]},
+          {time:18,value:[-.5,1.45,.35]},{time:30,value:[-.5,1.45,.35]}]}]},
+      {id:'apprentice',profile:'student',appearance:{period:'historical',body:'#3b7379'},position:[1.30,.025,-3.3],
+        travel:[{start:5,end:9,gait:'walk',speed:.39}],
+        gestures:[{id:'listening',start:9,end:15,intensity:.3},{id:'waving',start:23,end:29,intensity:.5}],
+        reaches:[{side:'L',start:0,end:30,ramp:.9,keys:[{time:0,value:[.4,1.25,.3]},
+          {time:15,value:[.4,1.25,.3]},{time:18,value:[.45,1.35,.43]},{time:21,value:[.45,1.35,.43]},
+          {time:23,value:[.4,1.25,.3]},{time:30,value:[.4,1.25,.3]}]}]},
+    ],
+    objects:[
+      {id:'torch',asset:'lantern',materials:{glow:{color:'#ffd18b',emission:1.2}},orientation:'upright',anchor:'grip',position:[0,-.08,.04],scale:.68,heldBy:{actor:'keeper',socket:'handR'},practical:{color:'#ffbe71',intensity:1.4}},
+      {id:'reply',asset:'lantern',materials:{glow:{color:'#ffd18b',emission:1.2}},orientation:'upright',anchor:'grip',position:[0,-.06,.04],scale:.55,heldBy:{actor:'apprentice',socket:'handL'},practical:{color:'#ffbe71',intensity:1.1}},
+      {id:'beacon',asset:'amphora',position:[-.7,.025,.45],scale:1.05,supportY:.025},
+      {id:'far-beacon',asset:'amphora',position:[1.76,.025,-1.55],scale:.7,supportY:.025},
+    ],
+    scenes:[{id:'courtyard',start:0,end:30,objective:'Show the first flame cause a second signal across the courtyard.',
+      environment:'palace',lighting:'sunset',lightingTo:'night',actors:['keeper','apprentice'],objects:['torch','reply','beacon','far-beacon'],
+      effects:[{kind:'dust',start:0,duration:30,count:50,origin:[0,0,-3],extent:[9,4,9],strength:.25},
+        {kind:'fire',start:12,duration:18,count:90,origin:[-.7,1.20,.45],extent:[.7,1,.7],strength:.85},
+        {kind:'smoke',start:13,duration:17,count:32,origin:[-.7,1.4,.45],extent:[1,1.7,1],strength:.3,wind:[.18,0,0]},
+        {kind:'fire',start:19,duration:11,count:60,origin:[1.76,.80,-1.55],extent:[.6,.8,.6],strength:.85}],
+      shots:[
+        {id:'watch',start:0,end:5,intent:'establish',motivation:'Establish two watchkeepers and two unlit beacons.',
+          subject:position(.4,1.6,-.5),protect:[head('keeper'),root('keeper'),head('apprentice')],
+          camera:{keys:[{time:0,distance:13.8,pitch:.19,yaw:-.13,fov:44},{time:5,distance:12.2,yaw:-.05,pitch:.1}]}},
+        {id:'signal',start:5,end:10,intent:'action',motivation:'A raised lantern calls the distant keeper to attention.',
+          subject:body('keeper'),protect:[head('keeper'),{object:'torch'}],
+          camera:{keys:[{time:0,distance:10.2,yaw:.18,pitch:-.04,fov:40},{time:5,distance:9.2,yaw:.26}]}},
+        {id:'ignition',start:10,end:15,intent:'detail',motivation:'The carried flame reaches the first beacon.',
+          subject:position(-.5,1.55,.45),protect:[{object:'torch'},position(-1.2,.1,.45),position(-.7,2.1,.45)],
+          camera:{keys:[{time:0,distance:8.0,fov:38,yaw:.23},{time:5,distance:7.4,yaw:.12}]}},
+        {id:'relay',start:15,end:20,intent:'reveal',motivation:'Reveal the apprentice repeating the signal with the same lantern.',
+          subject:position(.65,1.6,-.6),protect:[head('apprentice'),{object:'reply'},position(-.7,2.1,.45)],
+          camera:{keys:[{time:0,distance:12,fov:42,yaw:-.05},{time:5,distance:11.3,yaw:-.14}]}},
+        {id:'answer',start:20,end:25,intent:'reaction',motivation:'Both flames hold while the keepers acknowledge each other.',
+          subject:position(.6,1.55,-.4),protect:[head('keeper'),head('apprentice'),position(-.7,2.1,.45),position(1.76,1.7,-1.55)],
+          camera:{keys:[{time:0,distance:12.1,fov:42,yaw:-.1},{time:5,distance:12.7,yaw:.02}]}},
+        {id:'safe-night',start:25,end:30,intent:'reveal',motivation:'Two warm signals remain visible as night settles.',
+          subject:position(.5,1.5,-.3),protect:[head('keeper'),root('keeper'),head('apprentice'),position(1.76,1.7,-1.55)],
+          camera:{keys:[{time:0,distance:13.2,fov:44,yaw:.02,pitch:.15},{time:5,distance:14,pitch:.22,yaw:.1}]}},
+      ]}],
+  },
+  MysteryV5:{
+    version:1,id:'MysteryV5',title:'The Light in the Archive',duration:30,fps:30,
+    context:'A detective spots a moving light between archive pillars. A wary approach gives way to relief when the camera reveals a student returning a folio.',
+    actors:[
+      {id:'detective',profile:'detective',position:[-.55,.025,-1],travel:[{start:0,end:5,gait:'walk',speed:.30}],
+        gestures:[{id:'looking',start:0,end:6,intensity:.3},{id:'fear',start:7,end:12,intensity:.4},
+          {id:'thinking',start:12,end:16,intensity:.4},{id:'reaction',start:18,end:22,intensity:.4},
+          {id:'happiness',start:23,end:30,intensity:.45}]},
+      {id:'visitor',profile:'student',position:[2.15,.025,-3.0],travel:[{start:15,end:21,gait:'walk',speed:.40}],
+        gestures:[{id:'waving',start:22,end:27,intensity:.45}],
+        reaches:[{side:'L',start:0,end:30,ramp:.8,keys:[{time:0,value:[.4,1.24,.4]},{time:30,value:[.4,1.24,.4]}]}]},
+    ],
+    objects:[
+      {id:'light',asset:'lantern',materials:{glow:{color:'#ffd18b',emission:1.2}},orientation:'upright',anchor:'grip',position:[0,-.07,.05],scale:.6,heldBy:{actor:'visitor',socket:'handL'},practical:{color:'#ffd18b',intensity:.65}},
+      {id:'parcel',asset:'folio',anchor:'grip',position:[0,-.1,.04],scale:.65,heldBy:{actor:'visitor',socket:'handR'}},
+      {id:'box',asset:'crate',position:[1.2,.025,-1.8],supportY:.025,solid:true},
+      {id:'stack',asset:'crate',position:[1.2,.920,-1.8],supportObject:'box',solid:true},
+    ],
+    scenes:[{id:'archive',start:0,end:30,objective:'Resolve the apparently unexplained light by showing its ordinary owner.',
+      environment:'underground',lighting:'night',lightAdjustment:{keyOffset:[-3,2,5],fillIntensity:1.25,ambient:1.1,exposure:.05},actors:['detective','visitor'],objects:['light','parcel','box','stack'],
+      effects:[{kind:'motes',start:0,duration:30,count:70,origin:[0,0,-5],extent:[5,4,8],strength:.35}],
+      shots:[
+        {id:'entry',start:0,end:5,intent:'suspense',motivation:'Follow the detective into a deep archive.',
+          subject:body('detective'),protect:[head('detective'),root('detective')],
+          camera:{keys:[{time:0,distance:10.4,fov:39,yaw:-.15,pitch:.06},{time:5,distance:9.7,yaw:-.1}]}},
+        {id:'unexplained',start:5,end:10,intent:'detail',motivation:'Isolate the lantern before its carrier is revealed.',
+          subject:{object:'light',offset:[0,-.32,0]},protect:[{object:'light',offset:[0,-.32,0]}],
+          camera:{keys:[{time:0,distance:1.9,fov:30,yaw:-.18},{time:5,distance:1.8,yaw:-.12}]}},
+        {id:'fear',start:10,end:15,intent:'reaction',motivation:'The detective considers the unexplained light.',
+          subject:position(-.55,2.65,.29),protect:[head('detective'),position(-.55,2.2,.29)],
+          camera:{keys:[{time:0,distance:6.0,fov:36,yaw:.14},{time:5,distance:5.7,yaw:.20}]}},
+        {id:'ordinary-owner',start:15,end:21,intent:'reveal',motivation:'Pull back as a student emerges with lantern and folio.',
+          subject:position(.8,1.6,-.6),protect:[head('detective'),head('visitor'),{object:'light'}],
+          camera:{keys:[{time:0,distance:12.8,fov:44,yaw:-.04},{time:6,distance:13.8,yaw:.06,pitch:.12}]}},
+        {id:'greeting',start:21,end:26,intent:'action',motivation:'A friendly wave explains the visitor; the detective relaxes.',
+          subject:position(.75,1.65,-.2),protect:[head('detective'),head('visitor'),root('visitor')],
+          camera:{keys:[{time:0,distance:13.1,fov:44,yaw:.04},{time:5,distance:12.6,yaw:.10}]}},
+        {id:'resolution',start:26,end:30,intent:'reveal',motivation:'Hold the resolved geography: both people, the books and the light.',
+          subject:position(.75,1.6,-.2),protect:[head('detective'),root('detective'),head('visitor'),root('visitor')],
+          camera:{keys:[{time:0,distance:13.2,fov:44,yaw:.10},{time:4,distance:14.1,yaw:.03,pitch:.14}]}},
+      ]}],
+  },
+} satisfies Record<string,ProductionInput>;
+export type ProductionId=keyof typeof PRODUCTIONS;
+
+
+
+

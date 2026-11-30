@@ -1,0 +1,16 @@
+{
+  "id": "CharacterV5Demo",
+  "output": "../99-exports/v5/CharacterV5Demo.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 240,
+  "concurrency": 2,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    }
+  },
+  "elapsedSeconds": 442.64418900000004,
+  "postprocess": "Removed Remotion-generated silent AAC by lossless video stream copy; demo intentionally has no soundtrack."
+}

@@ -1,0 +1,38 @@
+{
+  "composition": "PremiumV5Showcase",
+  "scale": 0.4,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\phase2\\software\\f0030.png",
+      "sha256": "2e24a1b7ab98a6e0f9a7fd0acf5e130d9e077b78bf83b2c914204c65305c7c53",
+      "seconds": 4.733262899999999
+    },
+    {
+      "frame": 150,
+      "output": "..\\99-exports\\v5\\phase2\\software\\f0150.png",
+      "sha256": "812fe4bcd6f26984370ec4eaf8f06fda421c902efebfc2424c2a00ca4ab1f36d",
+      "seconds": 8.649951899999998
+    },
+    {
+      "frame": 570,
+      "output": "..\\99-exports\\v5\\phase2\\software\\f0570.png",
+      "sha256": "c17bed4b9556036ad38fc3c4c552bd199b93b0e54cdc2846d4b172e9c1e3a653",
+      "seconds": 8.668940200000002
+    },
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\phase2\\software\\f0030.png",
+      "sha256": "2e24a1b7ab98a6e0f9a7fd0acf5e130d9e077b78bf83b2c914204c65305c7c53",
+      "seconds": 7.452906599999999
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

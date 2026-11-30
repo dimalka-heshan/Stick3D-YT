@@ -1,0 +1,16 @@
+{
+  "output": "C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\99-exports\\v5\\phase3\\AnimationV5Showcase.mp4",
+  "frames": 1560,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "method": "Exact frame trims plus four corrected 120-frame shots; H.264 CRF18 re-encode.",
+  "parts": [
+    "patch-walk.mp4",
+    "patch-sprint.mp4",
+    "patch-sit.mp4",
+    "patch-door.mp4"
+  ],
+  "muted": true,
+  "verifiedDecodedFrames": 1560
+}

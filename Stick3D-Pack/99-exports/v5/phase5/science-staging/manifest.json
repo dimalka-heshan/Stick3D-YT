@@ -1,0 +1,50 @@
+{
+  "composition": "ScienceV5",
+  "scale": 0.45,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\phase5\\science-staging\\f0030.png",
+      "sha256": "341ce90d457418dde3d5ddf6ab54f3d524444bfb38162472815760a9dbef23a2",
+      "seconds": 1.2754127
+    },
+    {
+      "frame": 225,
+      "output": "..\\99-exports\\v5\\phase5\\science-staging\\f0225.png",
+      "sha256": "3fc9a9ab277a6a94e221ea37625349863ffa72348a0fd5645abf7bdb0745d4c0",
+      "seconds": 0.8178371999999999
+    },
+    {
+      "frame": 330,
+      "output": "..\\99-exports\\v5\\phase5\\science-staging\\f0330.png",
+      "sha256": "3bdb03fbec7b3a05d08a958d21db62b609cce1fff12789f432951c0e604b0434",
+      "seconds": 1.3084109000000008
+    },
+    {
+      "frame": 510,
+      "output": "..\\99-exports\\v5\\phase5\\science-staging\\f0510.png",
+      "sha256": "f2e8990bb026358ae6869f1f3803321e4e02cc222e45e3f48fd8740b033673d6",
+      "seconds": 0.7739748999999992
+    },
+    {
+      "frame": 660,
+      "output": "..\\99-exports\\v5\\phase5\\science-staging\\f0660.png",
+      "sha256": "e4777c4018d017ca85ab206f4bc72d69d98af2db4155a29d249addbb76f5c197",
+      "seconds": 0.8218777000000009
+    },
+    {
+      "frame": 810,
+      "output": "..\\99-exports\\v5\\phase5\\science-staging\\f0810.png",
+      "sha256": "d8fe6e183d9108e07a75a5bf44881ae30b4723d473929ca92158b80d3ef0ad43",
+      "seconds": 0.8427588999999989
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

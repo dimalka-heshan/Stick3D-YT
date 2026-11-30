@@ -1,0 +1,159 @@
+
+> engine@1.0.0 test
+> tsc -p tsconfig.test.json && node --test tests/*.test.cjs
+
+✔ video preflight exposes missing required audio instead of entering a stalled render (10.1563ms)
+✔ portrait framing places the subject on the selected third (52.7318ms)
+✔ shot evaluation is seekable and avoids a supplied view blocker (1.7485ms)
+✔ weather is frame deterministic and impacts stop at their lifetime (2.5886ms)
+✔ transition endpoints preserve the outgoing and incoming scenes exactly (2.298ms)
+✔ visibility planning chooses one clear heading for a complete take (11.6739ms)
+✔ POV framing preserves the authored eye position and composition flags caption overlap (1.4738ms)
+✔ every particle recipe is bounded and electrical arcs meet authored endpoints (15.0304ms)
+✔ lighting transitions preserve preset endpoints and blend working lights (2.3914ms)
+✔ archived V4 production and all reusable components remain byte-identical (3.8397ms)
+✔ portable renderer validates backend and explicit browser failures (4.1357ms)
+✔ three story productions pass full-frame preflight and preserve their specifications (12221.6672ms)
+✔ circuit current requires a closed contact and the rendered handle matches the contact target (0.4036ms)
+✔ scene parsing reports paths for missing assets, unknown fields and nonfinite coordinates (1.0465ms)
+✔ scene validation rejects gaps, duplicate identities, unresolved references and overlapping ownership (1.0966ms)
+✔ director preserves world state across cuts and equivalent fps seeks (286.8499ms)
+✔ attachment release preserves the world transform and does not follow the former owner (289.8798ms)
+✔ preflight exposes impossible contacts, camera crop, collisions and floating props (308.5269ms)
+✔ automatic framing uses one reported correction for the entire shot without mutating authored cameras (267.8183ms)
+✔ preflight rejects a hand grabbing a distant prop even when attachment matrices stay continuous (568.9066ms)
+✔ ingestion rejects inherited asset sockets and ambiguous time-zero ownership (0.8545ms)
+✔ concept identities cannot silently bind a reach to another scene (0.369ms)
+✔ outgoing shot tracking continues during overlap and its obstruction remains checked (271.8932ms)
+✔ geometrically invalid camera targets produce a frame-indexed preflight report (273.9084ms)
+✔ motion core crosses the quaternion wrap by the short arc (5.6113ms)
+✔ masked layers preserve legs, add reference deltas and reject ambiguous ownership (11.904ms)
+✔ curves and timed transitions have exact endpoints and reject invalid keys (0.3834ms)
+✔ leg IK places a flat sole under a rotated pelvis without changing lengths (8.1008ms)
+✔ locomotion locks stance feet in world space for every cast and gait (2643.2469ms)
+✔ locomotion root speed, stops, malformed plans and random seeking are explicit (4.4516ms)
+✔ idle, crouch, seated transition and jump keep contact and have continuous motion (770.8024ms)
+✔ acting is masked, deterministic and includes all requested gestures (3.7996ms)
+✔ attachment ownership changes preserve world transforms under yaw and scale (2.5621ms)
+✔ interaction grips stay coincident and unreachable reaches report residuals (993.4945ms)
+✔ anomaly checks catch limit, slide, ground, velocity, displacement and attachment faults (3.459ms)
+✔ gait stance contacts and start-stop boundaries pass temporal diagnostics (168.2057ms)
+✔ crawl and authored ladder traversal do not penetrate ground or slide support feet (365.2531ms)
+✔ authored stairs respect tread contacts both uphill and downhill (410.5206ms)
+✔ motion tracks blend root, poses and contacts at deterministic state boundaries (8.2665ms)
+✔ head-only acting preserves gait arms and bounded easing never produces negative weights (6.3739ms)
+✔ interaction samples expose constrained wrist orientation and world-space pair feet (3.2813ms)
+✔ door contact is on the projecting handle outside the leaf surface (1.0706ms)
+✔ door reach and release keep the wrist behind the leaf including partial contact (184.2375ms)
+✔ pair interactions remain finite across the complete contact and release sequence (1985.3938ms)
+✔ asset grip alignment keeps the named handle at the requested pose after rotation and scaling (1.6253ms)
+✔ colored glass stays transparent while paint overrides preserve opaque surfaces (0.265ms)
+✔ age and build presets ground their neutral ankles against a shared floor (1.6286ms)
+✔ authored sets use existing assets, themes and declared material slots (0.5557ms)
+✖ seeded terrain is reproducible, varies by seed, and has indexed upward normals (2.3462ms)
+✖ scatter respects path corridors, density, sampled height, and minimum spacing (0.6036ms)
+✖ wind and waves are finite pure frame-derived samples, including seeks (0.4182ms)
+✖ invalid procedural inputs fail before allocating or producing NaNs (0.4027ms)
+✔ explicit required audio is checked even without a legacy manifest (4.3848ms)
+✔ release quality names retain legacy budgets (36.5977ms)
+✔ auto-frame invalid cameras and misspelled material slots cannot bypass diagnostics (3515.6254ms)
+✔ caption groups use output fps, respect gaps and never show future words (2.2649ms)
+✔ media ingestion rejects unsafe audio paths, missing captions and invalid word times (4.2517ms)
+✔ hierarchy has one root and every joint connects to an earlier parent (1.2825ms)
+✔ neutral sole is grounded and head top matches configured height (1.3179ms)
+✔ FK inherits parent rotation without stretching a single bone (2.0689ms)
+✔ world transform and socket inherit translation, yaw and uniform scale exactly once (1.1691ms)
+✔ socket offsets rotate with wrist and reject missing sockets (0.8853ms)
+✔ constraints prevent elbow hyperextension and invalid input fails explicitly (1.2204ms)
+✔ two bone IK reaches targets and preserves lengths at singular/unreachable targets (0.4992ms)
+✔ arm IK operates under a rotated torso and reports constrained residual (0.9436ms)
+✔ pose blending has exact endpoints without mutating presets (0.4567ms)
+✔ timeline is random-access deterministic and equivalent at 30/60 fps (1.2579ms)
+✔ demo transitions keep feet grounded and hands continuous, including entering/leaving IK (47.3211ms)
+✔ single torso skin follows instance transform and can seek back without cumulative deformation (9.8623ms)
+ℹ tests 69
+ℹ suites 0
+ℹ pass 65
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14627.1037
+
+✖ failing tests:
+
+test at tests\procedural.test.cjs:5:1
+✖ seeded terrain is reproducible, varies by seed, and has indexed upward normals (2.3462ms)
+  Error: Cannot find module '../.test-build/procedural.js'
+  Require stack:
+  - C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\procedural.test.cjs
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1569:15)
+      at wrapResolveFilename (node:internal/modules/cjs/loader:1123:27)
+      at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1147:10)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1174:12)
+      at Module._load (node:internal/modules/cjs/loader:1346:5)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+      at Module.require (node:internal/modules/cjs/loader:1679:12)
+      at require (node:internal/modules/helpers:196:16)
+      at api (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\procedural.test.cjs:3:19)
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\procedural.test.cjs:6:45) {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: [ 'C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\engine\\tests\\procedural.test.cjs' ]
+  }
+
+test at tests\procedural.test.cjs:25:1
+✖ scatter respects path corridors, density, sampled height, and minimum spacing (0.6036ms)
+  Error: Cannot find module '../.test-build/procedural.js'
+  Require stack:
+  - C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\procedural.test.cjs
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1569:15)
+      at wrapResolveFilename (node:internal/modules/cjs/loader:1123:27)
+      at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1147:10)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1174:12)
+      at Module._load (node:internal/modules/cjs/loader:1346:5)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+      at Module.require (node:internal/modules/cjs/loader:1679:12)
+      at require (node:internal/modules/helpers:196:16)
+      at api (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\procedural.test.cjs:3:19)
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\procedural.test.cjs:26:25) {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: [ 'C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\engine\\tests\\procedural.test.cjs' ]
+  }
+
+test at tests\procedural.test.cjs:45:1
+✖ wind and waves are finite pure frame-derived samples, including seeks (0.4182ms)
+  Error: Cannot find module '../.test-build/procedural.js'
+  Require stack:
+  - C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\procedural.test.cjs
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1569:15)
+      at wrapResolveFilename (node:internal/modules/cjs/loader:1123:27)
+      at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1147:10)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1174:12)
+      at Module._load (node:internal/modules/cjs/loader:1346:5)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+      at Module.require (node:internal/modules/cjs/loader:1679:12)
+      at require (node:internal/modules/helpers:196:16)
+      at api (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\procedural.test.cjs:3:19)
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\procedural.test.cjs:46:25) {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: [ 'C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\engine\\tests\\procedural.test.cjs' ]
+  }
+
+test at tests\procedural.test.cjs:61:1
+✖ invalid procedural inputs fail before allocating or producing NaNs (0.4027ms)
+  Error: Cannot find module '../.test-build/procedural.js'
+  Require stack:
+  - C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\procedural.test.cjs
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1569:15)
+      at wrapResolveFilename (node:internal/modules/cjs/loader:1123:27)
+      at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1147:10)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1174:12)
+      at Module._load (node:internal/modules/cjs/loader:1346:5)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+      at Module.require (node:internal/modules/cjs/loader:1679:12)
+      at require (node:internal/modules/helpers:196:16)
+      at api (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\procedural.test.cjs:3:19)
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\procedural.test.cjs:62:55) {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: [ 'C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\engine\\tests\\procedural.test.cjs' ]
+  }

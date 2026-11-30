@@ -1,0 +1,4 @@
+Render options: {"chromiumOptions":{"gl":"angle"}}
+{"frame":45,"output":"..\\99-exports\\v5\\hybrid\\baseline-v4\\f0045.png","sha256":"69f4f6fe2073159df727b3ef529174bbc05ce1a0195e383975c63b24bc8ae9f2","seconds":1.3782857999999996}
+{"frame":210,"output":"..\\99-exports\\v5\\hybrid\\baseline-v4\\f0210.png","sha256":"577be58a85f84fc860062ac7c389fdb9eee86cf7bea8d346d0b5e9e96e8dd5bc","seconds":0.8558449}
+{"frame":480,"output":"..\\99-exports\\v5\\hybrid\\baseline-v4\\f0480.png","sha256":"387b46fb466b10cde6868f60bbc20fa54c37c7783aa8f66eb642d50532207653","seconds":0.9572650999999996}

@@ -1,0 +1,521 @@
+{
+  "version": 1,
+  "id": "ScienceV5",
+  "title": "A Bridge for the Current",
+  "context": "An engineer shows a student that a lamp needs a complete circuit. Close, open, then restore the bridge.",
+  "duration": 30,
+  "fps": 30,
+  "quality": "cinema",
+  "captions": false,
+  "actors": [
+    {
+      "id": "engineer",
+      "profile": "engineer",
+      "position": [
+        0,
+        0.025,
+        -1.188
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "travel": [
+        {
+          "start": 0,
+          "end": 4,
+          "gait": "walk",
+          "speed": 0.36,
+          "turn": 0
+        }
+      ],
+      "gestures": [
+        {
+          "start": 0,
+          "end": 4,
+          "id": "looking",
+          "intensity": 0.3
+        },
+        {
+          "start": 25,
+          "end": 30,
+          "id": "explaining",
+          "intensity": 0.45
+        }
+      ],
+      "reaches": [
+        {
+          "start": 5,
+          "end": 25,
+          "side": "L",
+          "space": "actor",
+          "concept": "experiment",
+          "ramp": 0.8
+        }
+      ]
+    },
+    {
+      "id": "student",
+      "profile": "student",
+      "position": [
+        -1.65,
+        0.025,
+        0.05
+      ],
+      "yaw": 0.2,
+      "scale": 1,
+      "travel": [],
+      "gestures": [
+        {
+          "start": 1,
+          "end": 7,
+          "id": "thinking",
+          "intensity": 0.4
+        },
+        {
+          "start": 11,
+          "end": 15,
+          "id": "happiness",
+          "intensity": 0.5
+        },
+        {
+          "start": 18,
+          "end": 21,
+          "id": "confusion",
+          "intensity": 0.45
+        },
+        {
+          "start": 25,
+          "end": 30,
+          "id": "celebrating",
+          "intensity": 0.35
+        }
+      ],
+      "reaches": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "notes",
+      "asset": "folio",
+      "position": [
+        -0.07,
+        -0.08,
+        0.02
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.55,
+      "anchor": "grip",
+      "orientation": "socket",
+      "heldBy": {
+        "actor": "student",
+        "socket": "handL"
+      },
+      "ownership": [],
+      "solid": false
+    }
+  ],
+  "scenes": [
+    {
+      "id": "experiment",
+      "start": 0,
+      "end": 30,
+      "objective": "Show that an interrupted conducting path stops the current.",
+      "environment": "laboratory",
+      "lighting": "laboratory",
+      "actors": [
+        "engineer",
+        "student"
+      ],
+      "objects": [
+        "notes"
+      ],
+      "obstacles": [],
+      "effects": [],
+      "concepts": [
+        {
+          "id": "experiment",
+          "kind": "circuit",
+          "position": [
+            1.3,
+            0.025,
+            -0.55
+          ],
+          "scale": 1,
+          "switch": [
+            {
+              "time": 0,
+              "value": 0
+            },
+            {
+              "time": 8,
+              "value": 0
+            },
+            {
+              "time": 10,
+              "value": 1
+            },
+            {
+              "time": 16,
+              "value": 1
+            },
+            {
+              "time": 18,
+              "value": 0
+            },
+            {
+              "time": 20,
+              "value": 0
+            },
+            {
+              "time": 22,
+              "value": 1
+            },
+            {
+              "time": 30,
+              "value": 1
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "id": "arrival",
+          "start": 0,
+          "end": 5,
+          "intent": "establish",
+          "motivation": "Locate teacher, learner and apparatus together.",
+          "subject": {
+            "position": [
+              0.2,
+              1.65,
+              0.1
+            ]
+          },
+          "protect": [
+            {
+              "actor": "engineer",
+              "point": "head"
+            },
+            {
+              "actor": "engineer",
+              "point": "root"
+            },
+            {
+              "actor": "student",
+              "point": "head"
+            },
+            {
+              "actor": "student",
+              "point": "root"
+            },
+            {
+              "position": [
+                1.85,
+                2.9,
+                0.25
+              ]
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.08,
+                "pitch": 0.12,
+                "distance": 13,
+                "fov": 44
+              },
+              {
+                "time": 5,
+                "yaw": 0.03,
+                "pitch": 0.08,
+                "distance": 12
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "bridge",
+          "start": 5,
+          "end": 10,
+          "intent": "action",
+          "motivation": "See the hand close the copper bridge.",
+          "subject": {
+            "position": [
+              0.65,
+              1.8,
+              0.25
+            ]
+          },
+          "protect": [
+            {
+              "actor": "engineer",
+              "point": "head"
+            },
+            {
+              "position": [
+                1.85,
+                2.9,
+                0.25
+              ]
+            },
+            {
+              "position": [
+                0.5,
+                1.65,
+                0.4
+              ]
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.12,
+                "distance": 10.2,
+                "fov": 40
+              },
+              {
+                "time": 5,
+                "yaw": -0.08,
+                "distance": 9.4
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "current",
+          "start": 10,
+          "end": 15,
+          "intent": "detail",
+          "motivation": "Follow charge markers around the complete loop to the glowing bulb.",
+          "subject": {
+            "position": [
+              0.65,
+              2,
+              -0.15
+            ]
+          },
+          "protect": [
+            {
+              "actor": "engineer",
+              "point": "head"
+            },
+            {
+              "position": [
+                0.28,
+                1.25,
+                -0.55
+              ]
+            },
+            {
+              "position": [
+                2.32,
+                2.9,
+                -0.55
+              ]
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.04,
+                "distance": 9.6,
+                "fov": 39
+              },
+              {
+                "time": 5,
+                "yaw": 0.12,
+                "distance": 9.3
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "interruption",
+          "start": 15,
+          "end": 20,
+          "intent": "action",
+          "motivation": "Opening the same switch extinguishes the lamp.",
+          "subject": {
+            "position": [
+              0.6,
+              1.95,
+              0.25
+            ]
+          },
+          "protect": [
+            {
+              "actor": "engineer",
+              "point": "head"
+            },
+            {
+              "position": [
+                1.95,
+                2.9,
+                0.25
+              ]
+            },
+            {
+              "position": [
+                0.1,
+                1.25,
+                0.25
+              ]
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.17,
+                "distance": 9.8,
+                "fov": 40
+              },
+              {
+                "time": 5,
+                "yaw": -0.1,
+                "distance": 9.4
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "restoration",
+          "start": 20,
+          "end": 25,
+          "intent": "detail",
+          "motivation": "Repeat the controlled change; the bulb lights again.",
+          "subject": {
+            "position": [
+              0.65,
+              2,
+              -0.15
+            ]
+          },
+          "protect": [
+            {
+              "actor": "engineer",
+              "point": "head"
+            },
+            {
+              "position": [
+                0.28,
+                1.25,
+                -0.55
+              ]
+            },
+            {
+              "position": [
+                2.32,
+                2.9,
+                -0.55
+              ]
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.1,
+                "distance": 9.5,
+                "fov": 40
+              },
+              {
+                "time": 5,
+                "yaw": 0.04,
+                "distance": 9.8
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "understanding",
+          "start": 25,
+          "end": 30,
+          "intent": "reveal",
+          "motivation": "The student celebrates a repeatable result.",
+          "subject": {
+            "position": [
+              0.1,
+              1.7,
+              0.1
+            ]
+          },
+          "protect": [
+            {
+              "actor": "engineer",
+              "point": "head"
+            },
+            {
+              "actor": "engineer",
+              "point": "root"
+            },
+            {
+              "actor": "student",
+              "point": "head"
+            },
+            {
+              "actor": "student",
+              "point": "root"
+            },
+            {
+              "position": [
+                1.95,
+                2.9,
+                0.25
+              ]
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.02,
+                "distance": 12.4,
+                "fov": 44
+              },
+              {
+                "time": 5,
+                "yaw": 0.12,
+                "distance": 13.1
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        }
+      ]
+    }
+  ],
+  "continuity": {
+    "maxRootSpeed": 8,
+    "maxPropSpeed": 10
+  }
+}

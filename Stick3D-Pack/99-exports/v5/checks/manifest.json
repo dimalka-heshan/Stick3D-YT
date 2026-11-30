@@ -1,0 +1,62 @@
+{
+  "composition": "CharacterV5Demo",
+  "scale": 0.5,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "output": "..\\99-exports\\v5\\checks\\f0000.png",
+      "sha256": "a3f11e70db9adcc629578637d6dd39d3dba0f8456dd835774d8afe47009b475b",
+      "seconds": 0.9205426000000002
+    },
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\checks\\f0030.png",
+      "sha256": "7442aab8c352f379609825e20e051f9cf8223bc21cef90ddc1909a1903188c16",
+      "seconds": 1.7770007999999997
+    },
+    {
+      "frame": 60,
+      "output": "..\\99-exports\\v5\\checks\\f0060.png",
+      "sha256": "5fa9e0cf79becfdb31b736bd432e888bdbabf94b76ac041e62e5a59118a7be7f",
+      "seconds": 1.7992905000000001
+    },
+    {
+      "frame": 90,
+      "output": "..\\99-exports\\v5\\checks\\f0090.png",
+      "sha256": "394de368b0d93efcd62aa47c8de4abed8b1561de943ac401c8a75778986577ad",
+      "seconds": 1.6932788999999993
+    },
+    {
+      "frame": 120,
+      "output": "..\\99-exports\\v5\\checks\\f0120.png",
+      "sha256": "9e234175d8be2aae9bf47008688557244c5de155425720d139fe2854622ab8a1",
+      "seconds": 1.6285775000000013
+    },
+    {
+      "frame": 150,
+      "output": "..\\99-exports\\v5\\checks\\f0150.png",
+      "sha256": "b2e9c15052c95c0bd6f2f096c4528d39bbd8bd78add43332b47a8df099b54d03",
+      "seconds": 1.5878979999999991
+    },
+    {
+      "frame": 180,
+      "output": "..\\99-exports\\v5\\checks\\f0180.png",
+      "sha256": "f3de0187ae3de3ca911c975458a4ee0643890372f2dfe1e573c9314b6d696722",
+      "seconds": 2.3038832999999994
+    },
+    {
+      "frame": 210,
+      "output": "..\\99-exports\\v5\\checks\\f0210.png",
+      "sha256": "2cda61e626163897e79e97c24281d88f9b6c4663136b7ad79bedb9b2f7038aa0",
+      "seconds": 3.7993939999999986
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

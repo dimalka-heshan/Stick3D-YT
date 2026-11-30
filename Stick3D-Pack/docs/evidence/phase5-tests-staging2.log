@@ -1,0 +1,66 @@
+
+> engine@1.0.0 test
+> tsc -p tsconfig.test.json && node --test tests/*.test.cjs
+
+✔ video preflight exposes missing required audio instead of entering a stalled render (11.0504ms)
+✔ portrait framing places the subject on the selected third (45.1894ms)
+✔ shot evaluation is seekable and avoids a supplied view blocker (1.9307ms)
+✔ weather is frame deterministic and impacts stop at their lifetime (2.4247ms)
+✔ transition endpoints preserve the outgoing and incoming scenes exactly (2.2095ms)
+✔ visibility planning chooses one clear heading for a complete take (10.0396ms)
+✔ POV framing preserves the authored eye position and composition flags caption overlap (0.8732ms)
+✔ every particle recipe is bounded and electrical arcs meet authored endpoints (12.8366ms)
+✔ lighting transitions preserve preset endpoints and blend working lights (2.1407ms)
+✔ archived V4 production and all reusable components remain byte-identical (10.1084ms)
+✔ portable renderer validates backend and explicit browser failures (4.5533ms)
+✔ three story productions pass full-frame preflight and preserve their specifications (25006.4941ms)
+✔ circuit current requires a closed contact and the rendered handle matches the contact target (0.6412ms)
+✔ scene parsing reports paths for missing assets, unknown fields and nonfinite coordinates (1.6802ms)
+✔ scene validation rejects gaps, duplicate identities, unresolved references and overlapping ownership (1.3259ms)
+✔ director preserves world state across cuts and equivalent fps seeks (21.0631ms)
+✔ attachment release preserves the world transform and does not follow the former owner (6.5271ms)
+✔ preflight exposes impossible contacts, camera crop, collisions and floating props (1149.9592ms)
+✔ motion core crosses the quaternion wrap by the short arc (4.4142ms)
+✔ masked layers preserve legs, add reference deltas and reject ambiguous ownership (10.7413ms)
+✔ curves and timed transitions have exact endpoints and reject invalid keys (0.4902ms)
+✔ leg IK places a flat sole under a rotated pelvis without changing lengths (8.6541ms)
+✔ locomotion locks stance feet in world space for every cast and gait (2507.4554ms)
+✔ locomotion root speed, stops, malformed plans and random seeking are explicit (3.8754ms)
+✔ idle, crouch, seated transition and jump keep contact and have continuous motion (748.5376ms)
+✔ acting is masked, deterministic and includes all requested gestures (7.1931ms)
+✔ attachment ownership changes preserve world transforms under yaw and scale (2.6629ms)
+✔ interaction grips stay coincident and unreachable reaches report residuals (966.9099ms)
+✔ anomaly checks catch limit, slide, ground, velocity, displacement and attachment faults (3.7826ms)
+✔ gait stance contacts and start-stop boundaries pass temporal diagnostics (167.7566ms)
+✔ crawl and authored ladder traversal do not penetrate ground or slide support feet (354.0131ms)
+✔ authored stairs respect tread contacts both uphill and downhill (404.3257ms)
+✔ motion tracks blend root, poses and contacts at deterministic state boundaries (7.6583ms)
+✔ head-only acting preserves gait arms and bounded easing never produces negative weights (5.9745ms)
+✔ interaction samples expose constrained wrist orientation and world-space pair feet (4.6927ms)
+✔ door contact is on the projecting handle outside the leaf surface (0.8932ms)
+✔ door reach and release keep the wrist behind the leaf including partial contact (175.5935ms)
+✔ pair interactions remain finite across the complete contact and release sequence (1951.2644ms)
+✔ asset grip alignment keeps the named handle at the requested pose after rotation and scaling (1.7588ms)
+✔ colored glass stays transparent while paint overrides preserve opaque surfaces (0.3115ms)
+✔ age and build presets ground their neutral ankles against a shared floor (1.5893ms)
+✔ authored sets use existing assets, themes and declared material slots (0.5749ms)
+✔ hierarchy has one root and every joint connects to an earlier parent (1.2759ms)
+✔ neutral sole is grounded and head top matches configured height (1.2986ms)
+✔ FK inherits parent rotation without stretching a single bone (1.6811ms)
+✔ world transform and socket inherit translation, yaw and uniform scale exactly once (1.0349ms)
+✔ socket offsets rotate with wrist and reject missing sockets (0.8245ms)
+✔ constraints prevent elbow hyperextension and invalid input fails explicitly (0.9755ms)
+✔ two bone IK reaches targets and preserves lengths at singular/unreachable targets (0.5047ms)
+✔ arm IK operates under a rotated torso and reports constrained residual (1.3331ms)
+✔ pose blending has exact endpoints without mutating presets (0.6475ms)
+✔ timeline is random-access deterministic and equivalent at 30/60 fps (1.4453ms)
+✔ demo transitions keep feet grounded and hands continuous, including entering/leaving IK (51.1138ms)
+✔ single torso skin follows instance transform and can seek back without cumulative deformation (10.1452ms)
+ℹ tests 54
+ℹ suites 0
+ℹ pass 54
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 26348.3989

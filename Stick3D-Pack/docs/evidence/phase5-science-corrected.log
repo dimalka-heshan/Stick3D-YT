@@ -1,0 +1,4 @@
+Render options: {"chromiumOptions":{"gl":"angle"}}
+{"frame":30,"output":"..\\99-exports\\v5\\phase5\\science-corrected\\f0030.png","sha256":"62ce0c1481e20dbe86ea1dc8fc9673595821d9b5661d6eea631d772324b76d4d","seconds":1.0072514999999993}
+{"frame":330,"output":"..\\99-exports\\v5\\phase5\\science-corrected\\f0330.png","sha256":"aa33c2f6e3deaca56d0c27aa7dac847e6deef07ea1930e1b181c47ebefd219e7","seconds":0.9656886999999997}
+{"frame":510,"output":"..\\99-exports\\v5\\phase5\\science-corrected\\f0510.png","sha256":"acdcdd050cfba96751b60b145745d015eb774cfc61276fd8f4b655ef9329f595","seconds":0.6866007}

@@ -1,0 +1,4 @@
+{"id":"HybridShort60","ok":true,"frames":2160,"issues":0,"report":"../99-exports/v5/hybrid/HybridShort60-sample.mp4.preflight.json"}
+{"id":"HybridShort60","output":"../99-exports/v5/hybrid/HybridShort60-sample.mp4","frameRange":[60,71],"concurrency":2,"scale":1,"chromiumOptions":{"gl":"angle"}}
+{"renderedFrames":0,"encodedFrames":0,"elapsedSeconds":6}
+{"id":"HybridShort60","output":"../99-exports/v5/hybrid/HybridShort60-sample.mp4","width":1080,"height":1920,"scale":1,"fps":60,"frames":12,"concurrency":2,"options":{"chromiumOptions":{"gl":"angle"}},"muted":true,"audioPipeline":"remotion","elapsedSeconds":11.9648802}

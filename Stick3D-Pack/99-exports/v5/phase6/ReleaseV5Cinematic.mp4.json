@@ -1,0 +1,16 @@
+{
+  "id": "ReleaseV5Cinematic",
+  "output": "../99-exports/v5/phase6/ReleaseV5Cinematic.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 120,
+  "concurrency": 2,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "muted": false,
+  "elapsedSeconds": 42.965868799999996
+}

@@ -1,0 +1,16 @@
+{
+  "id": "AnimationV5Showcase",
+  "output": "../99-exports/v5/phase3/AnimationV5Showcase.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1560,
+  "concurrency": 2,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "muted": true,
+  "elapsedSeconds": 559.4330067999999
+}

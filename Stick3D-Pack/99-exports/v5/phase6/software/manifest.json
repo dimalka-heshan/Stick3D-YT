@@ -1,0 +1,32 @@
+{
+  "composition": "ReleaseV5Standard",
+  "scale": 0.35,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\phase6\\software\\f0030.png",
+      "sha256": "85e22111cc2931177c4690c79e0fbda218866432c468e6662d11a9224ee6faf8",
+      "seconds": 4.9847657
+    },
+    {
+      "frame": 90,
+      "output": "..\\99-exports\\v5\\phase6\\software\\f0090.png",
+      "sha256": "09b10f39ef1350cf727ad78fa7218f5a4438420afbc0d599935cd3005e3a0000",
+      "seconds": 3.6301044
+    },
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\phase6\\software\\f0030.png",
+      "sha256": "85e22111cc2931177c4690c79e0fbda218866432c468e6662d11a9224ee6faf8",
+      "seconds": 4.214621200000002
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

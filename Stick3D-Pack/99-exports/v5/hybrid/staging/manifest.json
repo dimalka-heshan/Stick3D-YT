@@ -1,0 +1,50 @@
+{
+  "composition": "HybridShort",
+  "scale": 0.45,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\hybrid\\staging\\f0030.png",
+      "sha256": "f7d9e93b3b3c834a11f8f6b1699abb67433ea92134ce39fe6102ccc37b47e757",
+      "seconds": 2.1969411000000005
+    },
+    {
+      "frame": 210,
+      "output": "..\\99-exports\\v5\\hybrid\\staging\\f0210.png",
+      "sha256": "25b18c2d635ee305bede845b0417a58d44ca551edc1fe565d2ff3384840ec429",
+      "seconds": 1.3298355000000002
+    },
+    {
+      "frame": 390,
+      "output": "..\\99-exports\\v5\\hybrid\\staging\\f0390.png",
+      "sha256": "106d46225387e8c82169b9f5754517f6f66126877e6f2574b02807176a488ff4",
+      "seconds": 1.9967179000000006
+    },
+    {
+      "frame": 570,
+      "output": "..\\99-exports\\v5\\hybrid\\staging\\f0570.png",
+      "sha256": "6de1f8680a35c14813c8957788a20df80391a2ecc9cf660f90c218c5e1024c6a",
+      "seconds": 0.7991401000000006
+    },
+    {
+      "frame": 790,
+      "output": "..\\99-exports\\v5\\hybrid\\staging\\f0790.png",
+      "sha256": "6c47e8afd3d4a676372d58e1671ed71288b710fdcee52deafefbbb021110b990",
+      "seconds": 0.9646069000000007
+    },
+    {
+      "frame": 1020,
+      "output": "..\\99-exports\\v5\\hybrid\\staging\\f1020.png",
+      "sha256": "25e4b700da5702dc1e52f093c4b0f9c695f55b361bf774f2a3e93b43e97a170d",
+      "seconds": 2.2023855
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

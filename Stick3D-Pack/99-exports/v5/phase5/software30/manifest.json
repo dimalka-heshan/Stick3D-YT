@@ -1,0 +1,32 @@
+{
+  "composition": "ScienceV5",
+  "scale": 0.35,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 180,
+      "output": "..\\99-exports\\v5\\phase5\\software30\\f0180.png",
+      "sha256": "c0b81960cd757ae00a4de34574e487b7cdeaee9474d84d4650bf94ab7510482b",
+      "seconds": 5.7818891
+    },
+    {
+      "frame": 510,
+      "output": "..\\99-exports\\v5\\phase5\\software30\\f0510.png",
+      "sha256": "59822b05ee341f7aa20f21e1382f6ea165fc860ffec6959f281598fd816c58cc",
+      "seconds": 6.331522499999999
+    },
+    {
+      "frame": 180,
+      "output": "..\\99-exports\\v5\\phase5\\software30\\f0180.png",
+      "sha256": "c0b81960cd757ae00a4de34574e487b7cdeaee9474d84d4650bf94ab7510482b",
+      "seconds": 6.2264271
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

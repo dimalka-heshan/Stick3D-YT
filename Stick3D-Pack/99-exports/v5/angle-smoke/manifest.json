@@ -1,0 +1,20 @@
+{
+  "composition": "CharacterV5Demo",
+  "scale": 0.5,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\angle-smoke\\f0030.png",
+      "sha256": "489fbd33cb4c1bb1a3c632427017bf4d7bc8e8dad520970e24f1cf9fb2adf3ad",
+      "seconds": 0.7760638000000003
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

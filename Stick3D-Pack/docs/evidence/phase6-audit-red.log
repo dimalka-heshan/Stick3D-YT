@@ -1,0 +1,27 @@
+✔ release quality names retain legacy budgets (38.996ms)
+✖ auto-frame invalid cameras and misspelled material slots cannot bypass diagnostics (60.1656ms)
+✔ caption groups use output fps, respect gaps and never show future words (1.9939ms)
+✔ media ingestion rejects unsafe audio paths, missing captions and invalid word times (5.1994ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 183.4407
+
+✖ failing tests:
+
+test at tests\release.test.cjs:8:1
+✖ auto-frame invalid cameras and misspelled material slots cannot bypass diagnostics (60.1656ms)
+  Error: Camera and look target must be separated
+      at evaluateShot (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\.test-build\camera.js:109:15)
+      at compileProduction (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\.test-build\director.js:182:78)
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\release.test.cjs:16:49)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)

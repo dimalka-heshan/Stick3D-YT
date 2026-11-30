@@ -1,0 +1,44 @@
+{
+  "composition": "CinematicV5Showcase",
+  "scale": 0.45,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 64,
+      "output": "..\\99-exports\\v5\\phase4\\final-check\\f0064.png",
+      "sha256": "a11aaf99b1610c5b2b2e27be1428318d8fef176de344134411c46e8c16cca4bf",
+      "seconds": 1.9649634999999999
+    },
+    {
+      "frame": 0,
+      "output": "..\\99-exports\\v5\\phase4\\final-check\\f0000.png",
+      "sha256": "8e61d6ccc1925c66bb079508d491cc569343d8836732cabcb89adc24bc763806",
+      "seconds": 1.5786088
+    },
+    {
+      "frame": 411,
+      "output": "..\\99-exports\\v5\\phase4\\final-check\\f0411.png",
+      "sha256": "63c8cd9cbcc53c6ad1c0fd4ce962d19b337c6fdf87a2cb609069bdaef2418d4f",
+      "seconds": 2.5572361
+    },
+    {
+      "frame": 385,
+      "output": "..\\99-exports\\v5\\phase4\\final-check\\f0385.png",
+      "sha256": "919b5a901e35653973994f823245e2d12a6a7cc3004d58b4ff271ba33698dfeb",
+      "seconds": 1.858435300000001
+    },
+    {
+      "frame": 64,
+      "output": "..\\99-exports\\v5\\phase4\\final-check\\f0064.png",
+      "sha256": "a11aaf99b1610c5b2b2e27be1428318d8fef176de344134411c46e8c16cca4bf",
+      "seconds": 1.811023500000003
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

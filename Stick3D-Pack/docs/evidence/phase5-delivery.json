@@ -1,0 +1,123 @@
+{
+  "phase": 5,
+  "date": "2026-11-28",
+  "timezone": "Asia/Colombo",
+  "films": [
+    {
+      "id": "ScienceV5",
+      "path": "99-exports/v5/phase5/ScienceV5.mp4",
+      "bytes": 12530979,
+      "sha256": "27125278c74017edf269e3f86c12cc76dbc7737eef21db2c4160ba8d60945b28",
+      "metadata": {
+        "frames": 900,
+        "fps": 30,
+        "seconds": 30,
+        "audio_streams": 0
+      },
+      "render": {
+        "id": "ScienceV5",
+        "output": "../99-exports/v5/phase5/ScienceV5.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "frames": 900,
+        "concurrency": 2,
+        "options": {
+          "chromiumOptions": {
+            "gl": "angle"
+          }
+        },
+        "muted": true,
+        "elapsedSeconds": 162.8625852
+      },
+      "preflightIssues": 0,
+      "decodedAllFrames": true,
+      "reviewedSamples": 180,
+      "reviewedShots": 6,
+      "heuristicWarnings": 0,
+      "review": "All chronological 6 fps strips and full-resolution contact spot check inspected by assistant; not real-time playback or every-frame visual inspection",
+      "inspection": "99-exports/v5/phase5/science-qa/inspection.json"
+    },
+    {
+      "id": "HistoryV5",
+      "path": "99-exports/v5/phase5/HistoryV5.mp4",
+      "bytes": 18041274,
+      "sha256": "9de47c2fca3282a467e07488858ced893eda69cfc49e1b884eddcd61f98461eb",
+      "metadata": {
+        "frames": 900,
+        "fps": 30,
+        "seconds": 30,
+        "audio_streams": 0
+      },
+      "render": {
+        "id": "HistoryV5",
+        "output": "../99-exports/v5/phase5/HistoryV5.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "frames": 900,
+        "concurrency": 2,
+        "options": {
+          "chromiumOptions": {
+            "gl": "angle"
+          }
+        },
+        "muted": true,
+        "elapsedSeconds": 531.1849698
+      },
+      "preflightIssues": 0,
+      "decodedAllFrames": true,
+      "reviewedSamples": 180,
+      "reviewedShots": 6,
+      "heuristicWarnings": 0,
+      "review": "All chronological 6 fps strips and full-resolution contact spot check inspected by assistant; not real-time playback or every-frame visual inspection",
+      "inspection": "99-exports/v5/phase5/history-qa/inspection.json"
+    },
+    {
+      "id": "MysteryV5",
+      "path": "99-exports/v5/phase5/MysteryV5.mp4",
+      "bytes": 14441860,
+      "sha256": "0942c2155f97ffdbeb8e6153fa2b277345e87cbbe3e07baca41e2f69c31bcfe7",
+      "metadata": {
+        "frames": 900,
+        "fps": 30,
+        "seconds": 30,
+        "audio_streams": 0
+      },
+      "render": {
+        "id": "MysteryV5",
+        "output": "../99-exports/v5/phase5/MysteryV5.mp4",
+        "width": 1080,
+        "height": 1920,
+        "fps": 30,
+        "frames": 900,
+        "concurrency": 2,
+        "options": {
+          "chromiumOptions": {
+            "gl": "angle"
+          }
+        },
+        "muted": true,
+        "elapsedSeconds": 478.3553836
+      },
+      "preflightIssues": 0,
+      "decodedAllFrames": true,
+      "reviewedSamples": 180,
+      "reviewedShots": 6,
+      "heuristicWarnings": 0,
+      "review": "All chronological 6 fps strips and full-resolution contact spot check inspected by assistant; not real-time playback or every-frame visual inspection",
+      "inspection": "99-exports/v5/phase5/mystery-qa/inspection.json"
+    }
+  ],
+  "nodeTests": 60,
+  "pythonTests": 3,
+  "typecheck": "passed",
+  "determinism": "phase5-determinism.json",
+  "visualReview": "phase5-review.md",
+  "limits": [
+    "Silent test films",
+    "No external AI or vision service",
+    "Conservative collision proxies",
+    "Cloud and complete Phase 5 software/60 fps films unverified"
+  ]
+}

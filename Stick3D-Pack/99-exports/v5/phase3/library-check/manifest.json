@@ -1,0 +1,110 @@
+{
+  "composition": "AnimationV5Library",
+  "scale": 0.5,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f0030.png",
+      "sha256": "7885eeaf8abe791b04e76279a674eb08c35431abab629268c36d2e664cc49284",
+      "seconds": 0.7914245000000005
+    },
+    {
+      "frame": 150,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f0150.png",
+      "sha256": "b0a14790456a8caa7de1be0581f03b42f1a654ff347647f0aac88ab335f54c3e",
+      "seconds": 0.7701223
+    },
+    {
+      "frame": 270,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f0270.png",
+      "sha256": "c391d33f69e9ce79d8fbfebb082e4375f597fa8eb5b9f4d2fd4a5457ba9fc4c8",
+      "seconds": 0.6386118999999999
+    },
+    {
+      "frame": 390,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f0390.png",
+      "sha256": "63fe70525b2ec866e937290fb2f69daa76098deb3f2f6a4800680b7287d7b482",
+      "seconds": 0.6295811000000003
+    },
+    {
+      "frame": 510,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f0510.png",
+      "sha256": "6f08fd607cf6257ff6374fe251bfc84d1d0621c8c16caea48b3423d908f31a85",
+      "seconds": 0.7167334999999994
+    },
+    {
+      "frame": 630,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f0630.png",
+      "sha256": "d58aa918b1350a80698ada03c90120f9776ef67f2848700fb1372f3a7b6897a8",
+      "seconds": 0.7023144999999995
+    },
+    {
+      "frame": 750,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f0750.png",
+      "sha256": "a80510dfce1662c0b4e108b45190a5c07a26c3adf31046337fd478ea70c259cc",
+      "seconds": 0.7075587999999998
+    },
+    {
+      "frame": 870,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f0870.png",
+      "sha256": "332edd80971a103193dccfdb39e042c290ffdfdaf83db1abfaf477733f047ca5",
+      "seconds": 0.7346306000000005
+    },
+    {
+      "frame": 960,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f0960.png",
+      "sha256": "442a0ac4036f9dd3fc6190a08e8ad13f18b7f2b78fae57f8a2ccd4fee42f52f7",
+      "seconds": 0.7202106999999996
+    },
+    {
+      "frame": 1050,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f1050.png",
+      "sha256": "9b45c529fee763aaaf0ccf62b4b9a9a6b05c749cfd383021daca96e93935cc53",
+      "seconds": 0.7376036000000004
+    },
+    {
+      "frame": 1140,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f1140.png",
+      "sha256": "ae7435b02495b218e098c4fa82d934b9673fbe2d2fff925131e93900ed35c3f8",
+      "seconds": 0.674062899999999
+    },
+    {
+      "frame": 1230,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f1230.png",
+      "sha256": "ce1517e43d2440b43ff275f4193499e925313341ec01dd322fc43e813395b18e",
+      "seconds": 0.7277026999999998
+    },
+    {
+      "frame": 1320,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f1320.png",
+      "sha256": "ef7b04875e11aaf574666c39ef6717f224a01ff83661b46f36ddef223a25f185",
+      "seconds": 0.6728182000000015
+    },
+    {
+      "frame": 1410,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f1410.png",
+      "sha256": "8eaed1c67379aa261bec9a5db2f5b13d93e5b6b2201a5dc1b22543a5de8f35f0",
+      "seconds": 0.7463019999999997
+    },
+    {
+      "frame": 1500,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f1500.png",
+      "sha256": "7fc66b4970d3694d9437960383f4c7ac5536ebf6797d656e86f431a5817f6d8b",
+      "seconds": 0.7116633000000001
+    },
+    {
+      "frame": 1590,
+      "output": "..\\99-exports\\v5\\phase3\\library-check\\f1590.png",
+      "sha256": "7500f6dfee305fc05439a3fc26f932e7939ba6869b80835d22d82b9b2aabc7bf",
+      "seconds": 0.7578594999999987
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

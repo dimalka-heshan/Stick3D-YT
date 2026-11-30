@@ -1,0 +1,92 @@
+{
+  "composition": "CinematicV5Showcase",
+  "scale": 0.45,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "output": "..\\99-exports\\v5\\phase4\\review\\f0000.png",
+      "sha256": "4f955a4fbb242da50a5f3f4ad5c37a046b4fc3bd7a338e0215d3666bd43af565",
+      "seconds": 1.4266412
+    },
+    {
+      "frame": 64,
+      "output": "..\\99-exports\\v5\\phase4\\review\\f0064.png",
+      "sha256": "6874c25c795b08a28fb7114eba832bc1d94591638f12f46aaabb0997379bbe31",
+      "seconds": 0.8058267999999998
+    },
+    {
+      "frame": 100,
+      "output": "..\\99-exports\\v5\\phase4\\review\\f0100.png",
+      "sha256": "4353df2d8b76784060ab67dcc755f3bbd209f36501f56af66a0b73cc9775d425",
+      "seconds": 0.7370779999999996
+    },
+    {
+      "frame": 120,
+      "output": "..\\99-exports\\v5\\phase4\\review\\f0120.png",
+      "sha256": "eb2dc8080addedcac1caaee7e36c2d9dafdade7fa58268cbadb726ea6c76737d",
+      "seconds": 0.7226233000000002
+    },
+    {
+      "frame": 173,
+      "output": "..\\99-exports\\v5\\phase4\\review\\f0173.png",
+      "sha256": "436b8a7f0031a86f4e15196e53d695ed36b9208bb0f207b68df7e89e94d02920",
+      "seconds": 0.8401835000000001
+    },
+    {
+      "frame": 209,
+      "output": "..\\99-exports\\v5\\phase4\\review\\f0209.png",
+      "sha256": "6aeb8ce99830ece8f2d2fb4d10bf9c1ab078278e0e1fca190e230ddb6f330f38",
+      "seconds": 1.062571
+    },
+    {
+      "frame": 210,
+      "output": "..\\99-exports\\v5\\phase4\\review\\f0210.png",
+      "sha256": "7fce68a4e78064dff5af0b1882841f6c2efdd6a67ddcc31ce3f12a7aa7c8e57a",
+      "seconds": 0.6774434000000001
+    },
+    {
+      "frame": 272,
+      "output": "..\\99-exports\\v5\\phase4\\review\\f0272.png",
+      "sha256": "b55c91d6514abd060ff11b0cdb064bf22a1b1d7916baf0c1c19a198de01a25df",
+      "seconds": 0.7473973999999999
+    },
+    {
+      "frame": 321,
+      "output": "..\\99-exports\\v5\\phase4\\review\\f0321.png",
+      "sha256": "eef5c1a1a5477586738ca09881be337b284e8ec5732801265318f846440d420c",
+      "seconds": 2.31025
+    },
+    {
+      "frame": 385,
+      "output": "..\\99-exports\\v5\\phase4\\review\\f0385.png",
+      "sha256": "49a303743b9476dd52a43ef99766642e7bbae652e5ca0e9cc3c384d879060a08",
+      "seconds": 1.7204796000000007
+    },
+    {
+      "frame": 411,
+      "output": "..\\99-exports\\v5\\phase4\\review\\f0411.png",
+      "sha256": "c6841de139acb1f9df28604f8d1b09e848ec573f834c596ded81dd69353e644a",
+      "seconds": 0.7560014999999984
+    },
+    {
+      "frame": 448,
+      "output": "..\\99-exports\\v5\\phase4\\review\\f0448.png",
+      "sha256": "dd555c2727bcb4f8917ad7fa734e21ed46bec30f17fcc4c422757956f493417c",
+      "seconds": 0.7492258999999994
+    },
+    {
+      "frame": 479,
+      "output": "..\\99-exports\\v5\\phase4\\review\\f0479.png",
+      "sha256": "26f7ffb9495cef5ec6f5f0a43a4d2214ae923c5c03da0d6201644cdf9f2041a3",
+      "seconds": 0.7892559000000019
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

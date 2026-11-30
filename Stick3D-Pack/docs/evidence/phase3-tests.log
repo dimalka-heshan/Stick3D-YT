@@ -1,0 +1,51 @@
+
+> engine@1.0.0 test
+> tsc -p tsconfig.test.json && node --test tests/*.test.cjs
+
+✔ video preflight exposes missing required audio instead of entering a stalled render (9.2365ms)
+✔ archived V4 production and all reusable components remain byte-identical (3.9101ms)
+✔ portable renderer validates backend and explicit browser failures (2.9562ms)
+✔ motion core crosses the quaternion wrap by the short arc (3.7314ms)
+✔ masked layers preserve legs, add reference deltas and reject ambiguous ownership (9.9292ms)
+✔ curves and timed transitions have exact endpoints and reject invalid keys (0.4387ms)
+✔ leg IK places a flat sole under a rotated pelvis without changing lengths (7.1582ms)
+✔ locomotion locks stance feet in world space for every cast and gait (2846.7454ms)
+✔ locomotion root speed, stops, malformed plans and random seeking are explicit (6.2041ms)
+✔ idle, crouch, seated transition and jump keep contact and have continuous motion (894.9324ms)
+✔ acting is masked, deterministic and includes all requested gestures (4.6031ms)
+✔ attachment ownership changes preserve world transforms under yaw and scale (3.251ms)
+✔ interaction grips stay coincident and unreachable reaches report residuals (1194.5876ms)
+✔ anomaly checks catch limit, slide, ground, velocity, displacement and attachment faults (4.2752ms)
+✔ gait stance contacts and start-stop boundaries pass temporal diagnostics (177.3029ms)
+✔ crawl and authored ladder traversal do not penetrate ground or slide support feet (395.2893ms)
+✔ authored stairs respect tread contacts both uphill and downhill (491.7485ms)
+✔ motion tracks blend root, poses and contacts at deterministic state boundaries (10.4939ms)
+✔ head-only acting preserves gait arms and bounded easing never produces negative weights (7.4184ms)
+✔ interaction samples expose constrained wrist orientation and world-space pair feet (3.5233ms)
+✔ door contact is on the projecting handle outside the leaf surface (0.8898ms)
+✔ door reach and release keep the wrist behind the leaf including partial contact (185.8406ms)
+✔ pair interactions remain finite across the complete contact and release sequence (2003.3218ms)
+✔ asset grip alignment keeps the named handle at the requested pose after rotation and scaling (1.4247ms)
+✔ colored glass stays transparent while paint overrides preserve opaque surfaces (0.327ms)
+✔ age and build presets ground their neutral ankles against a shared floor (1.763ms)
+✔ authored sets use existing assets, themes and declared material slots (0.5267ms)
+✔ hierarchy has one root and every joint connects to an earlier parent (1.1976ms)
+✔ neutral sole is grounded and head top matches configured height (1.3506ms)
+✔ FK inherits parent rotation without stretching a single bone (1.0506ms)
+✔ world transform and socket inherit translation, yaw and uniform scale exactly once (0.6206ms)
+✔ socket offsets rotate with wrist and reject missing sockets (0.4253ms)
+✔ constraints prevent elbow hyperextension and invalid input fails explicitly (0.8661ms)
+✔ two bone IK reaches targets and preserves lengths at singular/unreachable targets (0.4616ms)
+✔ arm IK operates under a rotated torso and reports constrained residual (0.9171ms)
+✔ pose blending has exact endpoints without mutating presets (0.4294ms)
+✔ timeline is random-access deterministic and equivalent at 30/60 fps (1.2284ms)
+✔ demo transitions keep feet grounded and hands continuous, including entering/leaving IK (43.4841ms)
+✔ single torso skin follows instance transform and can seek back without cumulative deformation (8.8873ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 39
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8406.715

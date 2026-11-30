@@ -1,0 +1,10 @@
+{
+  "output": "C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\99-exports\\v5\\phase4\\CinematicV5Showcase.mp4",
+  "base": "CinematicV5Showcase-base.mp4",
+  "ranges": {
+    "60-72": "patch-lightning.mp4",
+    "312-479": "patch-lab.mp4"
+  },
+  "method": "Exact decoded frame ranges, H.264 CRF18 re-encode",
+  "decodedFrames": 480
+}

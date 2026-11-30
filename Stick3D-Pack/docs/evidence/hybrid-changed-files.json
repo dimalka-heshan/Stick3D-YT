@@ -1,0 +1,732 @@
+[
+  {
+    "path": "00-setup/requirements-v5.txt",
+    "status": "new",
+    "sha256": "7626e844de673ac2f475c36cacfa3ead20706c5ccc2b4b02abbe78719726d5e7"
+  },
+  {
+    "path": "02-videos/hybrid-audio-check/prepared/out/cuts.json",
+    "status": "new",
+    "sha256": "2e817693d697275359d04865fa92bee246b6966b835c638ab5d5af2b53ab2685"
+  },
+  {
+    "path": "02-videos/hybrid-audio-check/prepared/out/voiceover-trimmed.mp3",
+    "status": "new",
+    "sha256": "aaf9b28ec78f93bfcdb04cef5fa9c7a6bc6bb032436299824f40490de16ade64"
+  },
+  {
+    "path": "02-videos/hybrid-audio-check/prepared/out/voiceover-trimmed.wav",
+    "status": "new",
+    "sha256": "78f65ae4d3bcbba4cd381ad6f9cf6ee69ff643a5206d1bae71628e50e630630a"
+  },
+  {
+    "path": "02-videos/hybrid-audio-check/prepared/script.txt",
+    "status": "new",
+    "sha256": "5f71cad0fda89477e43b5402830e57c86ce1157411b3ab1d4179c6a91a8a00ea"
+  },
+  {
+    "path": "02-videos/hybrid-audio-check/prepared/spoken.json",
+    "status": "new",
+    "sha256": "8180b5eb9659bc20f7d8278f05f99aca50903af33e74daf407cce2f34cf593c3"
+  },
+  {
+    "path": "02-videos/hybrid-audio-check/prepared/words.json",
+    "status": "new",
+    "sha256": "1e8c8d2ae72493349b658b828341818466bc3f7169571fc957970002cc96a09d"
+  },
+  {
+    "path": "02-videos/hybrid-audio-check/script.txt",
+    "status": "new",
+    "sha256": "5f71cad0fda89477e43b5402830e57c86ce1157411b3ab1d4179c6a91a8a00ea"
+  },
+  {
+    "path": "02-videos/hybrid-audio-check/spoken.json",
+    "status": "new",
+    "sha256": "8180b5eb9659bc20f7d8278f05f99aca50903af33e74daf407cce2f34cf593c3"
+  },
+  {
+    "path": "02-videos/hybrid-audio-check/words.json",
+    "status": "new",
+    "sha256": "0c024c7bd69903842f5627bc154c5d418780fef244fa19e6f702819d9e3396c4"
+  },
+  {
+    "path": "02-videos/last-light/_ledger.md",
+    "status": "new",
+    "sha256": "e27dd9faee530c30805c3d2b2c17599e58c55b044fd417bac2182e6026021276"
+  },
+  {
+    "path": "CLAUDE.md",
+    "status": "changed",
+    "sha256": "055258dd0471b8b046a2d5ab739c06684ad8629e82d201d221f076d9ff3e17c2"
+  },
+  {
+    "path": "docs/evidence/hybrid-60fps-render.log",
+    "status": "new",
+    "sha256": "845a667fe71faa046405f2b169726bf762b8f67a4379ef1762d78f3cd4a2cbe5"
+  },
+  {
+    "path": "docs/evidence/hybrid-assembly.log",
+    "status": "new",
+    "sha256": "b5b86e56e823f3fd6cd74494185894e3b9ab8624e6fe4736996031c075c44f2a"
+  },
+  {
+    "path": "docs/evidence/hybrid-asset-readiness.log",
+    "status": "new",
+    "sha256": "0bbfdfbee08d78e1315cda6119b2fa48b8bc174e70a52ec82db02a8f75ce90f9"
+  },
+  {
+    "path": "docs/evidence/hybrid-audio-mux-final.log",
+    "status": "new",
+    "sha256": "2d57d60002c3f3e49201ff66741b315726f2f86585a1593031b92d778d5aa18a"
+  },
+  {
+    "path": "docs/evidence/hybrid-audio-real-alignment.log",
+    "status": "new",
+    "sha256": "e5d0087d7c31d1594b18dbff72c2497db019ba09211d1fa04d61ea2deefa2756"
+  },
+  {
+    "path": "docs/evidence/hybrid-audio-real-preparation.log",
+    "status": "new",
+    "sha256": "c2f426603cf5b5a106eae5ac4540e1a6b4e050868a3e23f2fde09c12202e6c3b"
+  },
+  {
+    "path": "docs/evidence/hybrid-audio-tail-green.log",
+    "status": "new",
+    "sha256": "9d7217ac918ce10ced623df991788187edb98b584c943cf4db37e61ffb08bd07"
+  },
+  {
+    "path": "docs/evidence/hybrid-audio-tail-real-preparation.log",
+    "status": "new",
+    "sha256": "7e282df4401ec00601a444b453841078f30820d955c48a037c1d647b0cac0002"
+  },
+  {
+    "path": "docs/evidence/hybrid-audio-tail-red.log",
+    "status": "new",
+    "sha256": "345efb03f065403faba69a799df6320e13ca594d17277d03c244f893f17c1055"
+  },
+  {
+    "path": "docs/evidence/hybrid-audio-tail-suite.log",
+    "status": "new",
+    "sha256": "d77e46ffe04bb0f1d9651192591b57150f11cbaba39538c3a9aeec6f2e2b7df5"
+  },
+  {
+    "path": "docs/evidence/hybrid-baseline-current-tests.log",
+    "status": "new",
+    "sha256": "4bf61463e919da343bacb6c715913980ccfa2712154cd7cd9b46fc3874ab33ee"
+  },
+  {
+    "path": "docs/evidence/hybrid-baseline-inventory.json",
+    "status": "new",
+    "sha256": "fd857b141ab7c49875ecba15673aacd4106f035067366ec92607b236f99d47da"
+  },
+  {
+    "path": "docs/evidence/hybrid-baseline-python-tests.log",
+    "status": "new",
+    "sha256": "8e44894bbef8c95f01dee59272a6a6f7e4a84c1743c20ac45f224660b266ccb6"
+  },
+  {
+    "path": "docs/evidence/hybrid-baseline-released-tests.log",
+    "status": "new",
+    "sha256": "46bf3eb8f1ae396584b683d4315b76879205e70bb573343e98927cff99412254"
+  },
+  {
+    "path": "docs/evidence/hybrid-baseline-tests.log",
+    "status": "new",
+    "sha256": "ff75356ef3d3334fae1be63a5fc5fafae2d9915d6dce22485a076b6788319ec3"
+  },
+  {
+    "path": "docs/evidence/hybrid-baseline-typecheck.log",
+    "status": "new",
+    "sha256": "95997c066082b19b9ad9c9d2720829182df646adc5cf287f8b01d65520c12b7c"
+  },
+  {
+    "path": "docs/evidence/hybrid-baseline-v4-render.log",
+    "status": "new",
+    "sha256": "c23ff5818c9e0163700b6720d0ef639a597d56c29e836bac947cc77d597a917d"
+  },
+  {
+    "path": "docs/evidence/hybrid-baseline-v5-render.log",
+    "status": "new",
+    "sha256": "0e21e292f8155f1ffe6c5f942c3a11d695cf942169b28d5e445902f120bfa2cb"
+  },
+  {
+    "path": "docs/evidence/hybrid-core-red.log",
+    "status": "new",
+    "sha256": "19b70708dcd89e286970b05a2fae06ee75e9491a0c81309a59cca7741a011f64"
+  },
+  {
+    "path": "docs/evidence/hybrid-core-typecheck.log",
+    "status": "new",
+    "sha256": "95997c066082b19b9ad9c9d2720829182df646adc5cf287f8b01d65520c12b7c"
+  },
+  {
+    "path": "docs/evidence/hybrid-custom-json-render.log",
+    "status": "new",
+    "sha256": "297cc098c11b8ffd1c20eaa8874d3b0805fb98581b94478bb3ac28fd89d7be7b"
+  },
+  {
+    "path": "docs/evidence/hybrid-custom-preflight-tests.log",
+    "status": "new",
+    "sha256": "3c3d687ed93459597a864825d8899bfe22dec3c7a4e44f9fa65af329481a3b4e"
+  },
+  {
+    "path": "docs/evidence/hybrid-delivery-python-tests.log",
+    "status": "new",
+    "sha256": "7cdfef8ca63fe78453066e94f70064886d12fd617cac77ec3e0576fe20347570"
+  },
+  {
+    "path": "docs/evidence/hybrid-delivery-tests.log",
+    "status": "new",
+    "sha256": "64414ff8f82ae0ad95fbfc23f429b042d66d15455e11a6310e3083c1a5cf5577"
+  },
+  {
+    "path": "docs/evidence/hybrid-delivery-typecheck.log",
+    "status": "new",
+    "sha256": "95997c066082b19b9ad9c9d2720829182df646adc5cf287f8b01d65520c12b7c"
+  },
+  {
+    "path": "docs/evidence/hybrid-delivery.json",
+    "status": "new",
+    "sha256": "4682c896441913df724b08739a05467b0b8a3d50daaf3cf00625b430061b6aac"
+  },
+  {
+    "path": "docs/evidence/hybrid-demo-clips.log",
+    "status": "new",
+    "sha256": "2e23b149f7105e9c648df4ade817fb99f1aae926d09336227db9c11d26577328"
+  },
+  {
+    "path": "docs/evidence/hybrid-determinism.json",
+    "status": "new",
+    "sha256": "06a8e81984ee0ca9b9f5cb266c9373287d178b5490d491b5f7989396e25c32fd"
+  },
+  {
+    "path": "docs/evidence/hybrid-final-assets.json",
+    "status": "new",
+    "sha256": "f931e474cb0baca64eb87dbfbebdddda43ef34223cc745e9591a1ccfb4d89198"
+  },
+  {
+    "path": "docs/evidence/hybrid-final-package-tests.log",
+    "status": "new",
+    "sha256": "ca5856d79879cf64ba7a5b87e16adabf3481b09d761269c2620bd14cbf04357e"
+  },
+  {
+    "path": "docs/evidence/hybrid-final-python-tests.log",
+    "status": "new",
+    "sha256": "aec9f40550dd796edd802e4d648eadd4d8ffdedb4e0f47d3bcd75c154eac3dcf"
+  },
+  {
+    "path": "docs/evidence/hybrid-final-tests.log",
+    "status": "new",
+    "sha256": "c76a9daa741ef03f42413f8a4fd2d2686f3788e088453129fa8bdb3477f31109"
+  },
+  {
+    "path": "docs/evidence/hybrid-final-typecheck.log",
+    "status": "new",
+    "sha256": "95997c066082b19b9ad9c9d2720829182df646adc5cf287f8b01d65520c12b7c"
+  },
+  {
+    "path": "docs/evidence/hybrid-loading-check.log",
+    "status": "new",
+    "sha256": "e7a32faf1018a2acaa3ac4961718f78747d92ff54b1a857f71d85791106321c8"
+  },
+  {
+    "path": "docs/evidence/hybrid-motion-qa.log",
+    "status": "new",
+    "sha256": "25478d942b6e1ba4eb27f9197e32f6cb6bcc8c425fd11e78de02166ed60371ae"
+  },
+  {
+    "path": "docs/evidence/hybrid-motion-render.log",
+    "status": "new",
+    "sha256": "9fb0745c50dd30ce0f9e0a664b1a6a1fa597b077823c35d38d4eb422eda97eee"
+  },
+  {
+    "path": "docs/evidence/hybrid-motion-tests.log",
+    "status": "new",
+    "sha256": "229fc618e4056d118d96310fd565072b40e4fc06de8e2de4c26a52de5194cdfe"
+  },
+  {
+    "path": "docs/evidence/hybrid-refined.log",
+    "status": "new",
+    "sha256": "cb018d8664c9bc0524afa77a922f010fd690975d40ca4bc67aa84eb0a3eb49ee"
+  },
+  {
+    "path": "docs/evidence/hybrid-renewal-render.log",
+    "status": "new",
+    "sha256": "214e72fa6205630ed9ec304b2936f36e6d48f477ee5444df9d56b76710df127d"
+  },
+  {
+    "path": "docs/evidence/hybrid-renewal-staging.log",
+    "status": "new",
+    "sha256": "f89ff608191359a9414c0c3af3f23ec32efc73d0665e73a5bc41e705b372ead5"
+  },
+  {
+    "path": "docs/evidence/hybrid-review.md",
+    "status": "new",
+    "sha256": "413bd45195823415a942635b4a0e5e168b6039a5e6b2be4706c77ab7c3360c8f"
+  },
+  {
+    "path": "docs/evidence/hybrid-short-final-qa.log",
+    "status": "new",
+    "sha256": "cab477ffe59e81e6b14bfcecdea2f5e454e36bf467f9658cd33a7c3e4df84875"
+  },
+  {
+    "path": "docs/evidence/hybrid-short-preflight.json",
+    "status": "new",
+    "sha256": "c0e4699e65e06be4d3972936293e68372182113d0527569231222c16eef908b5"
+  },
+  {
+    "path": "docs/evidence/hybrid-short-preflight.log",
+    "status": "new",
+    "sha256": "d635a717de76864536bdbfda2f9bed8e5a652e6de5ff98e101413b79703930c3"
+  },
+  {
+    "path": "docs/evidence/hybrid-short-preflight.spec.json",
+    "status": "new",
+    "sha256": "c84a9f5e9d2ab09b7ab06b8682e040e5513e8960b00e8036cc65849adfc85398"
+  },
+  {
+    "path": "docs/evidence/hybrid-short-qa.log",
+    "status": "new",
+    "sha256": "cab477ffe59e81e6b14bfcecdea2f5e454e36bf467f9658cd33a7c3e4df84875"
+  },
+  {
+    "path": "docs/evidence/hybrid-short-render-final.log",
+    "status": "new",
+    "sha256": "f2c61df9d3259cfe9e4e1fd7c5b7cf7b6f37637bffc731311cd60e0aced55b57"
+  },
+  {
+    "path": "docs/evidence/hybrid-short-render-verified.log",
+    "status": "new",
+    "sha256": "f5e71da5ced2fcc5fe068e772ed131fc4517bceaf4d6d68c2465d85f0dd08532"
+  },
+  {
+    "path": "docs/evidence/hybrid-short-render.log",
+    "status": "new",
+    "sha256": "083de616ce8c86e58aa3963bdedb5373e530a47ed90c82a4c9d777f5ea474b83"
+  },
+  {
+    "path": "docs/evidence/hybrid-software30.log",
+    "status": "new",
+    "sha256": "488326383e35d10ad33b8d04f693e120bffee9016b02b39ed30536545d0d469d"
+  },
+  {
+    "path": "docs/evidence/hybrid-software60.log",
+    "status": "new",
+    "sha256": "cca1c285699e31cc39be53666f3372122ece7d024cd5254e60d7ecebc4eb6669"
+  },
+  {
+    "path": "docs/evidence/hybrid-staging.log",
+    "status": "new",
+    "sha256": "5f98a6da1e4eefdd0d884e7240c41631f16690bcb2e2b85bc37364bc98f9d5ce"
+  },
+  {
+    "path": "docs/evidence/hybrid-tests.log",
+    "status": "new",
+    "sha256": "7dc99fab925540dd57ee76f941ad02eae2af200c8fba0e3fdec09a5c3f64405e"
+  },
+  {
+    "path": "docs/evidence/hybrid-texture-red.log",
+    "status": "new",
+    "sha256": "a6b29546f68bc726fdda2e7044077c485cf486fb205e6b8c749e9aa2b7c0509e"
+  },
+  {
+    "path": "docs/evidence/hybrid-transition-check.log",
+    "status": "new",
+    "sha256": "e024e338bda4463caac83f522860a7973ba04a30d3f307a3e482717c303f6644"
+  },
+  {
+    "path": "docs/evidence/hybrid-typecheck.log",
+    "status": "new",
+    "sha256": "95997c066082b19b9ad9c9d2720829182df646adc5cf287f8b01d65520c12b7c"
+  },
+  {
+    "path": "docs/evidence/hybrid-voice-portability-green.log",
+    "status": "new",
+    "sha256": "ea1166382b5de53e5c87047d505cd68f66af032883ed9f41df16f1d200279bf6"
+  },
+  {
+    "path": "docs/evidence/hybrid-voice-portability-red.log",
+    "status": "new",
+    "sha256": "a3f7091cbb93132643ead74be83dd1cd507e79ecd65df12241ee25a55f44ee9c"
+  },
+  {
+    "path": "docs/evidence/hybrid-world-typecheck.log",
+    "status": "new",
+    "sha256": "95997c066082b19b9ad9c9d2720829182df646adc5cf287f8b01d65520c12b7c"
+  },
+  {
+    "path": "docs/V5_ANIMATION_GUIDE.md",
+    "status": "new",
+    "sha256": "2b75053c9d728b14a519c77b458a625a26e0146b8a647273d7fadc07d3036a33"
+  },
+  {
+    "path": "docs/V5_ARCHITECTURE.md",
+    "status": "changed",
+    "sha256": "ffbcfe09420ae84d92dd1cc245575c56b185cec2974fc37c1095f5b7ffedbc2a"
+  },
+  {
+    "path": "docs/V5_ASSET_INTEGRATION.md",
+    "status": "new",
+    "sha256": "b729184b0f4f3ec36250c59d31ff47db1a5bd11ce470710bc2d8041a2a83b341"
+  },
+  {
+    "path": "docs/V5_BASELINE.md",
+    "status": "new",
+    "sha256": "6edfad32e8df1d72cb38218aa249f5a6ff4b923d807c5c7908213b07fb21d283"
+  },
+  {
+    "path": "docs/V5_BENCHMARKS.md",
+    "status": "new",
+    "sha256": "79136272f30b1411dea867c98380197514effaee9a8390bcbce73dbe9061b567"
+  },
+  {
+    "path": "docs/V5_CAPABILITY_MANIFEST.md",
+    "status": "new",
+    "sha256": "504130dd1aeb91d007fec4cde2246836363ed2896db17a393ed9ec09f9e25bb3"
+  },
+  {
+    "path": "docs/V5_HANDOVER.md",
+    "status": "changed",
+    "sha256": "a0f1a536ffaf74d2da587cd4063ccee6e7ae899477789d3db0aa866f84dbb09d"
+  },
+  {
+    "path": "docs/V5_HYBRID_CONTINUATION.md",
+    "status": "new",
+    "sha256": "b38f153a7b2fcdbb6a8807a0f5b02efbfd67e834ad70110002f1497d82bb90ff"
+  },
+  {
+    "path": "docs/V5_HYBRID_GRAPHICS_GUIDE.md",
+    "status": "new",
+    "sha256": "c8909a9c39a915b79beea6362382b97036b938ea7ff6d2e5fc5700cf873af06d"
+  },
+  {
+    "path": "docs/V5_HYBRID_PLAN.md",
+    "status": "new",
+    "sha256": "bf2cb71cc2610277e4b5014d309fa0dd53956a58605286cdd70f455d5a169952"
+  },
+  {
+    "path": "docs/V5_IMPLEMENTATION_STATUS.md",
+    "status": "changed",
+    "sha256": "a877f414ac029f70e3ca32a860d6989cb20fe5aba893b9482a3886ed57b30549"
+  },
+  {
+    "path": "docs/V5_KNOWN_LIMITATIONS.md",
+    "status": "new",
+    "sha256": "a9d7944bec4cf1a52bbfd84d5247fe9be9bc9cafb2efc78ce5e6b8dd08ac8e3f"
+  },
+  {
+    "path": "docs/V5_PROCEDURAL.md",
+    "status": "new",
+    "sha256": "710fbd4770cc0e8b26dbc6fcfa4096289462c2a2d1126a25eec01b612c730e90"
+  },
+  {
+    "path": "docs/V5_PRODUCTION_WORKFLOW.md",
+    "status": "new",
+    "sha256": "14725f753e3aac595bd95eda6348ccfdb2e85891a074cd6f70c746b29b6f81dd"
+  },
+  {
+    "path": "docs/V5_QUALITY_ASSURANCE.md",
+    "status": "new",
+    "sha256": "578d12211fb6e898fb0ba1732ac8eba84055e5c28b788dd477692d2e115585b2"
+  },
+  {
+    "path": "docs/V5_RENDERING_GUIDE.md",
+    "status": "new",
+    "sha256": "4bacb82991ade35e8f65e561d8aeb7d607c299451913cec9bce8dd42f73bdd40"
+  },
+  {
+    "path": "docs/V5_VISUAL_EFFECTS_GUIDE.md",
+    "status": "new",
+    "sha256": "5899136316c70165e0aa9b7ecce2dd840e6f2b58d5efb3ddc4cf20b3cf84d544"
+  },
+  {
+    "path": "docs/V5_VISUAL_STANDARDS.md",
+    "status": "changed",
+    "sha256": "56df4167450dfeabc47472ab808ef9a28f1fabbc66f066e4c9e1966a1d4937d5"
+  },
+  {
+    "path": "engine/public/hybrid/files/10d983003bb686db4af3d35d91197fdb6144dcd15d3dcea2ef315600f51b1af5.jpg",
+    "status": "new",
+    "sha256": "10d983003bb686db4af3d35d91197fdb6144dcd15d3dcea2ef315600f51b1af5"
+  },
+  {
+    "path": "engine/public/hybrid/files/1188f103fb1e1b08793cbbe2da73440cbedfdf4eefc576429990da905964a573.jpg",
+    "status": "new",
+    "sha256": "1188f103fb1e1b08793cbbe2da73440cbedfdf4eefc576429990da905964a573"
+  },
+  {
+    "path": "engine/public/hybrid/files/4b88ed092d4391506b4760f454996f633c171332b8a68557593d6e80627fc8c0.jpg",
+    "status": "new",
+    "sha256": "4b88ed092d4391506b4760f454996f633c171332b8a68557593d6e80627fc8c0"
+  },
+  {
+    "path": "engine/public/hybrid/files/5ac472016a6740bd3c62b1d719bf128e0659022fb35853f4e847737522337ffa.jpg",
+    "status": "new",
+    "sha256": "5ac472016a6740bd3c62b1d719bf128e0659022fb35853f4e847737522337ffa"
+  },
+  {
+    "path": "engine/public/hybrid/files/5c35086e7c8e4ea746967f20bedb67e730ac5332b3370d49befbdd3295354b80.jpg",
+    "status": "new",
+    "sha256": "5c35086e7c8e4ea746967f20bedb67e730ac5332b3370d49befbdd3295354b80"
+  },
+  {
+    "path": "engine/public/hybrid/files/77c2a9b549a6a408659f8197be91945aeb0abc33e697f1dd2ce24ee8dc7c2bc0.jpg",
+    "status": "new",
+    "sha256": "77c2a9b549a6a408659f8197be91945aeb0abc33e697f1dd2ce24ee8dc7c2bc0"
+  },
+  {
+    "path": "engine/public/hybrid/files/8dd5166ddcc293cefd331d491ce6b9162bc9202ddd999ac1e4141697560d38e0.jpg",
+    "status": "new",
+    "sha256": "8dd5166ddcc293cefd331d491ce6b9162bc9202ddd999ac1e4141697560d38e0"
+  },
+  {
+    "path": "engine/public/hybrid/files/92fe2b29b1957828fb8925a57633540bbba5bf380d9285ed553443e834249352.hdr",
+    "status": "new",
+    "sha256": "92fe2b29b1957828fb8925a57633540bbba5bf380d9285ed553443e834249352"
+  },
+  {
+    "path": "engine/public/hybrid/files/9f84b7e7b5fdd2ff9798645fdec243b994fced05e543692761994b793211b5d0.jpg",
+    "status": "new",
+    "sha256": "9f84b7e7b5fdd2ff9798645fdec243b994fced05e543692761994b793211b5d0"
+  },
+  {
+    "path": "engine/public/hybrid/files/a13cd23228a4cb1bf0e342b4602d636123699cde61a2ff16bec1ce45a33ac62e.jpg",
+    "status": "new",
+    "sha256": "a13cd23228a4cb1bf0e342b4602d636123699cde61a2ff16bec1ce45a33ac62e"
+  },
+  {
+    "path": "engine/public/hybrid/files/a3e9f373d22aebc449af73f6a18c9817e2146f17e567a083609ba8fbb62a72f5.jpg",
+    "status": "new",
+    "sha256": "a3e9f373d22aebc449af73f6a18c9817e2146f17e567a083609ba8fbb62a72f5"
+  },
+  {
+    "path": "engine/public/hybrid/files/aab330227974aadbc477b2022351112f5696fa7048d99dc776c2e6f23f4e0d2a.jpg",
+    "status": "new",
+    "sha256": "aab330227974aadbc477b2022351112f5696fa7048d99dc776c2e6f23f4e0d2a"
+  },
+  {
+    "path": "engine/public/hybrid/files/b10dabea976d68baa976a0d4e8dac58789df8d26a1b50697f320106f1b00a229.jpg",
+    "status": "new",
+    "sha256": "b10dabea976d68baa976a0d4e8dac58789df8d26a1b50697f320106f1b00a229"
+  },
+  {
+    "path": "engine/public/hybrid/files/b4fe185783020d81b595397ef3b920475268a4873dc8b6efdd58f4312e07140b.jpg",
+    "status": "new",
+    "sha256": "b4fe185783020d81b595397ef3b920475268a4873dc8b6efdd58f4312e07140b"
+  },
+  {
+    "path": "engine/public/hybrid/files/c598c555f13cd5328409fd5e2a45496a26e319e52299e3959042f1449c2f1b06.jpg",
+    "status": "new",
+    "sha256": "c598c555f13cd5328409fd5e2a45496a26e319e52299e3959042f1449c2f1b06"
+  },
+  {
+    "path": "engine/public/hybrid/files/ccc9c3ce56423720b09399c2351537207cd5a65f859f9e6e2f30922762f3abd4.glb",
+    "status": "new",
+    "sha256": "ccc9c3ce56423720b09399c2351537207cd5a65f859f9e6e2f30922762f3abd4"
+  },
+  {
+    "path": "engine/public/hybrid/files/f54890d8dd352c8668d643adaa0ad66bd5a3b62995198b7dfb518fa59efebca2.jpg",
+    "status": "new",
+    "sha256": "f54890d8dd352c8668d643adaa0ad66bd5a3b62995198b7dfb518fa59efebca2"
+  },
+  {
+    "path": "engine/public/hybrid/registry.json",
+    "status": "new",
+    "sha256": "590d2766a977a23622243c44c9fa947c8b4800f50f5aae122054d97a09d37fcf"
+  },
+  {
+    "path": "engine/scripts/finalize-audio.mjs",
+    "status": "changed",
+    "sha256": "f666b81268eb27da13946d3c9c5ccec3d7f9a1a5231217f0654f868f8eba9dee"
+  },
+  {
+    "path": "engine/scripts/preflight-director.cjs",
+    "status": "changed",
+    "sha256": "b4d1bf4a6bbd68a8db60156a85c47b985c429ca243049b25554c3775bb6fe535"
+  },
+  {
+    "path": "engine/scripts/render-demo.mjs",
+    "status": "changed",
+    "sha256": "6ec8176e349425595307e06d6a1134ba9bffaff8292737c4006c8f2fc99d5ea7"
+  },
+  {
+    "path": "engine/src/productions/last-light/index.tsx",
+    "status": "new",
+    "sha256": "f0fe44384bd126af08a2bd0f2fcc5e8e2bb36b693c5adc073a4d3c42756eda5c"
+  },
+  {
+    "path": "engine/src/productions/last-light/Worlds.tsx",
+    "status": "new",
+    "sha256": "d6840e2dd1d072ee8e60ac6436efaf49f4079d2222acbfaeef3ed66bb363233c"
+  },
+  {
+    "path": "engine/src/Root.tsx",
+    "status": "changed",
+    "sha256": "406644d03d1036373b6f14a16d531c023976f06411d6b6ce965a43b5bd5245bb"
+  },
+  {
+    "path": "engine/src/v5/CinemaPost.tsx",
+    "status": "changed",
+    "sha256": "9200c3b8917a2c09f201d8c4ebcf3c8c68918b71b176441034c6c46a1cb2d63e"
+  },
+  {
+    "path": "engine/src/v5/CinematicScene.tsx",
+    "status": "changed",
+    "sha256": "96c39dffbb04d6ead7dbc54f27649e100535ffe402d24c8eae38493ab37cede9"
+  },
+  {
+    "path": "engine/src/v5/cinematicTimeline.ts",
+    "status": "changed",
+    "sha256": "900c64ddeca3b7501a2a67a49568446b3b3d6764e57d600ddc44229e64bfdbe6"
+  },
+  {
+    "path": "engine/src/v5/DirectedProduction.tsx",
+    "status": "changed",
+    "sha256": "73c701eff1a79fc5b9182fac5e8942a61f3c2ac8fd2854db2889bf9688591676"
+  },
+  {
+    "path": "engine/src/v5/HybridAssets.tsx",
+    "status": "new",
+    "sha256": "4ad99d83bf129384fa32a7eacba1772c40b1ab5a1a6bd53e06afca3b82ef842b"
+  },
+  {
+    "path": "engine/src/v5/hybridProduction.ts",
+    "status": "new",
+    "sha256": "1dca29f820b0c341d492124c1212985cac5b0a744a1fe623162aaabb995218c7"
+  },
+  {
+    "path": "engine/src/v5/hybridRegistry.ts",
+    "status": "new",
+    "sha256": "3bc62a68b6078e43d2dc025c3c057aa6bfd4eb4cc814950dd50fb890f25116b1"
+  },
+  {
+    "path": "engine/src/v5/procedural.ts",
+    "status": "new",
+    "sha256": "2446dfd53ee59acd3d71e8a050540786aa2fa907e705035038f06d9e236f691e"
+  },
+  {
+    "path": "engine/src/v5/ProceduralWorld.tsx",
+    "status": "new",
+    "sha256": "b205dc0ce03441fef63db186f59f87f1d9b0cfa046d38dbd16a46336856d44c8"
+  },
+  {
+    "path": "engine/src/v5/sceneSpec.ts",
+    "status": "changed",
+    "sha256": "a84293996862e53bb334a7b774a805b2474fe3c81c908953eefedc193b34a205"
+  },
+  {
+    "path": "engine/src/v5/sceneValidation.ts",
+    "status": "changed",
+    "sha256": "92103e9a8b1dbafd1e34f932252abb9f1fd5d914026f228e59c184a56c5600e3"
+  },
+  {
+    "path": "engine/src/videos/AnimationV5Showcase.tsx",
+    "status": "changed",
+    "sha256": "5923e4f17a568bf6efa1036dcd94bca1c3989dbb6041b5ee259f88e03099b0e8"
+  },
+  {
+    "path": "engine/src/videos/HybridMotion.tsx",
+    "status": "new",
+    "sha256": "46506015881c4ecf9f25883f4298992da6934a7b0e5a86b8b74eaafb1e9b1014"
+  },
+  {
+    "path": "engine/tests/audioMux.test.cjs",
+    "status": "new",
+    "sha256": "74ebe8f0b9a3f8564cdcf1baec4a4dca2f6d5c553c3adfe597dae89037fa1529"
+  },
+  {
+    "path": "engine/tests/customProduction.test.cjs",
+    "status": "new",
+    "sha256": "992103a26a273adaae5de1bd6268f3b9b10877b216f2a2bc0674e3e5046f35d7"
+  },
+  {
+    "path": "engine/tests/hybrid.test.cjs",
+    "status": "new",
+    "sha256": "332a6613b968ceed8d4f3cb0b4a4c6047883a8df70217e4131e4a225af3a706c"
+  },
+  {
+    "path": "engine/tests/procedural.test.cjs",
+    "status": "new",
+    "sha256": "e81a209882c90ba1a89274233a0dd95170afb4f86f933de272df2d9d17947255"
+  },
+  {
+    "path": "MASTER-PROMPT.md",
+    "status": "changed",
+    "sha256": "d51c017aa0227089ddfd5210fe5ca21524c6a05a1c36daa835895576a568b166"
+  },
+  {
+    "path": "rules/ACTION-LIBRARY.md",
+    "status": "changed",
+    "sha256": "ac4459d99cef8a083f5bc81d618de845b0f49b15bdaab12ec33d016971c330ba"
+  },
+  {
+    "path": "rules/CREATIVE-FREEDOM.md",
+    "status": "changed",
+    "sha256": "8e69ad04d6f9ae6e864ce8f84e5e93ca158b6ec36e9d70ffb4ec05de13135b75"
+  },
+  {
+    "path": "rules/QUALITY-CHECKLIST.md",
+    "status": "changed",
+    "sha256": "5820a581266f1ab5fa2d925401dab842238ea79b1e1b2a9e052c2aace4f80c0b"
+  },
+  {
+    "path": "rules/RULES.md",
+    "status": "changed",
+    "sha256": "4e93460608980c8d6df736d60efcd2f9ca85260c1ab0e13e8898c4f209052546"
+  },
+  {
+    "path": "rules/STYLE-RULES-v2.md",
+    "status": "changed",
+    "sha256": "86d275f59f0ce8b06b2eec868cf48a0f65319ef02fa3fef0e3d3002b6b6b3a90"
+  },
+  {
+    "path": "rules/STYLE-SPEC.md",
+    "status": "changed",
+    "sha256": "c8638821640050a8df78acef572a61c03675570d6ea55280b9d3e0183e49e94f"
+  },
+  {
+    "path": "rules/V5-PRODUCTION.md",
+    "status": "changed",
+    "sha256": "6df0700dc03e58ecfcefa98f1fef9d51c2de5e5a5d9832134c99cf490ffd0260"
+  },
+  {
+    "path": "START-HERE.md",
+    "status": "changed",
+    "sha256": "3c0409c6ea03c08d7c793bdbe0d7df266df9461e0e62c7dec49f973761ef8b66"
+  },
+  {
+    "path": "tools/assemble_hybrid.py",
+    "status": "new",
+    "sha256": "ebc57648fef7266362e94aef311bffaee9a2715f02b58eb968d6f03cd942caa1"
+  },
+  {
+    "path": "tools/hybrid_assets.py",
+    "status": "new",
+    "sha256": "89ec21f2af734de6cf81a5408e79ad75dba52036639b2e005647a4a229b8d444"
+  },
+  {
+    "path": "tools/package_v5.py",
+    "status": "changed",
+    "sha256": "65729d46c287f3f670c410b6980de5ae2d0ca19b1746622501a2502ab4982c06"
+  },
+  {
+    "path": "tools/prep_voice.py",
+    "status": "changed",
+    "sha256": "8c721d2017928ee3e2eec074e043d589ab2bfa022f4e2db58e8ecd6ce04a83ca"
+  },
+  {
+    "path": "tools/test_hybrid_assets.py",
+    "status": "new",
+    "sha256": "74d31956aa9ece8ce58fb9b66fc5f9a97866df90a42e7392f5990bc61b065f79"
+  },
+  {
+    "path": "tools/test_voice_portability.py",
+    "status": "new",
+    "sha256": "47c00c15f92b2097b8937975f301a3ab269cd636d1115d2dc17fe33da6bfc9d4"
+  },
+  {
+    "path": "tools/voice/align.py",
+    "status": "changed",
+    "sha256": "1d72ce192881003b0b5901385b9b57f520ecb82108d9005bf9ccef2a2cff01f5"
+  }
+]

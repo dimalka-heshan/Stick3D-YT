@@ -1,0 +1,4 @@
+{"id":"CinematicV5Showcase60","output":"../99-exports/v5/phase4/CinematicV5-60fps-sample.mp4","frameRange":[800,847],"concurrency":2,"chromiumOptions":{"gl":"angle"}}
+{"renderedFrames":0,"encodedFrames":0,"elapsedSeconds":3}
+{"renderedFrames":30,"encodedFrames":0,"elapsedSeconds":12}
+{"id":"CinematicV5Showcase60","output":"../99-exports/v5/phase4/CinematicV5-60fps-sample.mp4","width":1080,"height":1920,"fps":60,"frames":48,"concurrency":2,"options":{"chromiumOptions":{"gl":"angle"}},"muted":true,"elapsedSeconds":16.9290893}

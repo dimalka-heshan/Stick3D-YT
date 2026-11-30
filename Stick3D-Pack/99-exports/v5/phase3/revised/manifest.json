@@ -1,0 +1,68 @@
+{
+  "composition": "AnimationV5Showcase",
+  "scale": 0.5,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 165,
+      "output": "..\\99-exports\\v5\\phase3\\revised\\f0165.png",
+      "sha256": "65197be817e48a2e5dfbdc00e682a9b5529ad804daa4519146f5d77848638228",
+      "seconds": 0.7479287999999997
+    },
+    {
+      "frame": 285,
+      "output": "..\\99-exports\\v5\\phase3\\revised\\f0285.png",
+      "sha256": "764a3425acdd9c596671a6cf0d903e760525955d471667aa17ec228cfef693be",
+      "seconds": 0.6554472000000006
+    },
+    {
+      "frame": 645,
+      "output": "..\\99-exports\\v5\\phase3\\revised\\f0645.png",
+      "sha256": "ef59584b4e190e49c1b183c10f260b9ed2cc863ba3ce75aaa146b05463732c39",
+      "seconds": 0.6429437000000007
+    },
+    {
+      "frame": 660,
+      "output": "..\\99-exports\\v5\\phase3\\revised\\f0660.png",
+      "sha256": "34470684dba07ec720e26a13fcb0a8006393b7ccea01af44793d8af008999c95",
+      "seconds": 0.6501559000000007
+    },
+    {
+      "frame": 765,
+      "output": "..\\99-exports\\v5\\phase3\\revised\\f0765.png",
+      "sha256": "221072ca4900da0dbef07cacf6f4932675b353dab99271ebafca50f6e9f36c53",
+      "seconds": 0.6521842999999999
+    },
+    {
+      "frame": 1005,
+      "output": "..\\99-exports\\v5\\phase3\\revised\\f1005.png",
+      "sha256": "e2dab2937f021a1d26a8a70c3664e86399b849d2692fe7541fbb10e0eaa9bd42",
+      "seconds": 0.6806410999999998
+    },
+    {
+      "frame": 1130,
+      "output": "..\\99-exports\\v5\\phase3\\revised\\f1130.png",
+      "sha256": "a8d6c98835c29bcddc5e82f3c38f38faf89fc17b5a4b5868c2b7877c8753f1c5",
+      "seconds": 0.7025111999999999
+    },
+    {
+      "frame": 1250,
+      "output": "..\\99-exports\\v5\\phase3\\revised\\f1250.png",
+      "sha256": "b29bf3d9e9085c8326ffa475c98c514e1fa3b895be77438bae90360ed054e279",
+      "seconds": 0.6801154999999999
+    },
+    {
+      "frame": 1370,
+      "output": "..\\99-exports\\v5\\phase3\\revised\\f1370.png",
+      "sha256": "8a78c836fc42187068aa21b385ac98e438d376a2f44245345a2215dafd0cd664",
+      "seconds": 0.6527824000000001
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

@@ -1,0 +1,10 @@
+test_archive_excludes_runtime_and_verifies_source_hashes (test_package_v5.PackageTests.test_archive_excludes_runtime_and_verifies_source_hashes) ... ok
+test_actual_decode_and_sheet_paths_ignore_untrusted_story_identifiers (test_verify_v5_production.InspectionTests.test_actual_decode_and_sheet_paths_ignore_untrusted_story_identifiers) ... ok
+test_dark_and_clipped_images_are_measured_without_claiming_semantic_quality (test_verify_v5_production.InspectionTests.test_dark_and_clipped_images_are_measured_without_claiming_semantic_quality) ... ok
+test_full_decode_count_and_fps_cannot_be_substituted_by_container_duration (test_verify_v5_production.InspectionTests.test_full_decode_count_and_fps_cannot_be_substituted_by_container_duration) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.704s
+
+OK
+{"frames": 30, "fps": 30, "seconds": 1, "audio_streams": 0, "samples": 6, "warnings": 0, "output": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpg9bdirdv\\qa"}

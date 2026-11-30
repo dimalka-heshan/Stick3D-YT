@@ -1,0 +1,12 @@
+file:///C:/Dimalka/yt/Stick3D/Stick3D-Pack/engine/scripts/assets.mjs:15
+  if(!fs.existsSync(full) || !fs.statSync(full).isFile()) throw new Error(`Missing required asset for ${id}: public/${asset}. Restore the real production asset before rendering; no fallback audio is generated.`);
+                                                                ^
+
+Error: Missing required asset for NvidiaV4: public/mix.wav. Restore the real production asset before rendering; no fallback audio is generated.
+    at validateAssets (file:///C:/Dimalka/yt/Stick3D/Stick3D-Pack/engine/scripts/assets.mjs:15:65)
+    at file:///C:/Dimalka/yt/Stick3D/Stick3D-Pack/engine/scripts/render-demo.mjs:8:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v26.5.0

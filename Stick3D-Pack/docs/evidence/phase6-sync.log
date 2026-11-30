@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\verify_v5_sync.py", line 13, in <module>
+    assert len(onsets)==2 and all(abs(a-b)<=1/30 for a,b in zip(onsets,[1,3])),onsets
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [1.04, 3.04]

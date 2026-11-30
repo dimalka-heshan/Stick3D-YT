@@ -1,0 +1,4 @@
+Render options: {"chromiumOptions":{"gl":"swangle"}}
+{"frame":30,"output":"..\\99-exports\\v5\\phase3\\software30\\f0030.png","sha256":"504cf6e39344e0f9a599f16f8c7e162d907a2ef4709765e17258f8799b4d7196","seconds":1.1387936}
+{"frame":1554,"output":"..\\99-exports\\v5\\phase3\\software30\\f1554.png","sha256":"c5a2ab79896b67929fb3fe0811117f9433bcc044ec08ef2db98d9496bee81375","seconds":3.5255514}
+{"frame":30,"output":"..\\99-exports\\v5\\phase3\\software30\\f0030.png","sha256":"504cf6e39344e0f9a599f16f8c7e162d907a2ef4709765e17258f8799b4d7196","seconds":4.4731103}

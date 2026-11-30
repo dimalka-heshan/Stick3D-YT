@@ -1,0 +1,14 @@
+{
+  "output": "C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\99-exports\\v5\\phase3\\AnimationV5Library.mp4",
+  "frames": 1650,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "method": "Lossless concat: original frames 0-839 and 840-1649.",
+  "parts": [
+    "library-part1.mp4",
+    "library-part2.mp4"
+  ],
+  "muted": true,
+  "verifiedDecodedFrames": 1650
+}

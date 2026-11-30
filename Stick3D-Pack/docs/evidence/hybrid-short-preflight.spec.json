@@ -1,0 +1,951 @@
+{
+  "version": 1,
+  "id": "HybridShort",
+  "title": "The Last Light",
+  "context": "A keeper carries a fading living light across the city and returns it to the rain. Six connected locations, one persistent identity and hand-carried lantern.",
+  "duration": 36,
+  "fps": 30,
+  "quality": "cinematic",
+  "captions": false,
+  "actors": [
+    {
+      "id": "keeper",
+      "profile": "engineer",
+      "position": [
+        -0.65,
+        0.025,
+        0
+      ],
+      "yaw": 0.12,
+      "scale": 1,
+      "travel": [
+        {
+          "start": 1,
+          "end": 3,
+          "gait": "walk",
+          "speed": 0.36,
+          "turn": 0
+        },
+        {
+          "start": 13,
+          "end": 15,
+          "gait": "walk",
+          "speed": 0.36,
+          "turn": 0
+        }
+      ],
+      "gestures": [
+        {
+          "start": 7,
+          "end": 10,
+          "id": "thinking",
+          "intensity": 0.4
+        },
+        {
+          "start": 25,
+          "end": 28,
+          "id": "fear",
+          "intensity": 0.32
+        },
+        {
+          "start": 32,
+          "end": 35,
+          "id": "happiness",
+          "intensity": 0.45
+        }
+      ],
+      "reaches": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "living-light",
+      "asset": "lantern",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.75,
+      "anchor": "grip",
+      "orientation": "upright",
+      "heldBy": {
+        "actor": "keeper",
+        "socket": "handL"
+      },
+      "ownership": [],
+      "solid": false,
+      "practical": {
+        "color": "#a2ffc5",
+        "intensity": 0.45,
+        "offset": [
+          0,
+          -0.3,
+          0
+        ]
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "rainforest",
+      "start": 0,
+      "end": 6,
+      "objective": "A keeper discovers a fading bioluminescent seed in the forest.",
+      "environment": "forest",
+      "lighting": "daylight",
+      "actors": [
+        "keeper"
+      ],
+      "objects": [
+        "living-light"
+      ],
+      "grade": {
+        "contrast": 1.06,
+        "saturation": 1.08,
+        "warmth": 0,
+        "vibrance": 0.12,
+        "bloom": 0.09,
+        "vignette": 0.12,
+        "grain": 0.003
+      },
+      "customWorld": "rainforest",
+      "lightAdjustment": {
+        "fillIntensity": 0.7,
+        "ambient": 0.72,
+        "exposure": -0.15
+      },
+      "obstacles": [],
+      "effects": [
+        {
+          "kind": "motes",
+          "start": 0,
+          "duration": 6,
+          "origin": [
+            0,
+            1,
+            0
+          ],
+          "extent": [
+            8,
+            5,
+            10
+          ],
+          "count": 32,
+          "strength": 0.18,
+          "seed": 19,
+          "wind": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "concepts": [],
+      "shots": [
+        {
+          "id": "rainforest-establish",
+          "start": 0,
+          "end": 3,
+          "intent": "establish",
+          "motivation": "Place the keeper and carried light within a distinct story location.",
+          "subject": {
+            "actor": "keeper",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "actor": "keeper",
+              "point": "root"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.28,
+                "pitch": 0.1,
+                "distance": 13.5,
+                "fov": 44
+              },
+              {
+                "time": 3,
+                "yaw": 0.18,
+                "pitch": 0.08,
+                "distance": 12.3
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "rainforest-action",
+          "start": 3,
+          "end": 6,
+          "intent": "action",
+          "motivation": "Bring the hand-carried light and the keeper reaction forward while the environment continues moving.",
+          "subject": {
+            "actor": "keeper",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "object": "living-light"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.18,
+                "pitch": 0.02,
+                "distance": 9.2,
+                "fov": 42
+              },
+              {
+                "time": 3,
+                "yaw": -0.28,
+                "pitch": 0.02,
+                "distance": 8.6
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "historical-city",
+      "start": 6,
+      "end": 12,
+      "objective": "An old botanical archive reveals the seed needs a storm to awaken.",
+      "environment": "forest",
+      "lighting": "historical",
+      "actors": [
+        "keeper"
+      ],
+      "objects": [
+        "living-light"
+      ],
+      "grade": {
+        "contrast": 1.06,
+        "saturation": 1.08,
+        "warmth": 0.3,
+        "vibrance": 0.12,
+        "bloom": 0.09,
+        "vignette": 0.12,
+        "grain": 0.003
+      },
+      "customWorld": "historical-city",
+      "lightAdjustment": {
+        "fillIntensity": 0.7,
+        "ambient": 0.72,
+        "exposure": -0.15
+      },
+      "obstacles": [],
+      "effects": [
+        {
+          "kind": "motes",
+          "start": 6,
+          "duration": 6,
+          "origin": [
+            0,
+            1,
+            0
+          ],
+          "extent": [
+            8,
+            5,
+            10
+          ],
+          "count": 32,
+          "strength": 0.18,
+          "seed": 19,
+          "wind": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "concepts": [],
+      "shots": [
+        {
+          "id": "historical-city-establish",
+          "start": 6,
+          "end": 9,
+          "intent": "establish",
+          "motivation": "Place the keeper and carried light within a distinct story location.",
+          "subject": {
+            "actor": "keeper",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "actor": "keeper",
+              "point": "root"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.28,
+                "pitch": 0.1,
+                "distance": 13.5,
+                "fov": 44
+              },
+              {
+                "time": 3,
+                "yaw": 0.18,
+                "pitch": 0.08,
+                "distance": 12.3
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "historical-city-action",
+          "start": 9,
+          "end": 12,
+          "intent": "action",
+          "motivation": "Bring the hand-carried light and the keeper reaction forward while the environment continues moving.",
+          "subject": {
+            "actor": "keeper",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "object": "living-light"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.18,
+                "pitch": 0.02,
+                "distance": 9.2,
+                "fov": 42
+              },
+              {
+                "time": 3,
+                "yaw": -0.28,
+                "pitch": 0.02,
+                "distance": 8.6
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        }
+      ],
+      "continuityReason": "The carried light and keeper continue the journey into the next location; the cut advances story time."
+    },
+    {
+      "id": "neon-city",
+      "start": 12,
+      "end": 18,
+      "objective": "The keeper carries its light through a city losing power.",
+      "environment": "forest",
+      "lighting": "night",
+      "actors": [
+        "keeper"
+      ],
+      "objects": [
+        "living-light"
+      ],
+      "grade": {
+        "contrast": 1.06,
+        "saturation": 1.08,
+        "warmth": -0.15,
+        "vibrance": 0.12,
+        "bloom": 0.2,
+        "vignette": 0.12,
+        "grain": 0.003
+      },
+      "customWorld": "neon-city",
+      "lightAdjustment": {
+        "fillIntensity": 0.7,
+        "ambient": 0.55,
+        "exposure": -0.2
+      },
+      "obstacles": [],
+      "effects": [
+        {
+          "kind": "motes",
+          "start": 12,
+          "duration": 6,
+          "origin": [
+            0,
+            1,
+            0
+          ],
+          "extent": [
+            8,
+            5,
+            10
+          ],
+          "count": 32,
+          "strength": 0.18,
+          "seed": 19,
+          "wind": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "concepts": [],
+      "shots": [
+        {
+          "id": "neon-city-establish",
+          "start": 12,
+          "end": 15,
+          "intent": "establish",
+          "motivation": "Place the keeper and carried light within a distinct story location.",
+          "subject": {
+            "actor": "keeper",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "actor": "keeper",
+              "point": "root"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.28,
+                "pitch": 0.1,
+                "distance": 13.5,
+                "fov": 44
+              },
+              {
+                "time": 3,
+                "yaw": 0.18,
+                "pitch": 0.08,
+                "distance": 12.3
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "neon-city-action",
+          "start": 15,
+          "end": 18,
+          "intent": "action",
+          "motivation": "Bring the hand-carried light and the keeper reaction forward while the environment continues moving.",
+          "subject": {
+            "actor": "keeper",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "object": "living-light"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.18,
+                "pitch": 0.02,
+                "distance": 9.2,
+                "fov": 42
+              },
+              {
+                "time": 3,
+                "yaw": -0.28,
+                "pitch": 0.02,
+                "distance": 8.6
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        }
+      ],
+      "continuityReason": "The carried light and keeper continue the journey into the next location; the cut advances story time."
+    },
+    {
+      "id": "interior",
+      "start": 18,
+      "end": 24,
+      "objective": "A conservatory protects the fragile seed before the return journey.",
+      "environment": "forest",
+      "lighting": "interior",
+      "actors": [
+        "keeper"
+      ],
+      "objects": [
+        "living-light"
+      ],
+      "grade": {
+        "contrast": 1.06,
+        "saturation": 1.08,
+        "warmth": 0,
+        "vibrance": 0.12,
+        "bloom": 0.09,
+        "vignette": 0.12,
+        "grain": 0.003
+      },
+      "customWorld": "interior",
+      "lightAdjustment": {
+        "fillIntensity": 0.7,
+        "ambient": 0.72,
+        "exposure": -0.15
+      },
+      "obstacles": [],
+      "effects": [
+        {
+          "kind": "motes",
+          "start": 18,
+          "duration": 6,
+          "origin": [
+            0,
+            1,
+            0
+          ],
+          "extent": [
+            8,
+            5,
+            10
+          ],
+          "count": 32,
+          "strength": 0.18,
+          "seed": 19,
+          "wind": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "concepts": [],
+      "shots": [
+        {
+          "id": "interior-establish",
+          "start": 18,
+          "end": 21,
+          "intent": "establish",
+          "motivation": "Place the keeper and carried light within a distinct story location.",
+          "subject": {
+            "actor": "keeper",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "actor": "keeper",
+              "point": "root"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.28,
+                "pitch": 0.1,
+                "distance": 13.5,
+                "fov": 44
+              },
+              {
+                "time": 3,
+                "yaw": 0.18,
+                "pitch": 0.08,
+                "distance": 12.3
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "interior-action",
+          "start": 21,
+          "end": 24,
+          "intent": "action",
+          "motivation": "Bring the hand-carried light and the keeper reaction forward while the environment continues moving.",
+          "subject": {
+            "actor": "keeper",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "object": "living-light"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.18,
+                "pitch": 0.02,
+                "distance": 9.2,
+                "fov": 42
+              },
+              {
+                "time": 3,
+                "yaw": -0.28,
+                "pitch": 0.02,
+                "distance": 8.6
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        }
+      ],
+      "continuityReason": "The carried light and keeper continue the journey into the next location; the cut advances story time."
+    },
+    {
+      "id": "storm",
+      "start": 24,
+      "end": 30,
+      "objective": "Rain and lightning recharge the seed as the keeper shelters it.",
+      "environment": "forest",
+      "lighting": "dramatic",
+      "actors": [
+        "keeper"
+      ],
+      "objects": [
+        "living-light"
+      ],
+      "grade": {
+        "contrast": 1.06,
+        "saturation": 1.08,
+        "warmth": 0,
+        "vibrance": 0.12,
+        "bloom": 0.09,
+        "vignette": 0.12,
+        "grain": 0.003
+      },
+      "customWorld": "storm",
+      "lightAdjustment": {
+        "fillIntensity": 0.7,
+        "ambient": 0.72,
+        "exposure": -0.15
+      },
+      "obstacles": [],
+      "effects": [
+        {
+          "kind": "rain",
+          "start": 24,
+          "duration": 6,
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "extent": [
+            15,
+            9,
+            16
+          ],
+          "count": 230,
+          "strength": 0.65,
+          "seed": 19,
+          "wind": [
+            1,
+            0,
+            0
+          ]
+        }
+      ],
+      "concepts": [],
+      "shots": [
+        {
+          "id": "storm-establish",
+          "start": 24,
+          "end": 27,
+          "intent": "establish",
+          "motivation": "Place the keeper and carried light within a distinct story location.",
+          "subject": {
+            "actor": "keeper",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "actor": "keeper",
+              "point": "root"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.28,
+                "pitch": 0.1,
+                "distance": 13.5,
+                "fov": 44
+              },
+              {
+                "time": 3,
+                "yaw": 0.18,
+                "pitch": 0.08,
+                "distance": 12.3
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "storm-action",
+          "start": 27,
+          "end": 30,
+          "intent": "reaction",
+          "motivation": "Bring the hand-carried light and the keeper reaction forward while the environment continues moving.",
+          "subject": {
+            "actor": "keeper",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "object": "living-light"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.18,
+                "pitch": 0.02,
+                "distance": 9.2,
+                "fov": 42
+              },
+              {
+                "time": 3,
+                "yaw": -0.28,
+                "pitch": 0.02,
+                "distance": 8.6
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        }
+      ],
+      "continuityReason": "The carried light and keeper continue the journey into the next location; the cut advances story time."
+    },
+    {
+      "id": "renewal",
+      "start": 30,
+      "end": 36,
+      "objective": "Back at the forest, its restored light reveals new growth.",
+      "environment": "forest",
+      "lighting": "sunset",
+      "actors": [
+        "keeper"
+      ],
+      "objects": [
+        "living-light"
+      ],
+      "grade": {
+        "contrast": 1.06,
+        "saturation": 1.08,
+        "warmth": 0,
+        "vibrance": 0.12,
+        "bloom": 0.09,
+        "vignette": 0.12,
+        "grain": 0.003
+      },
+      "customWorld": "renewal",
+      "lightAdjustment": {
+        "fillIntensity": 0.7,
+        "ambient": 0.72,
+        "exposure": -0.15
+      },
+      "obstacles": [],
+      "effects": [
+        {
+          "kind": "motes",
+          "start": 30,
+          "duration": 6,
+          "origin": [
+            0,
+            1,
+            0
+          ],
+          "extent": [
+            8,
+            5,
+            10
+          ],
+          "count": 32,
+          "strength": 0.18,
+          "seed": 19,
+          "wind": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "concepts": [],
+      "shots": [
+        {
+          "id": "renewal-establish",
+          "start": 30,
+          "end": 33,
+          "intent": "establish",
+          "motivation": "Place the keeper and carried light within a distinct story location.",
+          "subject": {
+            "actor": "keeper",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "actor": "keeper",
+              "point": "root"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.28,
+                "pitch": 0.1,
+                "distance": 13.5,
+                "fov": 44
+              },
+              {
+                "time": 3,
+                "yaw": 0.18,
+                "pitch": 0.08,
+                "distance": 12.3
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "renewal-action",
+          "start": 33,
+          "end": 36,
+          "intent": "action",
+          "motivation": "Bring the hand-carried light and the keeper reaction forward while the environment continues moving.",
+          "subject": {
+            "actor": "keeper",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "object": "living-light"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.18,
+                "pitch": 0.02,
+                "distance": 9.2,
+                "fov": 42
+              },
+              {
+                "time": 3,
+                "yaw": -0.28,
+                "pitch": 0.02,
+                "distance": 8.6
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        }
+      ],
+      "continuityReason": "The carried light and keeper continue the journey into the next location; the cut advances story time."
+    }
+  ],
+  "continuity": {
+    "maxRootSpeed": 8,
+    "maxPropSpeed": 10
+  }
+}

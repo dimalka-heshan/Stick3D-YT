@@ -1,0 +1,27 @@
+
+> engine@1.0.0 test
+> tsc -p tsconfig.test.json && node --test tests/*.test.cjs
+
+✔ video preflight exposes missing required audio instead of entering a stalled render (10.609ms)
+✔ archived V4 production and all reusable components remain byte-identical (4.4122ms)
+✔ portable renderer validates backend and explicit browser failures (3.0523ms)
+✔ hierarchy has one root and every joint connects to an earlier parent (1.3976ms)
+✔ neutral sole is grounded and head top matches configured height (1.3656ms)
+✔ FK inherits parent rotation without stretching a single bone (1.0958ms)
+✔ world transform and socket inherit translation, yaw and uniform scale exactly once (0.6448ms)
+✔ socket offsets rotate with wrist and reject missing sockets (0.4219ms)
+✔ constraints prevent elbow hyperextension and invalid input fails explicitly (0.8371ms)
+✔ two bone IK reaches targets and preserves lengths at singular/unreachable targets (0.4634ms)
+✔ arm IK operates under a rotated torso and reports constrained residual (0.9121ms)
+✔ pose blending has exact endpoints without mutating presets (0.4416ms)
+✔ timeline is random-access deterministic and equivalent at 30/60 fps (1.2269ms)
+✔ demo transitions keep feet grounded and hands continuous, including entering/leaving IK (44.674ms)
+✔ single torso skin follows instance transform and can seek back without cumulative deformation (8.767ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 203.2382

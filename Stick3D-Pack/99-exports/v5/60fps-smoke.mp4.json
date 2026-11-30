@@ -1,0 +1,16 @@
+{
+  "id": "CharacterV5Demo60",
+  "output": "../99-exports/v5/60fps-smoke.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "frames": 12,
+  "concurrency": 2,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    }
+  },
+  "elapsedSeconds": 15.4432919,
+  "postprocess": "Removed Remotion-generated silent AAC by lossless video stream copy; demo intentionally has no soundtrack."
+}

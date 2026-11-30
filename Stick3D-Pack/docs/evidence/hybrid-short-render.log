@@ -1,0 +1,25 @@
+{"id":"HybridShort","ok":true,"frames":1080,"issues":0,"report":"../99-exports/v5/hybrid/HybridShort.mp4.preflight.json"}
+{"id":"HybridShort","output":"../99-exports/v5/hybrid/HybridShort.mp4","concurrency":2,"scale":1,"chromiumOptions":{"gl":"angle"}}
+C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\bundler\dist\bundle.js:165
+        throw new Error(errors[0].message + '\n' + errors[0].details);
+              ^
+
+Error: Module build failed (from ./node_modules/@remotion/bundler/dist/esbuild-loader/index.js):
+Error: Transform failed with 1 error:
+C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\src\productions\last-light\Worlds.tsx:92:242: ERROR: Unexpected ">"
+    at failureErrorWithLog (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\esbuild\lib\main.js:1476:15)
+    at C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\esbuild\lib\main.js:755:50
+    at responseCallbacks.<computed> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\esbuild\lib\main.js:622:9)
+    at handleIncomingPacket (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\esbuild\lib\main.js:677:12)
+    at Socket.readFromStdout (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\esbuild\lib\main.js:600:7)
+    at Socket.emit (node:events:509:20)
+    at addChunk (node:internal/streams/readable:568:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:519:3)
+    at Readable.push (node:internal/streams/readable:399:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+undefined
+    at internalBundle (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\bundler\dist\bundle.js:165:15)
+    at async bundle (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\bundler\dist\bundle.js:249:20)
+    at async file:///C:/Dimalka/yt/Stick3D/Stick3D-Pack/engine/scripts/render-demo.mjs:25:16
+
+Node.js v26.5.0

@@ -1,0 +1,371 @@
+{
+  "date": "2026-11-28",
+  "status": "Hybrid foundation implemented and locally validated; broad Ultimate artistic/advanced-feature goals remain partial per known-limits matrix",
+  "nodeTests": 76,
+  "pythonTests": 27,
+  "typecheck": "passed",
+  "videos": [
+    {
+      "path": "99-exports/v5/hybrid/HybridShort.mp4",
+      "sha256": "dea1892c7319a47368ca5aab15b46754cf63c0ffb6a7bd088f900420314ea40e",
+      "bytes": 55377103,
+      "review": "hybrid-review.md",
+      "metadata": {
+        "frames": 1080,
+        "fps": 30,
+        "seconds": 36,
+        "audio_streams": 0
+      }
+    },
+    {
+      "path": "99-exports/v5/hybrid/HybridMotion.mp4",
+      "sha256": "248f28517af31d7a320e82e279d77b473d7edeb9a02f317246456552db3f307b",
+      "bytes": 17879967,
+      "review": "hybrid-review.md",
+      "metadata": {
+        "id": "HybridMotion",
+        "output": "../99-exports/v5/hybrid/HybridMotion.mp4",
+        "width": 1080,
+        "height": 1920,
+        "scale": 1,
+        "fps": 30,
+        "frames": 1560,
+        "concurrency": 2,
+        "options": {
+          "chromiumOptions": {
+            "gl": "angle"
+          }
+        },
+        "muted": true,
+        "audioPipeline": "remotion",
+        "elapsedSeconds": 481.2260271
+      }
+    },
+    {
+      "path": "99-exports/v5/hybrid/HybridShort60-sample.mp4",
+      "sha256": "5c6747a6402f142d4105041b9c7198aea75dcbd8d9ca05c419b027a6c3a3be44",
+      "bytes": 728340,
+      "review": "hybrid-review.md",
+      "metadata": {
+        "id": "HybridShort60",
+        "output": "../99-exports/v5/hybrid/HybridShort60-sample.mp4",
+        "width": 1080,
+        "height": 1920,
+        "scale": 1,
+        "fps": 60,
+        "frames": 12,
+        "concurrency": 2,
+        "options": {
+          "chromiumOptions": {
+            "gl": "angle"
+          }
+        },
+        "muted": true,
+        "audioPipeline": "remotion",
+        "elapsedSeconds": 11.9648802
+      }
+    }
+  ],
+  "assets": {
+    "valid": true,
+    "assets": 7,
+    "references": 17,
+    "uniqueFiles": 17,
+    "referencedBytes": 19074083,
+    "duplicates": []
+  },
+  "sources": [
+    {
+      "path": "engine/src/examples/NvidiaDemo.tsx",
+      "sha256": "a2f9c5da11e79fbb9c2a0ccf22aadfb0844716ca39de2f4e65945b0e48b37fb8"
+    },
+    {
+      "path": "engine/src/index.ts",
+      "sha256": "b9900e8f2d9dd0508919db76ded7f60ef532157750339d786c3c395643fc6675"
+    },
+    {
+      "path": "engine/src/Main.tsx",
+      "sha256": "a68870b05913b5e27dc044c3f1ee87b89da788821cf1b29a0b7e6004bed0f08c"
+    },
+    {
+      "path": "engine/src/productions/last-light/index.tsx",
+      "sha256": "f0fe44384bd126af08a2bd0f2fcc5e8e2bb36b693c5adc073a4d3c42756eda5c"
+    },
+    {
+      "path": "engine/src/productions/last-light/Worlds.tsx",
+      "sha256": "d6840e2dd1d072ee8e60ac6436efaf49f4079d2222acbfaeef3ed66bb363233c"
+    },
+    {
+      "path": "engine/src/Root.tsx",
+      "sha256": "406644d03d1036373b6f14a16d531c023976f06411d6b6ce965a43b5bd5245bb"
+    },
+    {
+      "path": "engine/src/style/extra.tsx",
+      "sha256": "4640ff1ef4156a52d3fbbbaf239752b4bf9caabd5f0168fc943d558398ff8d17"
+    },
+    {
+      "path": "engine/src/style/kit.tsx",
+      "sha256": "ff201273ecaaca2591751d991fef25f35025d02c40b11f13ba169e2774085042"
+    },
+    {
+      "path": "engine/src/style/props.tsx",
+      "sha256": "376f3b6e04994de5ae057121bc8ee3bb6ca4b4a15729951f4a81b1a61a665c32"
+    },
+    {
+      "path": "engine/src/style/puppet.ts",
+      "sha256": "4a48c0e2936b2f8205f5385ee5440448957aa198e2cffab588bc04ca020ee362"
+    },
+    {
+      "path": "engine/src/style/toon.tsx",
+      "sha256": "f05040cbd1043810c57202b7b94ed5af0a9d9b6739959c5287682dff726e2279"
+    },
+    {
+      "path": "engine/src/v5/acting.ts",
+      "sha256": "da49af6a21c509e536505d205a7fc49a4ac2b7afcf25a2cf8e191779c69f6c4c"
+    },
+    {
+      "path": "engine/src/v5/animation.ts",
+      "sha256": "b04809cee9aa0f01848dc8200eb429a37efd95b5cf3ea9e55cff6ae3782b0b0f"
+    },
+    {
+      "path": "engine/src/v5/assetCatalog.ts",
+      "sha256": "0af8e69946858f34175a91d6c48af7a5322adac73c9b622754028e8c28e53205"
+    },
+    {
+      "path": "engine/src/v5/Assets.tsx",
+      "sha256": "c0c95d818bd7777b40884f08e17bd372e72f8316f2e06cce9aad8a193eda547e"
+    },
+    {
+      "path": "engine/src/v5/camera.ts",
+      "sha256": "b0d6d2463893ac52632f66f8965132cc3da4ba80174cf6cc36885d4fc669ebf9"
+    },
+    {
+      "path": "engine/src/v5/Character.tsx",
+      "sha256": "43f6a1d401844f8273ee42e24f93258e6b8010852367aeaa27cd42f453f17dd6"
+    },
+    {
+      "path": "engine/src/v5/characterPresets.ts",
+      "sha256": "e683433537f8727825373784be033423209e5021863db21fa1df7be4964d59db"
+    },
+    {
+      "path": "engine/src/v5/CinemaPost.tsx",
+      "sha256": "9200c3b8917a2c09f201d8c4ebcf3c8c68918b71b176441034c6c46a1cb2d63e"
+    },
+    {
+      "path": "engine/src/v5/cinematicEffects.ts",
+      "sha256": "4869e7c112341a4075bdf77b24abee97c6062a53af0f2e8d4644070c9132bc50"
+    },
+    {
+      "path": "engine/src/v5/cinematicLight.ts",
+      "sha256": "a68543a9731fff9eafe2b9d4fc47be8c797342a1cbc8cbf7b81ab341653f7121"
+    },
+    {
+      "path": "engine/src/v5/CinematicLights.tsx",
+      "sha256": "cbc45150c416c17d4640601c7284755148a3a2d2c50586a9916217f180ef0b99"
+    },
+    {
+      "path": "engine/src/v5/CinematicScene.tsx",
+      "sha256": "96c39dffbb04d6ead7dbc54f27649e100535ffe402d24c8eae38493ab37cede9"
+    },
+    {
+      "path": "engine/src/v5/cinematicTimeline.ts",
+      "sha256": "900c64ddeca3b7501a2a67a49568446b3b3d6764e57d600ddc44229e64bfdbe6"
+    },
+    {
+      "path": "engine/src/v5/composition.ts",
+      "sha256": "0d4863d7cba1f4dd917ad9e8e537aa0abc1a63c4dac27a779c30270975c41d0c"
+    },
+    {
+      "path": "engine/src/v5/concepts.ts",
+      "sha256": "f1984a09bd59b126cc9902ba95566ca216c26dab6119231ff931226e83274bf3"
+    },
+    {
+      "path": "engine/src/v5/ConceptVisuals.tsx",
+      "sha256": "5eeaacb1a8bf569fdfd9689967bbc97e8285a499b3c72d7be455bedd39fed324"
+    },
+    {
+      "path": "engine/src/v5/DirectedProduction.tsx",
+      "sha256": "73c701eff1a79fc5b9182fac5e8942a61f3c2ac8fd2854db2889bf9688591676"
+    },
+    {
+      "path": "engine/src/v5/director.ts",
+      "sha256": "801b4dd3e6c8ae775294d75fd84ddd9cb61caf184df8cfe0ec1122efc11f3c83"
+    },
+    {
+      "path": "engine/src/v5/Environment.tsx",
+      "sha256": "4cb8431e3360ad8e85e5407519976771539b1318c9f0fa8a81fe2941250217f1"
+    },
+    {
+      "path": "engine/src/v5/EnvironmentalEffects.tsx",
+      "sha256": "14599fd02c2f5a35025ad8997b4da5efd847c9476ae03b38f7d8a94ee8d4b45e"
+    },
+    {
+      "path": "engine/src/v5/environments.ts",
+      "sha256": "4aaa040683563ada2d32d96780a06be6ad2acf72f2e3033fdf097e466517f4b3"
+    },
+    {
+      "path": "engine/src/v5/HybridAssets.tsx",
+      "sha256": "4ad99d83bf129384fa32a7eacba1772c40b1ab5a1a6bd53e06afca3b82ef842b"
+    },
+    {
+      "path": "engine/src/v5/hybridProduction.ts",
+      "sha256": "1dca29f820b0c341d492124c1212985cac5b0a744a1fe623162aaabb995218c7"
+    },
+    {
+      "path": "engine/src/v5/hybridRegistry.ts",
+      "sha256": "3bc62a68b6078e43d2dc025c3c057aa6bfd4eb4cc814950dd50fb890f25116b1"
+    },
+    {
+      "path": "engine/src/v5/ik.ts",
+      "sha256": "c1df0a30df94aa07b768b083cff7255b6360da78b44714d18b4a3468df62de36"
+    },
+    {
+      "path": "engine/src/v5/interactions.ts",
+      "sha256": "38b81825e9187b7701b2ea784e3109189494ee3a1d78ec5b4426ce87c5aa4581"
+    },
+    {
+      "path": "engine/src/v5/legIK.ts",
+      "sha256": "b6c5d5072c3aa2a6c9a0e7580b1434607db20299856542491f19ba7e0ca1777c"
+    },
+    {
+      "path": "engine/src/v5/locomotion.ts",
+      "sha256": "0773335b370d7843cf02acb86aba36e2650754ce6bc5a4bf33291869656fec4c"
+    },
+    {
+      "path": "engine/src/v5/materials.tsx",
+      "sha256": "c5952622312c6aa335f7ee0436a6f3bbc3175c59a565c97a873a78be0a6ae334"
+    },
+    {
+      "path": "engine/src/v5/media.ts",
+      "sha256": "e39c7cec37975976a96a898853f36afc107faa4bb739411fe536fe119a25d743"
+    },
+    {
+      "path": "engine/src/v5/motionCore.ts",
+      "sha256": "d4465d80356d8adbc2d047a66dead78f58b7d47d7bf122cb69c6d96bbfa83108"
+    },
+    {
+      "path": "engine/src/v5/motionDiagnostics.ts",
+      "sha256": "2ee918020f1b2e9a1a79663d3f675f1d9b200ebbe6807d4de3f4de8cb1dc0905"
+    },
+    {
+      "path": "engine/src/v5/motions.ts",
+      "sha256": "b981e3c37e3ec0c8899f717640ff4df1c2b3f67fcd46d5d9b622a7d749d012c7"
+    },
+    {
+      "path": "engine/src/v5/motionTimeline.ts",
+      "sha256": "f1b57bfcd768e758c19e8db1944d3e6f3a698d4a93e0a6e48fec00e3072bb25f"
+    },
+    {
+      "path": "engine/src/v5/PremiumCharacter.tsx",
+      "sha256": "a3ddb21e4af9562063e1ef78e1f3fd13023467b7ed717ce4f46809a99835fb5b"
+    },
+    {
+      "path": "engine/src/v5/procedural.ts",
+      "sha256": "2446dfd53ee59acd3d71e8a050540786aa2fa907e705035038f06d9e236f691e"
+    },
+    {
+      "path": "engine/src/v5/ProceduralWorld.tsx",
+      "sha256": "b205dc0ce03441fef63db186f59f87f1d9b0cfa046d38dbd16a46336856d44c8"
+    },
+    {
+      "path": "engine/src/v5/ProductionMedia.tsx",
+      "sha256": "c7d69dbc7be31a4ab1835b4c1f5080a903b6077d0612d585abc20c50aed35804"
+    },
+    {
+      "path": "engine/src/v5/productions.ts",
+      "sha256": "0cc3f86329cc6c0b160fba27c35aecefbe125bab54da9a694f3966dd6218d8a6"
+    },
+    {
+      "path": "engine/src/v5/releaseProduction.ts",
+      "sha256": "a8e43d7a3fbbfed97ff9936b23689e9d5df9b6b8fd6a5c481db4944c44bd51c3"
+    },
+    {
+      "path": "engine/src/v5/rig.ts",
+      "sha256": "00489122a89aa30dcc6fef2058673d1244b2e1a51a57c2307480eb9bf870eb98"
+    },
+    {
+      "path": "engine/src/v5/scene.tsx",
+      "sha256": "f971a6cd4156473a1757f1b83e3ae33a7efe652ee6cb392477c1ce051b481889"
+    },
+    {
+      "path": "engine/src/v5/sceneSpec.ts",
+      "sha256": "a84293996862e53bb334a7b774a805b2474fe3c81c908953eefedc193b34a205"
+    },
+    {
+      "path": "engine/src/v5/sceneValidation.ts",
+      "sha256": "92103e9a8b1dbafd1e34f932252abb9f1fd5d914026f228e59c184a56c5600e3"
+    },
+    {
+      "path": "engine/src/v5/stairs.ts",
+      "sha256": "49e4425a4398d277ea8d4c7065db86da9ad96d2b06a5793b230c70baa51d1681"
+    },
+    {
+      "path": "engine/src/v5/surfaceDefs.ts",
+      "sha256": "acac872de0dc36a27e958bbb423f59a16d1aa51cef2e69b3c904fece8139f3f3"
+    },
+    {
+      "path": "engine/src/v5/surfaces.tsx",
+      "sha256": "930ed35301496935f59edcf2f1de56477f06abff26687e81d103133fc2eb5d4a"
+    },
+    {
+      "path": "engine/src/v5/themes.ts",
+      "sha256": "83e9311ae3f870a6e3bacde25ec7c907f0d0f6caaaf952deabdb0372fce0b4ca"
+    },
+    {
+      "path": "engine/src/v5/torso.ts",
+      "sha256": "0c959b86d6710036c947dcec81a40c9c5b52c81dc1e0d9c81f668a2de08668cb"
+    },
+    {
+      "path": "engine/src/videos/AnimationV5Library.tsx",
+      "sha256": "10326b0278ccfcf1fc0a4ddfbd8573737c0e8a3e66234b6a35e58b3db3b5e24d"
+    },
+    {
+      "path": "engine/src/videos/AnimationV5Showcase.tsx",
+      "sha256": "5923e4f17a568bf6efa1036dcd94bca1c3989dbb6041b5ee259f88e03099b0e8"
+    },
+    {
+      "path": "engine/src/videos/CharacterV5Demo.tsx",
+      "sha256": "48cfff9260cbc23b6ad76d0d0bf19cb8fda17e71b91f6777c2d784bd4677ef47"
+    },
+    {
+      "path": "engine/src/videos/CinematicV5Showcase.tsx",
+      "sha256": "9145b64a7151a519c8a9b476c516a87e5dd5bc98bc8f8d44bc74efc3cbb92a7b"
+    },
+    {
+      "path": "engine/src/videos/ComparisonV5.tsx",
+      "sha256": "9bb2d3dac5b5f986095278476f57377024816411ad469047887ec63a59dd98c8"
+    },
+    {
+      "path": "engine/src/videos/HybridMotion.tsx",
+      "sha256": "46506015881c4ecf9f25883f4298992da6934a7b0e5a86b8b74eaafb1e9b1014"
+    },
+    {
+      "path": "engine/src/videos/NvidiaV4.tsx",
+      "sha256": "c6ea87f736ab3b80ded856e193608a95c5d04367f95964b53ce84d5606b3bbfc"
+    },
+    {
+      "path": "engine/src/videos/PremiumV5Showcase.tsx",
+      "sha256": "66a3988019877f89c2c09c0f9197124dcad97ad4626d6790f753aaf813f7fb30"
+    },
+    {
+      "path": "engine/src/videos/ReleaseV5.tsx",
+      "sha256": "3659489c5f897cfb436016939c0879ea35f63a583515ca6f215aab4f9968b145"
+    }
+  ],
+  "determinism": "hybrid-determinism.json",
+  "review": "hybrid-review.md",
+  "continuation": "../V5_HYBRID_CONTINUATION.md",
+  "freshExtraction": {
+    "npmCiPackages": 204,
+    "nodeTests": 76,
+    "pythonTests": 27,
+    "typecheck": "passed",
+    "assets": "passed",
+    "softwareStill": {
+      "frame": 570,
+      "scale": 0.25,
+      "borrowedValidatedBrowser": true,
+      "sha256": "f1fafe1395d04f64acf93e45867b05ac555386afa78bf64ab69043634097e766"
+    }
+  }
+}

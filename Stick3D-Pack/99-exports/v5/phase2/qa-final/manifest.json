@@ -1,0 +1,74 @@
+{
+  "composition": "PremiumV5Showcase",
+  "scale": 0.5,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\phase2\\qa-final\\f0030.png",
+      "sha256": "4f99afcf6cc9def74ef0935dd658237b110d53d6d291d8eb1a7c1ba01f356866",
+      "seconds": 0.7798078999999998
+    },
+    {
+      "frame": 90,
+      "output": "..\\99-exports\\v5\\phase2\\qa-final\\f0090.png",
+      "sha256": "16380728a91eef1abab4ae313e90d7be5a01394a3158548c88a6169f0c0b7b38",
+      "seconds": 0.7100733
+    },
+    {
+      "frame": 150,
+      "output": "..\\99-exports\\v5\\phase2\\qa-final\\f0150.png",
+      "sha256": "628ef9b098c4bc798e58373a2a945e5b0fe2c48391b22e6993a922f6f55b3806",
+      "seconds": 0.6896705000000002
+    },
+    {
+      "frame": 210,
+      "output": "..\\99-exports\\v5\\phase2\\qa-final\\f0210.png",
+      "sha256": "cf10388684ed22c3a6131bff807f02340d880def8d24d5676a89c31a60211a20",
+      "seconds": 0.6717201999999998
+    },
+    {
+      "frame": 270,
+      "output": "..\\99-exports\\v5\\phase2\\qa-final\\f0270.png",
+      "sha256": "5e53a8fa03fe50b966fb9f5c96609b3c48ac38fad8c0d7b61fac9edf9535b98e",
+      "seconds": 0.7143321000000006
+    },
+    {
+      "frame": 330,
+      "output": "..\\99-exports\\v5\\phase2\\qa-final\\f0330.png",
+      "sha256": "a497f9eb4171df864df61ef503d9f5305cd1e9e47795b6052e84780121c6b9a7",
+      "seconds": 0.6743408999999992
+    },
+    {
+      "frame": 390,
+      "output": "..\\99-exports\\v5\\phase2\\qa-final\\f0390.png",
+      "sha256": "a0c634a6e45834e49b36b95a11775dbc87a410e3682950bc275575cbe1c0bcd6",
+      "seconds": 0.654146200000001
+    },
+    {
+      "frame": 450,
+      "output": "..\\99-exports\\v5\\phase2\\qa-final\\f0450.png",
+      "sha256": "021bd209e01bbbfd4d8b6762677769a6bcac5b5bace1f40324ee18c4be8d4d5f",
+      "seconds": 0.6946320999999989
+    },
+    {
+      "frame": 510,
+      "output": "..\\99-exports\\v5\\phase2\\qa-final\\f0510.png",
+      "sha256": "cc4968510c2501717ec23ae9437d03edb599dd8133a9deeb5b6ec7bf2ec5b287",
+      "seconds": 0.7303072000000012
+    },
+    {
+      "frame": 570,
+      "output": "..\\99-exports\\v5\\phase2\\qa-final\\f0570.png",
+      "sha256": "0e6194057903000b06ec1b18c8f47784fe6ce7f96c4b5cd547f92ac6da73f4be",
+      "seconds": 0.6706713999999993
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

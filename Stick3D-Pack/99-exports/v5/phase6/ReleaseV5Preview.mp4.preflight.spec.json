@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "id": "ReleaseV5Preview",
+  "title": "V5 integration and synthetic sync check",
+  "context": "An engineer shows a student that a lamp needs a complete circuit. Close, open, then restore the bridge.",
+  "duration": 4,
+  "fps": 30,
+  "quality": "preview",
+  "captions": true,
+  "media": {
+    "audio": "v5-release-sync.wav",
+    "words": [
+      {
+        "text": "SYNC ONE",
+        "start": 1,
+        "end": 1.35
+      },
+      {
+        "text": "SYNC THREE",
+        "start": 3,
+        "end": 3.35
+      }
+    ]
+  },
+  "actors": [
+    {
+      "id": "engineer",
+      "profile": "engineer",
+      "position": [
+        0,
+        0.025,
+        -1.188
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "travel": [],
+      "gestures": [],
+      "reaches": []
+    },
+    {
+      "id": "student",
+      "profile": "student",
+      "position": [
+        -1.65,
+        0.025,
+        0.05
+      ],
+      "yaw": 0.2,
+      "scale": 1,
+      "travel": [],
+      "gestures": [],
+      "reaches": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "notes",
+      "asset": "folio",
+      "position": [
+        -0.07,
+        -0.08,
+        0.02
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.55,
+      "anchor": "grip",
+      "orientation": "socket",
+      "heldBy": {
+        "actor": "student",
+        "socket": "handL"
+      },
+      "ownership": [],
+      "solid": false
+    }
+  ],
+  "scenes": [
+    {
+      "id": "experiment",
+      "start": 0,
+      "end": 4,
+      "objective": "Show that an interrupted conducting path stops the current.",
+      "environment": "laboratory",
+      "lighting": "laboratory",
+      "actors": [
+        "engineer",
+        "student"
+      ],
+      "objects": [
+        "notes"
+      ],
+      "obstacles": [],
+      "effects": [
+        {
+          "kind": "motes",
+          "start": 0,
+          "duration": 4,
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "extent": [
+            8,
+            5,
+            10
+          ],
+          "count": 48,
+          "strength": 0.3,
+          "seed": 19,
+          "wind": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "concepts": [
+        {
+          "id": "experiment",
+          "kind": "circuit",
+          "position": [
+            1.3,
+            0.025,
+            -0.55
+          ],
+          "scale": 1,
+          "switch": [
+            {
+              "time": 0,
+              "value": 0
+            },
+            {
+              "time": 2,
+              "value": 1
+            },
+            {
+              "time": 4,
+              "value": 1
+            }
+          ]
+        }
+      ],
+      "shots": [
+        {
+          "id": "release-view",
+          "start": 0,
+          "end": 4,
+          "intent": "establish",
+          "motivation": "Locate teacher, learner and apparatus together.",
+          "subject": {
+            "position": [
+              0.2,
+              1.65,
+              0.1
+            ]
+          },
+          "protect": [
+            {
+              "actor": "engineer",
+              "point": "head"
+            },
+            {
+              "actor": "engineer",
+              "point": "root"
+            },
+            {
+              "actor": "student",
+              "point": "head"
+            },
+            {
+              "actor": "student",
+              "point": "root"
+            },
+            {
+              "position": [
+                1.85,
+                2.9,
+                0.25
+              ]
+            }
+          ],
+          "camera": {
+            "size": "wide",
+            "anchor": [
+              0.48,
+              0.3
+            ],
+            "autoFrame": true,
+            "keys": [
+              {
+                "time": 0,
+                "pitch": 0.08,
+                "distance": 16
+              },
+              {
+                "time": 4,
+                "pitch": 0.08,
+                "distance": 15.5
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        }
+      ]
+    }
+  ],
+  "continuity": {
+    "maxRootSpeed": 8,
+    "maxPropSpeed": 10
+  }
+}

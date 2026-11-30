@@ -1,0 +1,8 @@
+{"id":"ReleaseV5Standard","ok":true,"frames":120,"issues":0,"report":"../99-exports/v5/phase6/ReleaseV5Standard.mp4.preflight.json"}
+{"id":"ReleaseV5Standard","output":"../99-exports/v5/phase6/ReleaseV5Standard.mp4","concurrency":2,"chromiumOptions":{"gl":"angle"}}
+{"renderedFrames":0,"encodedFrames":0,"elapsedSeconds":6}
+{"renderedFrames":30,"encodedFrames":0,"elapsedSeconds":13}
+{"renderedFrames":60,"encodedFrames":0,"elapsedSeconds":18}
+{"renderedFrames":90,"encodedFrames":3,"elapsedSeconds":28}
+{"renderedFrames":120,"encodedFrames":27,"elapsedSeconds":37}
+{"id":"ReleaseV5Standard","output":"../99-exports/v5/phase6/ReleaseV5Standard.mp4","width":1080,"height":1920,"fps":30,"frames":120,"concurrency":2,"options":{"chromiumOptions":{"gl":"angle"}},"muted":false,"elapsedSeconds":40.2124049}

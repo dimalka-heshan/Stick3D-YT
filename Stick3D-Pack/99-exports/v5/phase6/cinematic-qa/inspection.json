@@ -1,0 +1,221 @@
+{
+  "video": "C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\99-exports\\v5\\phase6\\ReleaseV5Cinematic.mp4",
+  "sha256": "213af60d203178a2e33ddba572c13db1b9605363a9b9a48553ea1dde9a203dc1",
+  "metadata": {
+    "frames": 120,
+    "fps": 30,
+    "seconds": 4,
+    "audio_streams": 1
+  },
+  "decoded_all_frames": true,
+  "sample_rate": 6,
+  "samples": [
+    {
+      "mean_luma": 0.734430283224401,
+      "contrast_std": 0.06383810042607581,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0,
+      "time": 0.0,
+      "difference": 0
+    },
+    {
+      "mean_luma": 0.7344481209150326,
+      "contrast_std": 0.06394888643768427,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0,
+      "time": 0.16666666666666666,
+      "difference": 0.0006947621641249092
+    },
+    {
+      "mean_luma": 0.7343739787581699,
+      "contrast_std": 0.0640453571479568,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0,
+      "time": 0.3333333333333333,
+      "difference": 0.0007948892519970952
+    },
+    {
+      "mean_luma": 0.7343538262527233,
+      "contrast_std": 0.06420890981280623,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0,
+      "time": 0.5,
+      "difference": 0.0007909404502541757
+    },
+    {
+      "mean_luma": 0.7342542892156864,
+      "contrast_std": 0.06444132941294588,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0,
+      "time": 0.6666666666666666,
+      "difference": 0.0009426742919389978
+    },
+    {
+      "mean_luma": 0.7341829384531591,
+      "contrast_std": 0.06462979003074654,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0,
+      "time": 0.8333333333333334,
+      "difference": 0.001020810639070443
+    },
+    {
+      "mean_luma": 0.7312338643790849,
+      "contrast_std": 0.07978731895318614,
+      "dark_fraction": 0.00045138888888888887,
+      "bright_fraction": 0.005416666666666667,
+      "time": 1.0,
+      "difference": 0.006814406318082789
+    },
+    {
+      "mean_luma": 0.7306379357298475,
+      "contrast_std": 0.08285647355666313,
+      "dark_fraction": 0.0004166666666666667,
+      "bright_fraction": 0.007170138888888889,
+      "time": 1.1666666666666667,
+      "difference": 0.008955224219317357
+    },
+    {
+      "mean_luma": 0.7335277777777778,
+      "contrast_std": 0.06576312528305489,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0,
+      "time": 1.3333333333333333,
+      "difference": 0.00845340867828613
+    },
+    {
+      "mean_luma": 0.7333513752723311,
+      "contrast_std": 0.06615907497663717,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0,
+      "time": 1.5,
+      "difference": 0.0016934685911401599
+    },
+    {
+      "mean_luma": 0.7330149782135076,
+      "contrast_std": 0.06670454277704707,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0,
+      "time": 1.6666666666666667,
+      "difference": 0.0018481072984749456
+    },
+    {
+      "mean_luma": 0.732724128540305,
+      "contrast_std": 0.06716383158238211,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0,
+      "time": 1.8333333333333333,
+      "difference": 0.001846473311546841
+    },
+    {
+      "mean_luma": 0.7348243464052288,
+      "contrast_std": 0.06835624796990648,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0019618055555555556,
+      "time": 2.0,
+      "difference": 0.004196781953522149
+    },
+    {
+      "mean_luma": 0.7346284041394335,
+      "contrast_std": 0.0688737723020655,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0019270833333333334,
+      "time": 2.1666666666666665,
+      "difference": 0.0022092637981118374
+    },
+    {
+      "mean_luma": 0.7342782543572984,
+      "contrast_std": 0.06947376310642574,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0019444444444444444,
+      "time": 2.3333333333333335,
+      "difference": 0.0021179874727668842
+    },
+    {
+      "mean_luma": 0.7339733796296296,
+      "contrast_std": 0.07009132135225853,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.00203125,
+      "time": 2.5,
+      "difference": 0.002055101670297749
+    },
+    {
+      "mean_luma": 0.7335630446623094,
+      "contrast_std": 0.07070510168725469,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.002065972222222222,
+      "time": 2.6666666666666665,
+      "difference": 0.002036061183732752
+    },
+    {
+      "mean_luma": 0.7331600626361655,
+      "contrast_std": 0.07103988615980003,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0020833333333333333,
+      "time": 2.8333333333333335,
+      "difference": 0.0023503540305010893
+    },
+    {
+      "mean_luma": 0.7295841503267974,
+      "contrast_std": 0.08844505552334761,
+      "dark_fraction": 0.0007986111111111112,
+      "bright_fraction": 0.008559027777777778,
+      "time": 3.0,
+      "difference": 0.008973266158315178
+    },
+    {
+      "mean_luma": 0.7287886710239652,
+      "contrast_std": 0.09177844921002683,
+      "dark_fraction": 0.0009548611111111111,
+      "bright_fraction": 0.01001736111111111,
+      "time": 3.1666666666666665,
+      "difference": 0.010930669026870007
+    },
+    {
+      "mean_luma": 0.7327056100217865,
+      "contrast_std": 0.07235774585314773,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.00203125,
+      "time": 3.3333333333333335,
+      "difference": 0.00979650054466231
+    },
+    {
+      "mean_luma": 0.7326335784313726,
+      "contrast_std": 0.07259641922144112,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0019965277777777776,
+      "time": 3.5,
+      "difference": 0.0012104438997821352
+    },
+    {
+      "mean_luma": 0.7325227396514161,
+      "contrast_std": 0.07274576053727055,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0019965277777777776,
+      "time": 3.6666666666666665,
+      "difference": 0.0010629765795206973
+    },
+    {
+      "mean_luma": 0.7325386029411766,
+      "contrast_std": 0.07277744282361592,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0019965277777777776,
+      "time": 3.8333333333333335,
+      "difference": 0.0008244371822803195
+    }
+  ],
+  "warnings": [],
+  "sheets": [
+    {
+      "file": "scene-00-shot-00.jpg",
+      "scene": "experiment",
+      "shot": "release-view"
+    }
+  ],
+  "visual_review": "pending: inspect the strips and full-size contact frames; these metrics are not semantic vision",
+  "limitations": [
+    "Conservative luma/change heuristics",
+    "No audio listening or caption intelligibility test",
+    "No vision model is configured",
+    "Framing/geometry/motion evidence comes from scene preflight"
+  ]
+}

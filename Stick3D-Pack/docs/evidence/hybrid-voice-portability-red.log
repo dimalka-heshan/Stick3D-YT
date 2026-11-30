@@ -1,0 +1,97 @@
+test_alignment_uses_distinct_writable_temporary_paths (test_voice_portability.VoicePortabilityTests.test_alignment_uses_distinct_writable_temporary_paths) ... C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\voice\align.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpz8k2_nt6\\script.txt' mode='r' encoding='cp1252'>
+  text = open(scr).read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+FAIL
+test_conversion_failure_cleans_temporary_audio (test_voice_portability.VoicePortabilityTests.test_conversion_failure_cleans_temporary_audio) ... C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\voice\align.py:14: ResourceWarning: unclosed file <_io.TextIOWrapper name='C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpfrq0e9z7\\script.txt' mode='r' encoding='cp1252'>
+  text = open(scr).read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+FAIL
+test_preparation_keeps_same_python_dependency_context (test_voice_portability.VoicePortabilityTests.test_preparation_keeps_same_python_dependency_context) ... FAIL
+
+======================================================================
+FAIL: test_alignment_uses_distinct_writable_temporary_paths (test_voice_portability.VoicePortabilityTests.test_alignment_uses_distinct_writable_temporary_paths)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\test_voice_portability.py", line 58, in test_alignment_uses_distinct_writable_temporary_paths
+    self.assertNotEqual(self.run_aligner(), self.run_aligner())
+                        ~~~~~~~~~~~~~~~~^^
+  File "C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\test_voice_portability.py", line 51, in run_aligner
+    runpy.run_path(str(ROOT / 'tools/voice/align.py'), run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\voice\align.py", line 25, in <module>
+    subprocess.run(['ffmpeg','-y','-v','error','-i',wav,'-ar','16000','-ac','1',tmp], check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\mock.py", line 1176, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\mock.py", line 1180, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\mock.py", line 1247, in _execute_mock_call
+    result = effect(*args, **kwargs)
+  File "C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\test_voice_portability.py", line 37, in convert
+    self.assertTrue(target.parent.is_dir(), 'Conversion needs a real writable temporary directory')
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : Conversion needs a real writable temporary directory
+
+======================================================================
+FAIL: test_conversion_failure_cleans_temporary_audio (test_voice_portability.VoicePortabilityTests.test_conversion_failure_cleans_temporary_audio)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\test_voice_portability.py", line 61, in test_conversion_failure_cleans_temporary_audio
+    self.run_aligner(fail_conversion=True)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\test_voice_portability.py", line 49, in run_aligner
+    runpy.run_path(str(ROOT / 'tools/voice/align.py'), run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\voice\align.py", line 25, in <module>
+    subprocess.run(['ffmpeg','-y','-v','error','-i',wav,'-ar','16000','-ac','1',tmp], check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\mock.py", line 1176, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\mock.py", line 1180, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\mock.py", line 1247, in _execute_mock_call
+    result = effect(*args, **kwargs)
+  File "C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\test_voice_portability.py", line 37, in convert
+    self.assertTrue(target.parent.is_dir(), 'Conversion needs a real writable temporary directory')
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : Conversion needs a real writable temporary directory
+
+======================================================================
+FAIL: test_preparation_keeps_same_python_dependency_context (test_voice_portability.VoicePortabilityTests.test_preparation_keeps_same_python_dependency_context)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\test_voice_portability.py", line 82, in test_preparation_keeps_same_python_dependency_context
+    runpy.run_path(str(ROOT / 'tools/prep_voice.py'), run_name='__main__')
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\prep_voice.py", line 14, in <module>
+    r = subprocess.run([sys.executable, "-I", os.path.join(v, "align.py"), wav, sp, os.path.join(work, "words.json")])
+  File "C:\Python314\Lib\unittest\mock.py", line 1176, in __call__
+    return self._mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\mock.py", line 1180, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\unittest\mock.py", line 1247, in _execute_mock_call
+    result = effect(*args, **kwargs)
+  File "C:\Dimalka\yt\Stick3D\Stick3D-Pack\tools\test_voice_portability.py", line 73, in run
+    self.assertNotIn('-I', command, 'Isolated mode hides installed user-site voice dependencies')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '-I' unexpectedly found in ['C:\\Python314\\python.exe', '-I', 'C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\tools\\voice\\align.py', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpzojk4g4x\\out\\voiceover-trimmed.wav', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpzojk4g4x\\script.txt', 'C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpzojk4g4x\\words.json'] : Isolated mode hides installed user-site voice dependencies
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.082s
+
+FAILED (failures=3)

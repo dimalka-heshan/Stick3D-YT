@@ -1,0 +1,82 @@
+{"id":"AnimationV5Library","output":"../99-exports/v5/phase3/AnimationV5Library.mp4","concurrency":2,"chromiumOptions":{"gl":"angle"}}
+{"renderedFrames":0,"encodedFrames":0,"elapsedSeconds":3}
+{"renderedFrames":30,"encodedFrames":0,"elapsedSeconds":7}
+{"renderedFrames":60,"encodedFrames":0,"elapsedSeconds":12}
+{"renderedFrames":90,"encodedFrames":3,"elapsedSeconds":19}
+{"renderedFrames":120,"encodedFrames":27,"elapsedSeconds":26}
+{"renderedFrames":150,"encodedFrames":51,"elapsedSeconds":32}
+{"renderedFrames":180,"encodedFrames":75,"elapsedSeconds":38}
+{"renderedFrames":210,"encodedFrames":99,"elapsedSeconds":45}
+{"renderedFrames":240,"encodedFrames":122,"elapsedSeconds":51}
+{"renderedFrames":270,"encodedFrames":147,"elapsedSeconds":58}
+{"renderedFrames":300,"encodedFrames":171,"elapsedSeconds":64}
+{"renderedFrames":330,"encodedFrames":195,"elapsedSeconds":70}
+{"renderedFrames":360,"encodedFrames":219,"elapsedSeconds":76}
+{"renderedFrames":390,"encodedFrames":242,"elapsedSeconds":83}
+{"renderedFrames":420,"encodedFrames":267,"elapsedSeconds":89}
+{"renderedFrames":450,"encodedFrames":291,"elapsedSeconds":95}
+{"renderedFrames":480,"encodedFrames":315,"elapsedSeconds":101}
+{"renderedFrames":510,"encodedFrames":338,"elapsedSeconds":108}
+{"renderedFrames":540,"encodedFrames":363,"elapsedSeconds":116}
+{"renderedFrames":570,"encodedFrames":386,"elapsedSeconds":122}
+{"renderedFrames":600,"encodedFrames":411,"elapsedSeconds":129}
+{"renderedFrames":630,"encodedFrames":434,"elapsedSeconds":135}
+{"renderedFrames":660,"encodedFrames":459,"elapsedSeconds":141}
+{"renderedFrames":690,"encodedFrames":483,"elapsedSeconds":147}
+{"renderedFrames":720,"encodedFrames":506,"elapsedSeconds":153}
+{"renderedFrames":750,"encodedFrames":530,"elapsedSeconds":160}
+{"renderedFrames":780,"encodedFrames":555,"elapsedSeconds":167}
+{"renderedFrames":810,"encodedFrames":579,"elapsedSeconds":173}
+{"renderedFrames":840,"encodedFrames":603,"elapsedSeconds":179}
+{"renderedFrames":870,"encodedFrames":627,"elapsedSeconds":186}
+{"renderedFrames":900,"encodedFrames":651,"elapsedSeconds":192}
+{"renderedFrames":930,"encodedFrames":674,"elapsedSeconds":199}
+{"renderedFrames":960,"encodedFrames":699,"elapsedSeconds":205}
+{"renderedFrames":990,"encodedFrames":723,"elapsedSeconds":211}
+{"renderedFrames":1020,"encodedFrames":746,"elapsedSeconds":219}
+{"renderedFrames":1050,"encodedFrames":771,"elapsedSeconds":226}
+{"renderedFrames":1080,"encodedFrames":795,"elapsedSeconds":232}
+{"renderedFrames":1110,"encodedFrames":819,"elapsedSeconds":249}
+{"renderedFrames":1140,"encodedFrames":843,"elapsedSeconds":266}
+{"renderedFrames":1170,"encodedFrames":867,"elapsedSeconds":291}
+{"renderedFrames":1200,"encodedFrames":892,"elapsedSeconds":328}
+{"renderedFrames":1230,"encodedFrames":916,"elapsedSeconds":368}
+{"renderedFrames":1260,"encodedFrames":940,"elapsedSeconds":417}
+{"renderedFrames":1290,"encodedFrames":963,"elapsedSeconds":460}
+{"renderedFrames":1320,"encodedFrames":987,"elapsedSeconds":495}
+{"renderedFrames":1350,"encodedFrames":1011,"elapsedSeconds":512}
+{"renderedFrames":1380,"encodedFrames":1035,"elapsedSeconds":530}
+{"renderedFrames":1410,"encodedFrames":1059,"elapsedSeconds":543}
+{"renderedFrames":1440,"encodedFrames":1083,"elapsedSeconds":552}
+{"renderedFrames":1470,"encodedFrames":1107,"elapsedSeconds":560}
+{"renderedFrames":1500,"encodedFrames":1130,"elapsedSeconds":569}
+Error: Protocol error (Page.bringToFront): Session closed. Most likely the page has been closed.
+    at CDPSession.send (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\renderer\dist\browser\Connection.js:188:35)
+    at Page.bringToFront (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\renderer\dist\browser\BrowserPage.js:246:63)
+    at C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\renderer\dist\cycle-browser-tabs.js:28:40
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processTimers (node:internal/timers:568:9)
+Tried to get delayRender() handles for timeout, but could not do so because of Error: Protocol error (Runtime.callFunctionOn): Session closed. Most likely the page has been closed.
+    at CDPSession.send (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\renderer\dist\browser\Connection.js:188:35)
+    at puppeteerEvaluateWithCatch (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\renderer\dist\puppeteer-evaluate.js:85:40)
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at listOnTimeout (node:internal/timers:597:9)
+    at process.processTimers (node:internal/timers:571:7)
+Tried to get delayRender() handles for timeout, but could not do so because of Error: Protocol error (Runtime.callFunctionOn): Session closed. Most likely the page has been closed.
+    at CDPSession.send (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\renderer\dist\browser\Connection.js:188:35)
+    at puppeteerEvaluateWithCatch (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\renderer\dist\puppeteer-evaluate.js:85:40)
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+TimeoutError: waiting for the page to render the React component failed: timeout 33000ms exceeded
+    at new WaitTask (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\renderer\dist\browser\DOMWorld.js:146:34)
+    at DOMWorld.waitForFunction (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\renderer\dist\browser\DOMWorld.js:95:16)
+    at C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\renderer\dist\seek-to-frame.js:42:54
+    at new Promise (<anonymous>)
+    at waitForReady (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\renderer\dist\seek-to-frame.js:41:30)
+    at seekToFrame (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\renderer\dist\seek-to-frame.js:129:36)
+    at renderFrameWithOptionToReject (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\node_modules\@remotion\renderer\dist\render-frames.js:174:47)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Node.js v26.5.0

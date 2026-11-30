@@ -1,0 +1,9 @@
+{
+  "method": "Exact decoded first900frames + corrected180frames, CRF18 re-encode",
+  "frames": 1080,
+  "base": "HybridShort-base.mp4",
+  "patch": "patch-renewal.mp4",
+  "sha256": "dea1892c7319a47368ca5aab15b46754cf63c0ffb6a7bd088f900420314ea40e",
+  "sourceSha256": "97f44d4f0ab7c6c8c5b6b7675d6df38164761b97146c54a3e68867b16fd1a855",
+  "patchSha256": "97a129ceb74b61f10daba9edafa02850bb056ec8258c808491628821b0f6e2e0"
+}

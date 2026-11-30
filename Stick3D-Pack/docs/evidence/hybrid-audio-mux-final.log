@@ -1,0 +1,11 @@
+✔ one-frame tail padding is explicit, duration-bounded and preserves diagnostic pulse onset (456.0719ms)
+✔ larger missing tails and invalid frame durations fail before replacing the video (244.9845ms)
+✔ partial audio offsets retain absolute pulse timing with no unnecessary padding (333.7741ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1123.75

@@ -1,0 +1,11 @@
+Render options: {"chromiumOptions":{"gl":"angle"}}
+{"frame":0,"output":"..\\99-exports\\v5\\phase4\\revised\\f0000.png","sha256":"8e61d6ccc1925c66bb079508d491cc569343d8836732cabcb89adc24bc763806","seconds":1.0188585}
+{"frame":64,"output":"..\\99-exports\\v5\\phase4\\revised\\f0064.png","sha256":"0e487fbe670e04dad148ea0068029cad6973ed75cdb8c5f65e8ded896e5e9551","seconds":0.7514112000000005}
+{"frame":120,"output":"..\\99-exports\\v5\\phase4\\revised\\f0120.png","sha256":"86162234471c296f04dc86e4f3538481aecdc5001761e4eeb3d8d6c4eb382a36","seconds":0.7507104999999993}
+{"frame":209,"output":"..\\99-exports\\v5\\phase4\\revised\\f0209.png","sha256":"f9e5514a57d2fe1aee6763ac33a610504418abde9a1fe0af2d7d729ab85a0521","seconds":0.7948543}
+{"frame":210,"output":"..\\99-exports\\v5\\phase4\\revised\\f0210.png","sha256":"96ed301879062b90601c7f7488dbe36653de76c860f0f11024f7c859b80a582e","seconds":0.7577740999999997}
+{"frame":272,"output":"..\\99-exports\\v5\\phase4\\revised\\f0272.png","sha256":"c56858c08e5350676249e6fae53f9706d541acebabade00c3691c63477984fdd","seconds":0.7082133000000004}
+{"frame":321,"output":"..\\99-exports\\v5\\phase4\\revised\\f0321.png","sha256":"a7e13eed67686aa30f83b2f1117dab0e0e7aad93d8266ef0cc812ffb147e563b","seconds":1.374263000000001}
+{"frame":385,"output":"..\\99-exports\\v5\\phase4\\revised\\f0385.png","sha256":"2523fac4f951fb3e32b59da75065a37e619b476bfacc97aae2b728fe6a0cacc7","seconds":1.0297042999999995}
+{"frame":411,"output":"..\\99-exports\\v5\\phase4\\revised\\f0411.png","sha256":"29c23c5c50a13a6aed7d05915f464c4a4caf335d732de0ef833ea9c35158a97e","seconds":1.237671699999999}
+{"frame":448,"output":"..\\99-exports\\v5\\phase4\\revised\\f0448.png","sha256":"47bdc76759a843e191bbcd0ddf7582a93ec7bc648105fa16920f72ff6035909b","seconds":1.7049087}

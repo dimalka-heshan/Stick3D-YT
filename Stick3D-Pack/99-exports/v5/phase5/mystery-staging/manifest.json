@@ -1,0 +1,50 @@
+{
+  "composition": "MysteryV5",
+  "scale": 0.45,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\phase5\\mystery-staging\\f0030.png",
+      "sha256": "d251f4016f95f93ab8058029835e4e2afd41729f112df8123f34bf28e8648e8e",
+      "seconds": 1.0479378000000001
+    },
+    {
+      "frame": 225,
+      "output": "..\\99-exports\\v5\\phase5\\mystery-staging\\f0225.png",
+      "sha256": "9d96335024c0b1f9ab03558ebfadec5a1d3d976c9935423693acad38714ef05a",
+      "seconds": 0.7921420000000002
+    },
+    {
+      "frame": 390,
+      "output": "..\\99-exports\\v5\\phase5\\mystery-staging\\f0390.png",
+      "sha256": "10e3a2ada90f94cfd48936216364720a4850562a525f6ce6d73f43fc181e8c05",
+      "seconds": 0.7464845999999997
+    },
+    {
+      "frame": 540,
+      "output": "..\\99-exports\\v5\\phase5\\mystery-staging\\f0540.png",
+      "sha256": "2ceaf99644cd2e115eae06aeefd43de6f21e8eab0dbee74a6ebe41caba17d9ea",
+      "seconds": 0.8251376
+    },
+    {
+      "frame": 690,
+      "output": "..\\99-exports\\v5\\phase5\\mystery-staging\\f0690.png",
+      "sha256": "3ba7b4adc39bc763fd8238685176ac78520ad7a929a7b900a31e4dad8f400d66",
+      "seconds": 0.7670743999999995
+    },
+    {
+      "frame": 840,
+      "output": "..\\99-exports\\v5\\phase5\\mystery-staging\\f0840.png",
+      "sha256": "d78f033e1e43dc9f469abf181d39ab42eed22f848903edd63fa67e4b7a65a46d",
+      "seconds": 0.8014316000000008
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

@@ -1,0 +1,55 @@
+{
+  "node": "v26.5.0",
+  "platform": "win32",
+  "arch": "x64",
+  "framesPerRun": 900,
+  "runs": [
+    {
+      "round": 0,
+      "name": "baseline",
+      "ms": 11448.087
+    },
+    {
+      "round": 0,
+      "name": "cachedBounds",
+      "ms": 5015.6221000000005
+    },
+    {
+      "round": 1,
+      "name": "baseline",
+      "ms": 8990.829499999996
+    },
+    {
+      "round": 1,
+      "name": "cachedBounds",
+      "ms": 7003.819499999998
+    },
+    {
+      "round": 2,
+      "name": "baseline",
+      "ms": 13614.701600000008
+    },
+    {
+      "round": 2,
+      "name": "cachedBounds",
+      "ms": 8968.435199999993
+    }
+  ],
+  "randomSeeks": 2700,
+  "seekMs": 26765.603699999992,
+  "before": {
+    "rss": 180301824,
+    "heapTotal": 103682048,
+    "heapUsed": 9812040,
+    "external": 3441080,
+    "arrayBuffers": 150271
+  },
+  "after": {
+    "rss": 178126848,
+    "heapTotal": 104992768,
+    "heapUsed": 9624264,
+    "external": 3441120,
+    "arrayBuffers": 150271
+  },
+  "limits": "Single process CPU benchmark; GC snapshots are not GPU or long-session leak certification. Reports asserted identical."
+}

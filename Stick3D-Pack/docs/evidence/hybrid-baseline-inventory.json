@@ -1,0 +1,754 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-11-28T05:52:20.679704+00:00",
+  "root": "C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack",
+  "scope": "Released V5 baseline from immutable prior release ZIP, current dependency probes, and separate narrow voice portability correction. Concurrent hybrid implementation is excluded from released capabilities.",
+  "archive": {
+    "path": "C:\\Dimalka\\yt\\Stick3D\\Stick3D-V5-release.zip",
+    "sha256": "5104f22ccf8287f31359c71384cc99cb0ea488ead9bdde7aede9f7786afb41fd"
+  },
+  "dependencies": {
+    "name": "engine",
+    "private": true,
+    "version": "1.0.0",
+    "dependencies": {
+      "@fontsource/inter": "5.3.0",
+      "@react-three/fiber": "8.17.10",
+      "@remotion/cli": "4.0.250",
+      "@remotion/layout-utils": "4.0.250",
+      "@remotion/media-utils": "4.0.250",
+      "@remotion/paths": "4.0.250",
+      "@remotion/three": "4.0.250",
+      "@types/react": "18.3.31",
+      "@types/three": "0.170.0",
+      "lucide-react": "1.73.0",
+      "react": "18.3.1",
+      "react-dom": "18.3.1",
+      "remotion": "4.0.250",
+      "three": "0.170.0",
+      "zod": "3.22.3"
+    },
+    "devDependencies": {
+      "typescript": "5.5.4"
+    },
+    "scripts": {
+      "stills:v5": "node scripts/stills.mjs . CharacterV5Demo ../99-exports/v5/stills 0.5 0,30,60,90,120,150,180,210",
+      "test": "tsc -p tsconfig.test.json && node --test tests/*.test.cjs",
+      "typecheck": "tsc --noEmit",
+      "render:v5": "node scripts/render-demo.mjs"
+    }
+  },
+  "releasedSourceInventory": [
+    {
+      "path": "docs/V5_ANIMATION.md",
+      "bytes": 11368,
+      "sha256": "08b3a9ce7071812adcf7bdfc3fc452ab5075506dcf8c4d0106681db139e96586"
+    },
+    {
+      "path": "docs/V5_ANIMATION_PLAN.md",
+      "bytes": 4399,
+      "sha256": "110618b8d14bfc3917925c6702f06d4c2ebff2b4fa64998f7daecf0432e35c7a"
+    },
+    {
+      "path": "docs/V5_ARCHITECTURE.md",
+      "bytes": 8047,
+      "sha256": "022d16552afba40b74640a790980209e3332effa2e4ab5e7a6b536b73d8ecec7"
+    },
+    {
+      "path": "docs/V5_ASSETS.md",
+      "bytes": 7251,
+      "sha256": "e0c4b59c8d7929d556b17dd58e8690bf2e8095265351ee0b79ae941149b9d30b"
+    },
+    {
+      "path": "docs/V5_CINEMATICS.md",
+      "bytes": 9441,
+      "sha256": "89e1e54b8b0dcec87a95b628ab1cd3e78a52d2f29572a5a79698e5b99fa6580f"
+    },
+    {
+      "path": "docs/V5_DIRECTOR.md",
+      "bytes": 14367,
+      "sha256": "8af3549d450d49f688b0af7d2e5ad60e0d1d008fa83d4ab3ce2430efae29eb38"
+    },
+    {
+      "path": "docs/V5_DIRECTOR_PLAN.md",
+      "bytes": 3651,
+      "sha256": "d936b78e2caaa6896a063e2162a6ad58987b12f2dbd30148562f759a699bef3d"
+    },
+    {
+      "path": "docs/V5_HANDOVER.md",
+      "bytes": 18342,
+      "sha256": "d8754ec7ab7971f46a63a41fe31541245fda5666b416b86f3d52bb1e43c6064a"
+    },
+    {
+      "path": "docs/V5_IMPLEMENTATION_STATUS.md",
+      "bytes": 34050,
+      "sha256": "8d096e62ce367b582b24b621d676c1c3b2f9c433b5709faae561281a779fa5bf"
+    },
+    {
+      "path": "docs/V5_PLAN.md",
+      "bytes": 1651,
+      "sha256": "661712a0ca88f38278b0baf4e685c776827f9b0b8ad6f408b706f1dc95dd4d62"
+    },
+    {
+      "path": "docs/V5_RELEASE.md",
+      "bytes": 10203,
+      "sha256": "a59d3b937f59183202211e2e65ac967673ef770e773d5eac278a76a9cb9c9e1e"
+    },
+    {
+      "path": "docs/V5_RELEASE_PLAN.md",
+      "bytes": 2100,
+      "sha256": "0217dfed5b71a60ae1c9f380b2562f8fbb326fd0ce0e57949e39910f624941dd"
+    },
+    {
+      "path": "docs/V5_VISUAL_STANDARDS.md",
+      "bytes": 9642,
+      "sha256": "76789e2c5e6445dc0acccc276e4411b563378b292574d716b401e34d888df602"
+    },
+    {
+      "path": "engine/package-lock.json",
+      "bytes": 108308,
+      "sha256": "f97b3c34cb08e1f7da73366debed9dd764a9fa407a12d6398d08770bbad6d629"
+    },
+    {
+      "path": "engine/package.json",
+      "bytes": 930,
+      "sha256": "17cae2de021dcbb9556c2e4d873a376b15347efbea7f817e645ec641a3cabfd9"
+    },
+    {
+      "path": "engine/scripts/assets.mjs",
+      "bytes": 939,
+      "sha256": "5dc59b5a85bf0628d93bcc2ad2db70b6277786850e9a2fe097e9bc9d31504df9"
+    },
+    {
+      "path": "engine/scripts/benchmark-release.cjs",
+      "bytes": 1816,
+      "sha256": "b7c850d1f2507eb5452c0401f618ed53fe8a78e771960e3eaef483078c81cd7b"
+    },
+    {
+      "path": "engine/scripts/finalize-audio.mjs",
+      "bytes": 1060,
+      "sha256": "c69f8569c250e28b2d42bb316370612c098feea9fdbbc22912c06b4a081facd5"
+    },
+    {
+      "path": "engine/scripts/graphics-report.mjs",
+      "bytes": 1336,
+      "sha256": "1e22aef531e382bc0b13b4cb8bed69c842fa6e22eb3c691793a31daae3b28e3f"
+    },
+    {
+      "path": "engine/scripts/measure-motion.cjs",
+      "bytes": 2632,
+      "sha256": "652e4043b43cc6ed9d70fcf2bef5fad5f3949ed00a8cee629ca1ad76924e26a5"
+    },
+    {
+      "path": "engine/scripts/preflight-director.cjs",
+      "bytes": 1592,
+      "sha256": "b38dfd80721a4f43e6554eff3f17648c200d999c903a053d7feca43ee3eb79d3"
+    },
+    {
+      "path": "engine/scripts/render-demo.mjs",
+      "bytes": 3288,
+      "sha256": "ccdffb2e009762d45550bb1a7bea2e1ea7204c374f85794745c173afa7dc37ee"
+    },
+    {
+      "path": "engine/scripts/render-options.mjs",
+      "bytes": 1037,
+      "sha256": "3d36723226b1426615ddaafe15cd66c961b5a19f79d7259277ac95e86ce58cb7"
+    },
+    {
+      "path": "engine/scripts/stills.mjs",
+      "bytes": 1930,
+      "sha256": "ddfcc2bb16565d04569e238d0715467819725cf7af0e29c2f5b1e353beb2825b"
+    },
+    {
+      "path": "engine/src/examples/NvidiaDemo.tsx",
+      "bytes": 21541,
+      "sha256": "a2f9c5da11e79fbb9c2a0ccf22aadfb0844716ca39de2f4e65945b0e48b37fb8"
+    },
+    {
+      "path": "engine/src/index.ts",
+      "bytes": 92,
+      "sha256": "b9900e8f2d9dd0508919db76ded7f60ef532157750339d786c3c395643fc6675"
+    },
+    {
+      "path": "engine/src/Main.tsx",
+      "bytes": 4406,
+      "sha256": "a68870b05913b5e27dc044c3f1ee87b89da788821cf1b29a0b7e6004bed0f08c"
+    },
+    {
+      "path": "engine/src/Root.tsx",
+      "bytes": 3402,
+      "sha256": "c7da7e14366929619ea7108cb3b16f2d8fc349a42b4d9fa6843ecefb94dfe530"
+    },
+    {
+      "path": "engine/src/style/extra.tsx",
+      "bytes": 21274,
+      "sha256": "4640ff1ef4156a52d3fbbbaf239752b4bf9caabd5f0168fc943d558398ff8d17"
+    },
+    {
+      "path": "engine/src/style/kit.tsx",
+      "bytes": 11513,
+      "sha256": "ff201273ecaaca2591751d991fef25f35025d02c40b11f13ba169e2774085042"
+    },
+    {
+      "path": "engine/src/style/props.tsx",
+      "bytes": 8902,
+      "sha256": "376f3b6e04994de5ae057121bc8ee3bb6ca4b4a15729951f4a81b1a61a665c32"
+    },
+    {
+      "path": "engine/src/style/puppet.ts",
+      "bytes": 14884,
+      "sha256": "4a48c0e2936b2f8205f5385ee5440448957aa198e2cffab588bc04ca020ee362"
+    },
+    {
+      "path": "engine/src/style/toon.tsx",
+      "bytes": 10475,
+      "sha256": "f05040cbd1043810c57202b7b94ed5af0a9d9b6739959c5287682dff726e2279"
+    },
+    {
+      "path": "engine/src/v5/acting.ts",
+      "bytes": 4747,
+      "sha256": "da49af6a21c509e536505d205a7fc49a4ac2b7afcf25a2cf8e191779c69f6c4c"
+    },
+    {
+      "path": "engine/src/v5/animation.ts",
+      "bytes": 3216,
+      "sha256": "b04809cee9aa0f01848dc8200eb429a37efd95b5cf3ea9e55cff6ae3782b0b0f"
+    },
+    {
+      "path": "engine/src/v5/assetCatalog.ts",
+      "bytes": 10446,
+      "sha256": "0af8e69946858f34175a91d6c48af7a5322adac73c9b622754028e8c28e53205"
+    },
+    {
+      "path": "engine/src/v5/Assets.tsx",
+      "bytes": 3668,
+      "sha256": "c0c95d818bd7777b40884f08e17bd372e72f8316f2e06cce9aad8a193eda547e"
+    },
+    {
+      "path": "engine/src/v5/camera.ts",
+      "bytes": 10030,
+      "sha256": "b0d6d2463893ac52632f66f8965132cc3da4ba80174cf6cc36885d4fc669ebf9"
+    },
+    {
+      "path": "engine/src/v5/Character.tsx",
+      "bytes": 7994,
+      "sha256": "43f6a1d401844f8273ee42e24f93258e6b8010852367aeaa27cd42f453f17dd6"
+    },
+    {
+      "path": "engine/src/v5/characterPresets.ts",
+      "bytes": 1219,
+      "sha256": "e683433537f8727825373784be033423209e5021863db21fa1df7be4964d59db"
+    },
+    {
+      "path": "engine/src/v5/CinemaPost.tsx",
+      "bytes": 5765,
+      "sha256": "889aba0a53ae0d7063f1994abe8a96d85d4188f634579fef4d6d84b76e9ca34c"
+    },
+    {
+      "path": "engine/src/v5/cinematicEffects.ts",
+      "bytes": 5941,
+      "sha256": "4869e7c112341a4075bdf77b24abee97c6062a53af0f2e8d4644070c9132bc50"
+    },
+    {
+      "path": "engine/src/v5/cinematicLight.ts",
+      "bytes": 2642,
+      "sha256": "a68543a9731fff9eafe2b9d4fc47be8c797342a1cbc8cbf7b81ab341653f7121"
+    },
+    {
+      "path": "engine/src/v5/CinematicLights.tsx",
+      "bytes": 3834,
+      "sha256": "cbc45150c416c17d4640601c7284755148a3a2d2c50586a9916217f180ef0b99"
+    },
+    {
+      "path": "engine/src/v5/CinematicScene.tsx",
+      "bytes": 3457,
+      "sha256": "7cf81b525953134aea772535349a87e1f77efc3805a854d5548d984d286c0091"
+    },
+    {
+      "path": "engine/src/v5/cinematicTimeline.ts",
+      "bytes": 1860,
+      "sha256": "a04ef32e8818ed21b993b32dd8bc45d234b4ced02b249fa08174c95c8bad1eaf"
+    },
+    {
+      "path": "engine/src/v5/composition.ts",
+      "bytes": 2691,
+      "sha256": "0d4863d7cba1f4dd917ad9e8e537aa0abc1a63c4dac27a779c30270975c41d0c"
+    },
+    {
+      "path": "engine/src/v5/concepts.ts",
+      "bytes": 445,
+      "sha256": "f1984a09bd59b126cc9902ba95566ca216c26dab6119231ff931226e83274bf3"
+    },
+    {
+      "path": "engine/src/v5/ConceptVisuals.tsx",
+      "bytes": 2480,
+      "sha256": "5eeaacb1a8bf569fdfd9689967bbc97e8285a499b3c72d7be455bedd39fed324"
+    },
+    {
+      "path": "engine/src/v5/DirectedProduction.tsx",
+      "bytes": 4486,
+      "sha256": "1eaceebf26f2a87641925175c7cf6934ba31f279fcc104fae187492fd857a93f"
+    },
+    {
+      "path": "engine/src/v5/director.ts",
+      "bytes": 11752,
+      "sha256": "801b4dd3e6c8ae775294d75fd84ddd9cb61caf184df8cfe0ec1122efc11f3c83"
+    },
+    {
+      "path": "engine/src/v5/Environment.tsx",
+      "bytes": 1007,
+      "sha256": "4cb8431e3360ad8e85e5407519976771539b1318c9f0fa8a81fe2941250217f1"
+    },
+    {
+      "path": "engine/src/v5/EnvironmentalEffects.tsx",
+      "bytes": 4197,
+      "sha256": "14599fd02c2f5a35025ad8997b4da5efd847c9476ae03b38f7d8a94ee8d4b45e"
+    },
+    {
+      "path": "engine/src/v5/environments.ts",
+      "bytes": 9864,
+      "sha256": "4aaa040683563ada2d32d96780a06be6ad2acf72f2e3033fdf097e466517f4b3"
+    },
+    {
+      "path": "engine/src/v5/ik.ts",
+      "bytes": 2863,
+      "sha256": "c1df0a30df94aa07b768b083cff7255b6360da78b44714d18b4a3468df62de36"
+    },
+    {
+      "path": "engine/src/v5/interactions.ts",
+      "bytes": 7986,
+      "sha256": "38b81825e9187b7701b2ea784e3109189494ee3a1d78ec5b4426ce87c5aa4581"
+    },
+    {
+      "path": "engine/src/v5/legIK.ts",
+      "bytes": 2707,
+      "sha256": "b6c5d5072c3aa2a6c9a0e7580b1434607db20299856542491f19ba7e0ca1777c"
+    },
+    {
+      "path": "engine/src/v5/locomotion.ts",
+      "bytes": 6333,
+      "sha256": "0773335b370d7843cf02acb86aba36e2650754ce6bc5a4bf33291869656fec4c"
+    },
+    {
+      "path": "engine/src/v5/materials.tsx",
+      "bytes": 1322,
+      "sha256": "c5952622312c6aa335f7ee0436a6f3bbc3175c59a565c97a873a78be0a6ae334"
+    },
+    {
+      "path": "engine/src/v5/media.ts",
+      "bytes": 721,
+      "sha256": "e39c7cec37975976a96a898853f36afc107faa4bb739411fe536fe119a25d743"
+    },
+    {
+      "path": "engine/src/v5/motionCore.ts",
+      "bytes": 5233,
+      "sha256": "d4465d80356d8adbc2d047a66dead78f58b7d47d7bf122cb69c6d96bbfa83108"
+    },
+    {
+      "path": "engine/src/v5/motionDiagnostics.ts",
+      "bytes": 4171,
+      "sha256": "2ee918020f1b2e9a1a79663d3f675f1d9b200ebbe6807d4de3f4de8cb1dc0905"
+    },
+    {
+      "path": "engine/src/v5/motions.ts",
+      "bytes": 6570,
+      "sha256": "b981e3c37e3ec0c8899f717640ff4df1c2b3f67fcd46d5d9b622a7d749d012c7"
+    },
+    {
+      "path": "engine/src/v5/motionTimeline.ts",
+      "bytes": 2419,
+      "sha256": "f1b57bfcd768e758c19e8db1944d3e6f3a698d4a93e0a6e48fec00e3072bb25f"
+    },
+    {
+      "path": "engine/src/v5/PremiumCharacter.tsx",
+      "bytes": 9023,
+      "sha256": "a3ddb21e4af9562063e1ef78e1f3fd13023467b7ed717ce4f46809a99835fb5b"
+    },
+    {
+      "path": "engine/src/v5/ProductionMedia.tsx",
+      "bytes": 944,
+      "sha256": "c7d69dbc7be31a4ab1835b4c1f5080a903b6077d0612d585abc20c50aed35804"
+    },
+    {
+      "path": "engine/src/v5/productions.ts",
+      "bytes": 12733,
+      "sha256": "0cc3f86329cc6c0b160fba27c35aecefbe125bab54da9a694f3966dd6218d8a6"
+    },
+    {
+      "path": "engine/src/v5/releaseProduction.ts",
+      "bytes": 1139,
+      "sha256": "a8e43d7a3fbbfed97ff9936b23689e9d5df9b6b8fd6a5c481db4944c44bd51c3"
+    },
+    {
+      "path": "engine/src/v5/rig.ts",
+      "bytes": 5641,
+      "sha256": "00489122a89aa30dcc6fef2058673d1244b2e1a51a57c2307480eb9bf870eb98"
+    },
+    {
+      "path": "engine/src/v5/scene.tsx",
+      "bytes": 2374,
+      "sha256": "f971a6cd4156473a1757f1b83e3ae33a7efe652ee6cb392477c1ce051b481889"
+    },
+    {
+      "path": "engine/src/v5/sceneSpec.ts",
+      "bytes": 13000,
+      "sha256": "d1482a998eea0b047f75040abfbc508c665c76aae54c1ad6ef4b4010e2f55092"
+    },
+    {
+      "path": "engine/src/v5/sceneValidation.ts",
+      "bytes": 9438,
+      "sha256": "95f2e6cb116c597812a61da7a940adda64d53dabff1078cd02d9d84b8279b945"
+    },
+    {
+      "path": "engine/src/v5/stairs.ts",
+      "bytes": 3032,
+      "sha256": "49e4425a4398d277ea8d4c7065db86da9ad96d2b06a5793b230c70baa51d1681"
+    },
+    {
+      "path": "engine/src/v5/surfaceDefs.ts",
+      "bytes": 1454,
+      "sha256": "acac872de0dc36a27e958bbb423f59a16d1aa51cef2e69b3c904fece8139f3f3"
+    },
+    {
+      "path": "engine/src/v5/surfaces.tsx",
+      "bytes": 1608,
+      "sha256": "930ed35301496935f59edcf2f1de56477f06abff26687e81d103133fc2eb5d4a"
+    },
+    {
+      "path": "engine/src/v5/themes.ts",
+      "bytes": 2943,
+      "sha256": "83e9311ae3f870a6e3bacde25ec7c907f0d0f6caaaf952deabdb0372fce0b4ca"
+    },
+    {
+      "path": "engine/src/v5/torso.ts",
+      "bytes": 1881,
+      "sha256": "0c959b86d6710036c947dcec81a40c9c5b52c81dc1e0d9c81f668a2de08668cb"
+    },
+    {
+      "path": "engine/src/videos/AnimationV5Library.tsx",
+      "bytes": 5265,
+      "sha256": "10326b0278ccfcf1fc0a4ddfbd8573737c0e8a3e66234b6a35e58b3db3b5e24d"
+    },
+    {
+      "path": "engine/src/videos/AnimationV5Showcase.tsx",
+      "bytes": 7683,
+      "sha256": "9bf3f74b7c4d072b39d33c01063195fe2139aadacbbe77c8a33b8349683a5803"
+    },
+    {
+      "path": "engine/src/videos/CharacterV5Demo.tsx",
+      "bytes": 4376,
+      "sha256": "48cfff9260cbc23b6ad76d0d0bf19cb8fda17e71b91f6777c2d784bd4677ef47"
+    },
+    {
+      "path": "engine/src/videos/CinematicV5Showcase.tsx",
+      "bytes": 7875,
+      "sha256": "9145b64a7151a519c8a9b476c516a87e5dd5bc98bc8f8d44bc74efc3cbb92a7b"
+    },
+    {
+      "path": "engine/src/videos/ComparisonV5.tsx",
+      "bytes": 1470,
+      "sha256": "9bb2d3dac5b5f986095278476f57377024816411ad469047887ec63a59dd98c8"
+    },
+    {
+      "path": "engine/src/videos/NvidiaV4.tsx",
+      "bytes": 43388,
+      "sha256": "c6ea87f736ab3b80ded856e193608a95c5d04367f95964b53ce84d5606b3bbfc"
+    },
+    {
+      "path": "engine/src/videos/PremiumV5Showcase.tsx",
+      "bytes": 5160,
+      "sha256": "66a3988019877f89c2c09c0f9197124dcad97ad4626d6790f753aaf813f7fb30"
+    },
+    {
+      "path": "engine/src/videos/ReleaseV5.tsx",
+      "bytes": 499,
+      "sha256": "3659489c5f897cfb436016939c0879ea35f63a583515ca6f215aab4f9968b145"
+    },
+    {
+      "path": "rules/ACTION-LIBRARY.md",
+      "bytes": 7996,
+      "sha256": "1d74598f8a1c011e92e5200217b90c5750fc2051f189e295fc9810c4c647eb68"
+    },
+    {
+      "path": "rules/CREATIVE-FREEDOM.md",
+      "bytes": 1458,
+      "sha256": "2fa8532d96f76771f78f4c6421df23ca1862b19dff0be6e6abbfe8e9231fa5af"
+    },
+    {
+      "path": "rules/LEDGER.template.md",
+      "bytes": 213,
+      "sha256": "84f98ea4f9f8a0471f743d63fbb5b08a3f375f62f560cb86c77b69a7e5b56375"
+    },
+    {
+      "path": "rules/QUALITY-CHECKLIST.md",
+      "bytes": 1566,
+      "sha256": "54c8e14006f7ed526ac5685129aeb96ee4074be90405fb6265817d08071857ab"
+    },
+    {
+      "path": "rules/RULES.md",
+      "bytes": 2780,
+      "sha256": "74a51a7cd205b8a5d3b90a9959c534258865e71da47f58bdda52ed8748bc3664"
+    },
+    {
+      "path": "rules/STYLE-RULES-v2.md",
+      "bytes": 1468,
+      "sha256": "40e2a5430f264de4e41c273b7eacfcd84cc3685dc7f7c30ffc55c48fbfa4fa6e"
+    },
+    {
+      "path": "rules/STYLE-SPEC.md",
+      "bytes": 2139,
+      "sha256": "bb90eb4682ada14875b6dc994003b1322dd34bdc73c7fba3429c026e052be591"
+    },
+    {
+      "path": "rules/V5-PRODUCTION.md",
+      "bytes": 2554,
+      "sha256": "0fee2bb16625a8ea60a78a0aa77f0d1fe11ec2b3bc7c50acc47526e254aeaecd"
+    },
+    {
+      "path": "tools/prep_voice.py",
+      "bytes": 2082,
+      "sha256": "2e461f776bc75bfaf196e7aad4b3afb9004c672bc22c6e3dda0e7e932b95861f"
+    },
+    {
+      "path": "tools/voice/align.py",
+      "bytes": 2102,
+      "sha256": "46f7075efe256bc2b3280552b66564a603978774da40ee375c621565722340c2"
+    },
+    {
+      "path": "tools/voice/make_sfx.py",
+      "bytes": 4636,
+      "sha256": "4316b8c507e025575f4cedfb0d68e1b58f63b1d2c48c52a5507815026f176c88"
+    },
+    {
+      "path": "tools/voice/prep_assets.py",
+      "bytes": 2092,
+      "sha256": "e43a8dd3593c537dd56b569a8bc5f2250ea2209f22febe1aa8eefbc7c584522a"
+    },
+    {
+      "path": "tools/voice/README.md",
+      "bytes": 534,
+      "sha256": "dde1e3f40e1d9a1c606a5e90027ffbaf392e132aa2fe0afda54c1ce8c75dd4df"
+    },
+    {
+      "path": "tools/voice/trim.py",
+      "bytes": 2349,
+      "sha256": "b736d169c77862011b00bc002f3393787a085f6c9e115493053c641e9b087a0f"
+    }
+  ],
+  "checks": {
+    "typecheck": {
+      "status": "passed",
+      "log": "docs/evidence/hybrid-baseline-typecheck.log"
+    },
+    "initialNpmTest": {
+      "status": "failed",
+      "tests": 69,
+      "passed": 65,
+      "failed": 4,
+      "cause": "New procedural.test.cjs appeared during baseline compilation; new procedural module was not in that completed test build. Released tests passed.",
+      "log": "docs/evidence/hybrid-baseline-tests.log"
+    },
+    "releasedNodeTests": {
+      "status": "passed",
+      "tests": 65,
+      "log": "docs/evidence/hybrid-baseline-released-tests.log"
+    },
+    "pythonTestsAfterVoiceFix": {
+      "status": "passed",
+      "tests": 19,
+      "log": "docs/evidence/hybrid-baseline-python-tests.log"
+    },
+    "renders": {
+      "performedByThisAudit": false,
+      "reason": "Avoid concurrent GPU rendering; parent owns new visual evidence"
+    },
+    "currentNpmTestsAfterVoiceFix": {
+      "status": "passed",
+      "tests": 71,
+      "log": "docs/evidence/hybrid-baseline-current-tests.log",
+      "scope": "Includes hybrid modules present at this check; not immutable baseline count"
+    }
+  },
+  "audio": {
+    "regularPython": {
+      "python": "C:\\Python314\\python.exe",
+      "packages": {
+        "pocketsphinx": true,
+        "numpy": true,
+        "PIL": true
+      }
+    },
+    "isolatedPython": {
+      "python": "C:\\Python314\\python.exe",
+      "packages": {
+        "pocketsphinx": false,
+        "numpy": false,
+        "PIL": false
+      }
+    },
+    "versions": {
+      "pocketsphinx": "5.1.1",
+      "numpy": "2.5.5",
+      "Pillow": "13.0.0"
+    },
+    "englishModelConstructed": true,
+    "setAlignTextAvailable": true,
+    "legacyFixedTmpExisted": false,
+    "fixFiles": [
+      "tools/voice/align.py",
+      "tools/prep_voice.py"
+    ],
+    "regressions": "tools/test_voice_portability.py",
+    "redLog": "docs/evidence/hybrid-voice-portability-red.log",
+    "greenLog": "docs/evidence/hybrid-baseline-python-tests.log",
+    "actualAlignment": {
+      "source": "examples/nvidia-demo/voiceover-original.mp3",
+      "sourceSha256": "03f1c37e04f1ed81988a7520ceb2d9cb4871f20f7f8a4950f49d95e6ebce3cb1",
+      "script": "02-videos/nvidia-v4/script.txt",
+      "overrides": "02-videos/nvidia-v4/spoken.json",
+      "inputSeconds": 23.6,
+      "displayWords": 47,
+      "lastEndSeconds": 23.38,
+      "log": "docs/evidence/hybrid-audio-real-alignment.log"
+    },
+    "actualPreparation": {
+      "execution": "Temporary copied tool root; no production public assets written",
+      "trimmedSecondsReported": 21.819,
+      "displayWords": 47,
+      "lastEndSeconds": 21.82,
+      "log": "docs/evidence/hybrid-audio-real-preparation.log"
+    },
+    "limits": [
+      "US English acoustic/dictionary model; ASCII-oriented tokenizer; no multilingual claim",
+      "No intelligibility listening or manual per-word timing review performed",
+      "V4 mix.wav remains absent; no V4 source/timing changed"
+    ]
+  },
+  "publicAssetsAtAudit": [
+    {
+      "path": "engine/public/script.json",
+      "sha256": "95a48c640c9472df5652b63593941725b643fa20f0819652fa045cfdae6ff7fe",
+      "bytes": 423
+    },
+    {
+      "path": "engine/public/v5-release-sync.wav",
+      "sha256": "f235727d0cc1e087832f6c8bba5ded4699e021c0d4b9722f0026b266c5dbb7af",
+      "bytes": 384078
+    },
+    {
+      "path": "engine/public/words.json",
+      "sha256": "759f62009f1af08b2dfac801817445dcc1b466bc049100ea60e4b7204283649a",
+      "bytes": 2723
+    }
+  ],
+  "historicalGraphics": {
+    "node": "v26.5.0",
+    "platform": "win32",
+    "arch": "x64",
+    "cpu": "Intel(R) Core(TM) 7 240H",
+    "logicalCores": 16,
+    "memoryGiB": 31.73033905029297,
+    "backends": {
+      "swangle": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/123.0.6312.86 Safari/537.36",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "vendor": "Google Inc. (Google)",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+      },
+      "angle": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/123.0.6312.86 Safari/537.36",
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "vendor": "Google Inc. (Intel)",
+        "renderer": "ANGLE (Intel, Intel(R) Graphics (0x0000A7AB) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      }
+    }
+  },
+  "historicalBenchmarks": [
+    {
+      "source": "docs/V5_RELEASE.md",
+      "id": "ReleaseV5Standard first render",
+      "frames": 120,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "seconds": 40.21,
+      "backend": "angle",
+      "workers": 2,
+      "isolatedComparison": false
+    },
+    {
+      "source": "docs/V5_IMPLEMENTATION_STATUS.md",
+      "id": "ScienceV5",
+      "frames": 900,
+      "renderSeconds": 162.86,
+      "isolatedComparison": false
+    },
+    {
+      "source": "docs/V5_IMPLEMENTATION_STATUS.md",
+      "id": "HistoryV5",
+      "frames": 900,
+      "renderSeconds": 531.18,
+      "isolatedComparison": false
+    },
+    {
+      "source": "docs/V5_IMPLEMENTATION_STATUS.md",
+      "id": "MysteryV5",
+      "frames": 900,
+      "renderSeconds": 478.36,
+      "isolatedComparison": false
+    }
+  ],
+  "webgpu": {
+    "runtimeTestPerformed": false,
+    "threeExportAvailable": "three/webgpu",
+    "remotionLaunchUnsafeWebgpuFlag": true,
+    "activeRenderer": "ThreeCanvas -> synchronous R3F8 renderer creation -> Three.WebGLRenderer",
+    "migrationObstacles": [
+      "Async device initialization needs explicit Remotion readiness integration",
+      "CinemaPost is GLSL ShaderMaterial/WebGLRenderTarget and renderer extension/capability APIs",
+      "Legacy LineMaterial/outlined effects need compatibility review",
+      "Pinned WebGPURenderer can fall back to WebGL2, so backend must be inspected rather than inferred from class name"
+    ],
+    "conclusion": "No measured reason to replace renderer; WebGPU unavailable is not established."
+  },
+  "rankedBaselineGaps": [
+    {
+      "rank": 1,
+      "gap": "No licensed local import registry/acquisition/provenance validation or GLB/HDR/PBR-map adapter in released archive"
+    },
+    {
+      "rank": 2,
+      "gap": "Director restricts worlds/props to released enums; no typed custom scene/render hook"
+    },
+    {
+      "rank": 3,
+      "gap": "No general seeded terrain/scatter/wind vegetation/water toolset in released archive"
+    },
+    {
+      "rank": 4,
+      "gap": "English alignment installed but prep child isolated it; Windows fixed temp path missing (corrected by this task)"
+    },
+    {
+      "rank": 5,
+      "gap": "No full mesh collision, retargeting, fingers, ballistic director actions, cloth/fluid/volumetric simulation"
+    },
+    {
+      "rank": 6,
+      "gap": "Long-session GPU, full director60/software films and Linux/cloud unverified"
+    }
+  ],
+  "voiceFixSourceInventory": [
+    {
+      "path": "tools/voice/align.py",
+      "sha256": "1d72ce192881003b0b5901385b9b57f520ecb82108d9005bf9ccef2a2cff01f5"
+    },
+    {
+      "path": "tools/prep_voice.py",
+      "sha256": "01f3be62c7067afef6d7ed0b30dd378d9ed294d53437eb1a4dfcbd6976ce9ba4"
+    },
+    {
+      "path": "tools/test_voice_portability.py",
+      "sha256": "47c00c15f92b2097b8937975f301a3ab269cd636d1115d2dc17fe33da6bfc9d4"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+✖ hybrid registry rejects remote runtime paths, duplicate identities and unreviewed permissions (1.4507ms)
+✖ ultra and scene-specific budgets/grades are explicit while legacy defaults remain stable (33.0525ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 0
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 119.2454
+
+✖ failing tests:
+
+test at tests\hybrid.test.cjs:2:1
+✖ hybrid registry rejects remote runtime paths, duplicate identities and unreviewed permissions (1.4507ms)
+  Error: Cannot find module '../.test-build/hybridRegistry'
+  Require stack:
+  - C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\hybrid.test.cjs
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1569:15)
+      at wrapResolveFilename (node:internal/modules/cjs/loader:1123:27)
+      at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1147:10)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1174:12)
+      at Module._load (node:internal/modules/cjs/loader:1346:5)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+      at Module.require (node:internal/modules/cjs/loader:1679:12)
+      at require (node:internal/modules/helpers:196:16)
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\hybrid.test.cjs:3:30)
+      at Test.runInAsyncScope (node:async_hooks:226:14) {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: [ 'C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\engine\\tests\\hybrid.test.cjs' ]
+  }
+
+test at tests\hybrid.test.cjs:11:1
+✖ ultra and scene-specific budgets/grades are explicit while legacy defaults remain stable (33.0525ms)
+  TypeError: Cannot read properties of undefined (reading 'shadowSize')
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\hybrid.test.cjs:13:33)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)

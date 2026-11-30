@@ -1,0 +1,32 @@
+[
+  {
+    "frame": "f0045.png",
+    "changed_pixels": 1,
+    "maximum_channel_difference": 1,
+    "total_pixels": 147456
+  },
+  {
+    "frame": "f0210.png",
+    "changed_pixels": 0,
+    "maximum_channel_difference": 0,
+    "total_pixels": 147456
+  },
+  {
+    "frame": "f0330.png",
+    "changed_pixels": 0,
+    "maximum_channel_difference": 0,
+    "total_pixels": 147456
+  },
+  {
+    "frame": "f0480.png",
+    "changed_pixels": 0,
+    "maximum_channel_difference": 0,
+    "total_pixels": 147456
+  },
+  {
+    "frame": "f0630.png",
+    "changed_pixels": 0,
+    "maximum_channel_difference": 0,
+    "total_pixels": 147456
+  }
+]

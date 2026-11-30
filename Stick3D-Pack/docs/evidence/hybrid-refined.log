@@ -1,0 +1,7 @@
+Render options: {"chromiumOptions":{"gl":"angle"}}
+{"frame":30,"output":"..\\99-exports\\v5\\hybrid\\refined\\f0030.png","sha256":"7b0d9f8a95693584ce8c2cac873a5187708c44c8f5b2b4566cd1b91b676d96c2","seconds":2.2539452}
+{"frame":210,"output":"..\\99-exports\\v5\\hybrid\\refined\\f0210.png","sha256":"2aac458c226125010cbe201e16c05610c83ba6956512136d74d0f18401d02ae5","seconds":1.3536688000000003}
+{"frame":390,"output":"..\\99-exports\\v5\\hybrid\\refined\\f0390.png","sha256":"75f7eb04dddfd742b4d6a4153a302d206284d7145e5c01a3b416a325aaf55794","seconds":1.8474489000000003}
+{"frame":570,"output":"..\\99-exports\\v5\\hybrid\\refined\\f0570.png","sha256":"8800af50fd0393b7067ac8cfc33181f592f4e3bca7c32dd3d49e6567db4f4c98","seconds":2.2103351000000004}
+{"frame":790,"output":"..\\99-exports\\v5\\hybrid\\refined\\f0790.png","sha256":"046bf58bbc3a7fe97560a2f83d1294a27cff1be26db74a4b43c7800408ed8509","seconds":1.2758610000000008}
+{"frame":1020,"output":"..\\99-exports\\v5\\hybrid\\refined\\f1020.png","sha256":"fc285fa10f40da07711bebecc235de27feda614d5d2b8c39792eb35fe573d95d","seconds":1.9038991000000005}

@@ -1,0 +1,26 @@
+{
+  "composition": "ComparisonV4",
+  "scale": 0.5,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "output": "..\\99-exports\\v5\\phase6\\compare-v4\\f0000.png",
+      "sha256": "4948a1e002a07f799c5f10bff34d77e0aa3c0779a65f38f16cfc37fab2a2e7de",
+      "seconds": 2.640311600000001
+    },
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\phase6\\compare-v4\\f0030.png",
+      "sha256": "0b9f83dc8f614b003f1cd514f16a8bd4c2c7c112cd9afaa5553f42924ec29d4c",
+      "seconds": 1.662852799999997
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

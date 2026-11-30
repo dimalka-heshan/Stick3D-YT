@@ -1,0 +1,6 @@
+test_archive_excludes_runtime_and_verifies_source_hashes (test_package_v5.PackageTests.test_archive_excludes_runtime_and_verifies_source_hashes) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.013s
+
+OK

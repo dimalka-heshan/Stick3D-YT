@@ -1,0 +1,7 @@
+{"id":"AnimationV5Showcase60","output":"../99-exports/v5/phase3/60fps-smoke.mp4","frameRange":[0,119],"concurrency":1,"chromiumOptions":{"gl":"angle"}}
+{"renderedFrames":0,"encodedFrames":0,"elapsedSeconds":3}
+{"renderedFrames":30,"encodedFrames":0,"elapsedSeconds":9}
+{"renderedFrames":60,"encodedFrames":0,"elapsedSeconds":15}
+{"renderedFrames":90,"encodedFrames":3,"elapsedSeconds":20}
+{"renderedFrames":120,"encodedFrames":26,"elapsedSeconds":26}
+{"id":"AnimationV5Showcase60","output":"../99-exports/v5/phase3/60fps-smoke.mp4","width":1080,"height":1920,"fps":60,"frames":120,"concurrency":1,"options":{"chromiumOptions":{"gl":"angle"}},"muted":true,"elapsedSeconds":26.2914068}

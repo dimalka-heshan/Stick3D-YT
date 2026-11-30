@@ -1,0 +1,762 @@
+{
+  "version": 1,
+  "id": "HistoryV5",
+  "title": "The Last Beacon",
+  "context": "A fictional ancient watchkeeper carries a lantern to a courtyard beacon. A second keeper repeats the signal before darkness closes in.",
+  "duration": 30,
+  "fps": 30,
+  "quality": "cinema",
+  "captions": false,
+  "actors": [
+    {
+      "id": "keeper",
+      "profile": "curator",
+      "position": [
+        0,
+        0.025,
+        -1.485
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "travel": [
+        {
+          "start": 0,
+          "end": 4,
+          "gait": "walk",
+          "speed": 0.45,
+          "turn": 0
+        }
+      ],
+      "gestures": [
+        {
+          "start": 4,
+          "end": 8,
+          "id": "looking",
+          "intensity": 0.45
+        },
+        {
+          "start": 21,
+          "end": 26,
+          "id": "waving",
+          "intensity": 0.45
+        }
+      ],
+      "reaches": [
+        {
+          "start": 0,
+          "end": 30,
+          "side": "R",
+          "space": "actor",
+          "keys": [
+            {
+              "time": 0,
+              "value": [
+                -0.5,
+                1.45,
+                0.4
+              ]
+            },
+            {
+              "time": 6,
+              "value": [
+                -0.5,
+                1.45,
+                0.4
+              ]
+            },
+            {
+              "time": 8,
+              "value": [
+                -0.6,
+                2.3,
+                0.35
+              ]
+            },
+            {
+              "time": 9,
+              "value": [
+                -0.6,
+                2.3,
+                0.35
+              ]
+            },
+            {
+              "time": 12,
+              "value": [
+                -0.68,
+                1.69,
+                0.42
+              ]
+            },
+            {
+              "time": 15,
+              "value": [
+                -0.68,
+                1.69,
+                0.42
+              ]
+            },
+            {
+              "time": 18,
+              "value": [
+                -0.5,
+                1.45,
+                0.35
+              ]
+            },
+            {
+              "time": 30,
+              "value": [
+                -0.5,
+                1.45,
+                0.35
+              ]
+            }
+          ],
+          "ramp": 0.9
+        }
+      ]
+    },
+    {
+      "id": "apprentice",
+      "profile": "student",
+      "position": [
+        1.3,
+        0.025,
+        -3.3
+      ],
+      "yaw": 0,
+      "scale": 1,
+      "appearance": {
+        "period": "historical",
+        "body": "#3b7379"
+      },
+      "travel": [
+        {
+          "start": 5,
+          "end": 9,
+          "gait": "walk",
+          "speed": 0.39,
+          "turn": 0
+        }
+      ],
+      "gestures": [
+        {
+          "start": 9,
+          "end": 15,
+          "id": "listening",
+          "intensity": 0.3
+        },
+        {
+          "start": 23,
+          "end": 29,
+          "id": "waving",
+          "intensity": 0.5
+        }
+      ],
+      "reaches": [
+        {
+          "start": 0,
+          "end": 30,
+          "side": "L",
+          "space": "actor",
+          "keys": [
+            {
+              "time": 0,
+              "value": [
+                0.4,
+                1.25,
+                0.3
+              ]
+            },
+            {
+              "time": 15,
+              "value": [
+                0.4,
+                1.25,
+                0.3
+              ]
+            },
+            {
+              "time": 18,
+              "value": [
+                0.45,
+                1.35,
+                0.43
+              ]
+            },
+            {
+              "time": 21,
+              "value": [
+                0.45,
+                1.35,
+                0.43
+              ]
+            },
+            {
+              "time": 23,
+              "value": [
+                0.4,
+                1.25,
+                0.3
+              ]
+            },
+            {
+              "time": 30,
+              "value": [
+                0.4,
+                1.25,
+                0.3
+              ]
+            }
+          ],
+          "ramp": 0.9
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "torch",
+      "asset": "lantern",
+      "position": [
+        0,
+        -0.08,
+        0.04
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.68,
+      "anchor": "grip",
+      "orientation": "upright",
+      "heldBy": {
+        "actor": "keeper",
+        "socket": "handR"
+      },
+      "ownership": [],
+      "solid": false,
+      "materials": {
+        "glow": {
+          "color": "#ffd18b",
+          "emission": 1.2
+        }
+      },
+      "practical": {
+        "color": "#ffbe71",
+        "intensity": 1.4,
+        "offset": [
+          0,
+          -0.3,
+          0
+        ]
+      }
+    },
+    {
+      "id": "reply",
+      "asset": "lantern",
+      "position": [
+        0,
+        -0.06,
+        0.04
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.55,
+      "anchor": "grip",
+      "orientation": "upright",
+      "heldBy": {
+        "actor": "apprentice",
+        "socket": "handL"
+      },
+      "ownership": [],
+      "solid": false,
+      "materials": {
+        "glow": {
+          "color": "#ffd18b",
+          "emission": 1.2
+        }
+      },
+      "practical": {
+        "color": "#ffbe71",
+        "intensity": 1.1,
+        "offset": [
+          0,
+          -0.3,
+          0
+        ]
+      }
+    },
+    {
+      "id": "beacon",
+      "asset": "amphora",
+      "position": [
+        -0.7,
+        0.025,
+        0.45
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1.05,
+      "anchor": "base",
+      "orientation": "socket",
+      "ownership": [],
+      "supportY": 0.025,
+      "solid": false
+    },
+    {
+      "id": "far-beacon",
+      "asset": "amphora",
+      "position": [
+        1.76,
+        0.025,
+        -1.55
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.7,
+      "anchor": "base",
+      "orientation": "socket",
+      "ownership": [],
+      "supportY": 0.025,
+      "solid": false
+    }
+  ],
+  "scenes": [
+    {
+      "id": "courtyard",
+      "start": 0,
+      "end": 30,
+      "objective": "Show the first flame cause a second signal across the courtyard.",
+      "environment": "palace",
+      "lighting": "sunset",
+      "actors": [
+        "keeper",
+        "apprentice"
+      ],
+      "objects": [
+        "torch",
+        "reply",
+        "beacon",
+        "far-beacon"
+      ],
+      "lightingTo": "night",
+      "obstacles": [],
+      "effects": [
+        {
+          "kind": "dust",
+          "start": 0,
+          "duration": 30,
+          "origin": [
+            0,
+            0,
+            -3
+          ],
+          "extent": [
+            9,
+            4,
+            9
+          ],
+          "count": 50,
+          "strength": 0.25,
+          "seed": 19,
+          "wind": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "fire",
+          "start": 12,
+          "duration": 18,
+          "origin": [
+            -0.7,
+            1.2,
+            0.45
+          ],
+          "extent": [
+            0.7,
+            1,
+            0.7
+          ],
+          "count": 90,
+          "strength": 0.85,
+          "seed": 19,
+          "wind": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "smoke",
+          "start": 13,
+          "duration": 17,
+          "origin": [
+            -0.7,
+            1.4,
+            0.45
+          ],
+          "extent": [
+            1,
+            1.7,
+            1
+          ],
+          "count": 32,
+          "strength": 0.3,
+          "seed": 19,
+          "wind": [
+            0.18,
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "fire",
+          "start": 19,
+          "duration": 11,
+          "origin": [
+            1.76,
+            0.8,
+            -1.55
+          ],
+          "extent": [
+            0.6,
+            0.8,
+            0.6
+          ],
+          "count": 60,
+          "strength": 0.85,
+          "seed": 19,
+          "wind": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "concepts": [],
+      "shots": [
+        {
+          "id": "watch",
+          "start": 0,
+          "end": 5,
+          "intent": "establish",
+          "motivation": "Establish two watchkeepers and two unlit beacons.",
+          "subject": {
+            "position": [
+              0.4,
+              1.6,
+              -0.5
+            ]
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "actor": "keeper",
+              "point": "root"
+            },
+            {
+              "actor": "apprentice",
+              "point": "head"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.13,
+                "pitch": 0.19,
+                "distance": 13.8,
+                "fov": 44
+              },
+              {
+                "time": 5,
+                "yaw": -0.05,
+                "pitch": 0.1,
+                "distance": 12.2
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "signal",
+          "start": 5,
+          "end": 10,
+          "intent": "action",
+          "motivation": "A raised lantern calls the distant keeper to attention.",
+          "subject": {
+            "actor": "keeper",
+            "point": "body"
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "object": "torch"
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.18,
+                "pitch": -0.04,
+                "distance": 10.2,
+                "fov": 40
+              },
+              {
+                "time": 5,
+                "yaw": 0.26,
+                "distance": 9.2
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "ignition",
+          "start": 10,
+          "end": 15,
+          "intent": "detail",
+          "motivation": "The carried flame reaches the first beacon.",
+          "subject": {
+            "position": [
+              -0.5,
+              1.55,
+              0.45
+            ]
+          },
+          "protect": [
+            {
+              "object": "torch"
+            },
+            {
+              "position": [
+                -1.2,
+                0.1,
+                0.45
+              ]
+            },
+            {
+              "position": [
+                -0.7,
+                2.1,
+                0.45
+              ]
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.23,
+                "distance": 8,
+                "fov": 38
+              },
+              {
+                "time": 5,
+                "yaw": 0.12,
+                "distance": 7.4
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "relay",
+          "start": 15,
+          "end": 20,
+          "intent": "reveal",
+          "motivation": "Reveal the apprentice repeating the signal with the same lantern.",
+          "subject": {
+            "position": [
+              0.65,
+              1.6,
+              -0.6
+            ]
+          },
+          "protect": [
+            {
+              "actor": "apprentice",
+              "point": "head"
+            },
+            {
+              "object": "reply"
+            },
+            {
+              "position": [
+                -0.7,
+                2.1,
+                0.45
+              ]
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.05,
+                "distance": 12,
+                "fov": 42
+              },
+              {
+                "time": 5,
+                "yaw": -0.14,
+                "distance": 11.3
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "answer",
+          "start": 20,
+          "end": 25,
+          "intent": "reaction",
+          "motivation": "Both flames hold while the keepers acknowledge each other.",
+          "subject": {
+            "position": [
+              0.6,
+              1.55,
+              -0.4
+            ]
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "actor": "apprentice",
+              "point": "head"
+            },
+            {
+              "position": [
+                -0.7,
+                2.1,
+                0.45
+              ]
+            },
+            {
+              "position": [
+                1.76,
+                1.7,
+                -1.55
+              ]
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": -0.1,
+                "distance": 12.1,
+                "fov": 42
+              },
+              {
+                "time": 5,
+                "yaw": 0.02,
+                "distance": 12.7
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        },
+        {
+          "id": "safe-night",
+          "start": 25,
+          "end": 30,
+          "intent": "reveal",
+          "motivation": "Two warm signals remain visible as night settles.",
+          "subject": {
+            "position": [
+              0.5,
+              1.5,
+              -0.3
+            ]
+          },
+          "protect": [
+            {
+              "actor": "keeper",
+              "point": "head"
+            },
+            {
+              "actor": "keeper",
+              "point": "root"
+            },
+            {
+              "actor": "apprentice",
+              "point": "head"
+            },
+            {
+              "position": [
+                1.76,
+                1.7,
+                -1.55
+              ]
+            }
+          ],
+          "camera": {
+            "keys": [
+              {
+                "time": 0,
+                "yaw": 0.02,
+                "pitch": 0.15,
+                "distance": 13.2,
+                "fov": 44
+              },
+              {
+                "time": 5,
+                "yaw": 0.1,
+                "pitch": 0.22,
+                "distance": 14
+              }
+            ]
+          },
+          "transition": {
+            "kind": "cut",
+            "duration": 0
+          }
+        }
+      ]
+    }
+  ],
+  "continuity": {
+    "maxRootSpeed": 8,
+    "maxPropSpeed": 10
+  }
+}

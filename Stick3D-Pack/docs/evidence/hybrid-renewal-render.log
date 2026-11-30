@@ -1,0 +1,10 @@
+{"id":"HybridShort","ok":true,"frames":1080,"issues":0,"report":"../99-exports/v5/hybrid/patch-renewal.mp4.preflight.json"}
+{"id":"HybridShort","output":"../99-exports/v5/hybrid/patch-renewal.mp4","frameRange":[900,1079],"concurrency":2,"scale":1,"chromiumOptions":{"gl":"angle"}}
+{"renderedFrames":0,"encodedFrames":0,"elapsedSeconds":3}
+{"renderedFrames":30,"encodedFrames":0,"elapsedSeconds":14}
+{"renderedFrames":60,"encodedFrames":0,"elapsedSeconds":22}
+{"renderedFrames":90,"encodedFrames":3,"elapsedSeconds":31}
+{"renderedFrames":120,"encodedFrames":27,"elapsedSeconds":39}
+{"renderedFrames":150,"encodedFrames":51,"elapsedSeconds":48}
+{"renderedFrames":180,"encodedFrames":75,"elapsedSeconds":57}
+{"id":"HybridShort","output":"../99-exports/v5/hybrid/patch-renewal.mp4","width":1080,"height":1920,"scale":1,"fps":30,"frames":180,"concurrency":2,"options":{"chromiumOptions":{"gl":"angle"}},"muted":true,"audioPipeline":"remotion","elapsedSeconds":59.852571600000005}

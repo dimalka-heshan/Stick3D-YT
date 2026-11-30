@@ -1,0 +1,92 @@
+
+> engine@1.0.0 test
+> tsc -p tsconfig.test.json && node --test tests/*.test.cjs
+
+✔ video preflight exposes missing required audio instead of entering a stalled render (8.4044ms)
+✔ archived V4 production and all reusable components remain byte-identical (3.5272ms)
+✔ portable renderer validates backend and explicit browser failures (2.8547ms)
+✔ motion core crosses the quaternion wrap by the short arc (3.2835ms)
+✔ masked layers preserve legs, add reference deltas and reject ambiguous ownership (9.95ms)
+✔ curves and timed transitions have exact endpoints and reject invalid keys (0.3775ms)
+✔ leg IK places a flat sole under a rotated pelvis without changing lengths (7.2714ms)
+✔ locomotion locks stance feet in world space for every cast and gait (2894.8584ms)
+✔ locomotion root speed, stops, malformed plans and random seeking are explicit (3.8484ms)
+✔ idle, crouch, seated transition and jump keep contact and have continuous motion (850.0833ms)
+✔ acting is masked, deterministic and includes all requested gestures (7.0681ms)
+✔ attachment ownership changes preserve world transforms under yaw and scale (2.4666ms)
+✔ interaction grips stay coincident and unreachable reaches report residuals (1179.6296ms)
+✔ anomaly checks catch limit, slide, ground, velocity, displacement and attachment faults (5.7199ms)
+✔ gait stance contacts and start-stop boundaries pass temporal diagnostics (182.7229ms)
+✔ crawl and authored ladder traversal do not penetrate ground or slide support feet (414.3463ms)
+✔ authored stairs respect tread contacts both uphill and downhill (478.5412ms)
+✔ motion tracks blend root, poses and contacts at deterministic state boundaries (8.1802ms)
+✔ head-only acting preserves gait arms and bounded easing never produces negative weights (6.3522ms)
+✔ interaction samples expose constrained wrist orientation and world-space pair feet (3.0906ms)
+✖ door contact is on the projecting handle outside the leaf surface (5.1327ms)
+✖ door reach and release keep the wrist behind the leaf including partial contact (22.3319ms)
+✔ pair interactions remain finite across the complete contact and release sequence (2058.9973ms)
+✔ asset grip alignment keeps the named handle at the requested pose after rotation and scaling (1.4065ms)
+✔ colored glass stays transparent while paint overrides preserve opaque surfaces (0.2318ms)
+✔ age and build presets ground their neutral ankles against a shared floor (1.2958ms)
+✔ authored sets use existing assets, themes and declared material slots (0.4466ms)
+✔ hierarchy has one root and every joint connects to an earlier parent (1.3886ms)
+✔ neutral sole is grounded and head top matches configured height (1.9835ms)
+✔ FK inherits parent rotation without stretching a single bone (1.7132ms)
+✔ world transform and socket inherit translation, yaw and uniform scale exactly once (0.9499ms)
+✔ socket offsets rotate with wrist and reject missing sockets (0.6729ms)
+✔ constraints prevent elbow hyperextension and invalid input fails explicitly (0.9347ms)
+✔ two bone IK reaches targets and preserves lengths at singular/unreachable targets (0.4619ms)
+✔ arm IK operates under a rotated torso and reports constrained residual (1.0048ms)
+✔ pose blending has exact endpoints without mutating presets (0.4761ms)
+✔ timeline is random-access deterministic and equivalent at 30/60 fps (1.2577ms)
+✔ demo transitions keep feet grounded and hands continuous, including entering/leaving IK (41.415ms)
+✔ single torso skin follows instance transform and can seek back without cumulative deformation (8.9143ms)
+ℹ tests 39
+ℹ suites 0
+ℹ pass 37
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8290.7583
+
+✖ failing tests:
+
+test at tests\motion.test.cjs:179:1
+✖ door contact is on the projecting handle outside the leaf surface (5.1327ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(new Vector3(...sample.handContacts[0].target).distanceTo(new Vector3(...target))<1e-8)
+  
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\motion.test.cjs:182:9)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\motion.test.cjs:184:1
+✖ door reach and release keep the wrist behind the leaf including partial contact (22.3319ms)
+  AssertionError [ERR_ASSERTION]: frame 28: wrist within leaf clearance -0.18817835361148594
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\motion.test.cjs:189:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

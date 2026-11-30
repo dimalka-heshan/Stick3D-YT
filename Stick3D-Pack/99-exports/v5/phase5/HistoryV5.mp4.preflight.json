@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "production": "HistoryV5",
+  "frames": 900,
+  "fps": 30,
+  "issues": [],
+  "coverage": {
+    "motion": "every output frame",
+    "framing": "authored protected points",
+    "collision": "actor envelopes, solid props and authored AABBs; set asset envelopes warn",
+    "semantics": "requires visual review",
+    "audio": "not inspected"
+  },
+  "defaults": [],
+  "cameraAdjustments": []
+}

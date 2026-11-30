@@ -1,0 +1,19 @@
+original 23.600s -> trimmed 21.819s (removed 1.781s in 8 cuts)
+{'orig_pause_start': 4.724, 'orig_pause_len': 0.556, 'new_pause_len': 0.237, 'removed': 0.319}
+{'orig_pause_start': 7.727, 'orig_pause_len': 0.212, 'new_pause_len': 0.133, 'removed': 0.078}
+{'orig_pause_start': 9.285, 'orig_pause_len': 0.493, 'new_pause_len': 0.218, 'removed': 0.275}
+{'orig_pause_start': 11.649, 'orig_pause_len': 0.278, 'new_pause_len': 0.154, 'removed': 0.125}
+{'orig_pause_start': 14.068, 'orig_pause_len': 0.578, 'new_pause_len': 0.244, 'removed': 0.335}
+{'orig_pause_start': 18.851, 'orig_pause_len': 0.587, 'new_pause_len': 0.246, 'removed': 0.341}
+{'orig_pause_start': 21.243, 'orig_pause_len': 0.349, 'new_pause_len': 0.175, 'removed': 0.174}
+{'orig_pause_start': 23.416, 'orig_pause_len': 0.184, 'new_pause_len': 0.05, 'removed': 0.134}
+47 words aligned, last end 21.82s
+OK words=47 duration=21.82s frames=655 at 30fps -> set durationInFrames in engine/src/Root.tsx
+
+{
+  "rawAudioSeconds": 21.819188,
+  "ceilFrames30fps": 655,
+  "compositionSeconds": 21.833333333333332,
+  "tailPaddingSeconds": 0.014145333333331678,
+  "publicWritesConfinedToTemporaryRoot": true
+}

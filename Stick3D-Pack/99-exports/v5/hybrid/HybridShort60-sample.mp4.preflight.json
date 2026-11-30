@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "production": "HybridShort",
+  "frames": 2160,
+  "fps": 60,
+  "issues": [],
+  "coverage": {
+    "motion": "every output frame",
+    "framing": "authored protected points",
+    "collision": "actor envelopes, solid props and authored AABBs; set asset envelopes warn",
+    "semantics": "requires visual review",
+    "audio": "not inspected"
+  },
+  "defaults": [],
+  "cameraAdjustments": []
+}

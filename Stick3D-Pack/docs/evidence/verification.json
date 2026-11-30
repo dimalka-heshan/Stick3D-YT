@@ -1,0 +1,68 @@
+{
+  "CharacterV5Demo.mp4": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 240,
+    "video_seconds": 8.0,
+    "sha256": "5a3a78eed312976eb7a3366292ef83e8009b44c5c4857dcc9789540e9fc70b79"
+  },
+  "CharacterV5Demo60.mp4": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 480,
+    "video_seconds": 8.0,
+    "sha256": "6ce05f238a357cf1f91ecd3ebd6f4b740f18f4cec495be840d769d8be3997be3"
+  },
+  "60fps-smoke.mp4": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 12,
+    "video_seconds": 0.2,
+    "sha256": "5ca1f7015602789e1c0185546bd9810ceb801f17a2fde6a101077449a4b95a44"
+  },
+  "equivalent_fps_frames": [
+    {
+      "seconds": 1.0,
+      "sha256": "fc3563c7a7f8b327f68873c0dcd16be4352337e1b35de66b68e4662169e32267"
+    },
+    {
+      "seconds": 3.0,
+      "sha256": "c97045c5c60254d2c13438f4c94f1bdd2aacb257b27f1cd057b89abb36a93241"
+    },
+    {
+      "seconds": 5.0,
+      "sha256": "e69f42b380e3c21f057738a2cebfb22bff75efcefd0cf391ec9308af89e35de2"
+    }
+  ],
+  "random_access_repeat_exact": true,
+  "v4_comparison": [
+    {
+      "frame": 45,
+      "changed_pixels": 1,
+      "maximum_channel_difference": 1
+    },
+    {
+      "frame": 210,
+      "changed_pixels": 0,
+      "maximum_channel_difference": 0
+    },
+    {
+      "frame": 330,
+      "changed_pixels": 0,
+      "maximum_channel_difference": 0
+    },
+    {
+      "frame": 480,
+      "changed_pixels": 0,
+      "maximum_channel_difference": 0
+    },
+    {
+      "frame": 630,
+      "changed_pixels": 0,
+      "maximum_channel_difference": 0
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+✖ explicit required audio is checked even without a legacy manifest (3.9089ms)
+✔ release quality names retain legacy budgets (34.6924ms)
+✔ auto-frame invalid cameras and misspelled material slots cannot bypass diagnostics (3561.7811ms)
+✔ caption groups use output fps, respect gaps and never show future words (3.0067ms)
+✔ media ingestion rejects unsafe audio paths, missing captions and invalid word times (7.5879ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 4
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3707.6867
+
+✖ failing tests:
+
+test at tests\release.test.cjs:3:1
+✖ explicit required audio is checked even without a legacy manifest (3.9089ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\release.test.cjs:7:13)
+      at async Test.run (node:internal/test_runner/test:1389:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: /Missing required asset/,
+    operator: 'throws',
+    diff: 'simple'
+  }

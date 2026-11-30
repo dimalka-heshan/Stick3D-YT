@@ -1,0 +1,16 @@
+{
+  "id": "AnimationV5Showcase",
+  "output": "../99-exports/v5/phase3/patch-door.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 120,
+  "concurrency": 1,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "muted": true,
+  "elapsedSeconds": 26.1249312
+}

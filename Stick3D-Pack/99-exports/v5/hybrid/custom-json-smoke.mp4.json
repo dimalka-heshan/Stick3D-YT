@@ -1,0 +1,18 @@
+{
+  "id": "HybridShort",
+  "output": "../99-exports/v5/hybrid/custom-json-smoke.mp4",
+  "width": 1080,
+  "height": 1920,
+  "scale": 1,
+  "fps": 30,
+  "frames": 3,
+  "concurrency": 2,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "muted": true,
+  "audioPipeline": "remotion",
+  "elapsedSeconds": 6.856800800000001
+}
