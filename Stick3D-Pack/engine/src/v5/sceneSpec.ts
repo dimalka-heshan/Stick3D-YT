@@ -53,6 +53,9 @@ export const ProductionSchema=z.object({
   }).strict()).default([]),
   scenes:z.array(z.object({id,...window,objective:z.string().min(1),environment:named(ENVIRONMENTS),lighting:named(LIGHT_RIGS),
     actors:z.array(id).min(1),objects:z.array(id).default([]),lightingTo:named(LIGHT_RIGS).optional(),quality:quality.optional(),grade:grade.optional(),customWorld:id.optional(),sky:z.enum(['auto','clear','golden','sunset','night','storm','overcast','neon','underwater','space','none']).optional(),
+    setMaterials:z.record(z.object({color:color.optional(),roughness:n.min(0).max(1).optional(),normalScale:n.min(0).max(1).optional()}).strict()).optional(),
+    hybrid:z.object({hdri:id.optional(),floor:z.object({texture:id,position:vec,size:z.tuple([n.positive(),n.positive()]),repeat:z.tuple([n.positive(),n.positive()]),tint:color.optional(),replace:z.boolean().default(false)}).strict().optional(),
+      models:z.array(z.object({asset:id,position:vec,height:n.positive(),yaw:n.default(0),supportY:n.default(0)}).strict()).max(16).default([])}).strict().optional(),
     lightAdjustment:z.object({keyOffset:vec.optional(),fillIntensity:n.min(0).max(4).optional(),ambient:n.min(0).max(3).optional(),exposure:n.min(-3).max(3).optional()}).strict().optional(),
     obstacles:z.array(z.object({id,min:vec,max:vec,camera:z.boolean().default(true)}).strict()).default([]),
     effects:z.array(z.object({kind:z.enum(['rain','snow','mist','dust','fire','smoke','sparks','splash','debris','wind','impact','motes','embers','magic','shockwave','wake','caustics','lensGlint']),
@@ -157,6 +160,7 @@ export function parseProduction(input:unknown):ParseResult {
         (!['cut','match'].includes(tr.kind)&&tr.duration===0))issue(at+'.transition','Invalid transition window');
     });
     s.obstacles.forEach((b,j)=>{if(b.min.some((v,k)=>v>b.max[k]))issue(path+'.obstacles.'+j,'Inverted collision box');});
+    s.hybrid?.models.forEach((m,j)=>{if(Math.abs(m.position[1]-m.supportY)>.07)issue(path+'.hybrid.models.'+j,'Model base must meet the declared support height');});
     s.effects.forEach((e,j)=>{if(e.start<s.start||e.start+e.duration>s.end||e.extent.some(v=>v<=0))issue(path+'.effects.'+j,'Effect exceeds scene or has invalid extent');});
     s.concepts.forEach((c,j)=>{keys(c.switch,path+'.concepts.'+j+'.switch');
       if(c.switch.some(k=>k.value<0||k.value>1||k.time<s.start||k.time>s.end))issue(path+'.concepts.'+j,'Switch values must be 0..1 within scene');

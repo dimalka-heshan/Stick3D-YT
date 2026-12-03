@@ -1,5 +1,9 @@
 # MASTER PROMPT — Stick3D video production
 
+## Topic-to-Short workflow
+
+For new topic-driven Shorts, use `$stick3d-video`, `AGENTS.md` and `docs/SHORTS_WORKFLOW.md`. Put narration beside the reusable production JSON. The Shorts command generates local narration, aligned captions, a score, scene cues and an AAC master. Use word anchors for visible beats, inspect the preview and render with the shot cache. The older TSX authoring and supplied-voice workflow remains available for existing or bespoke productions.
+
 ## Environment graphics refinement (current)
 
 For richer environments/light/material/color, read docs/V5_GRAPHICS_UPGRADE.md. Reuse ScenicDetails and the existing renderer/director; keep complete plant envelopes out of action corridors, derive roots from terrain, and author meaningful foreground/middle/background layers. Use coherent per-scene lighting/grades, controlled texture/normal scale and the shared filtered bloom. Validate actual encoded motion and matched captures before claiming visual improvement. Do not change character identity or rebuild the engine to obtain these environment improvements. Source validation does not certify every world-builder biome. The prior temporal-blur/render-lock proposal remains separate.

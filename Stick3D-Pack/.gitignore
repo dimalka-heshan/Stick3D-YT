@@ -11,3 +11,8 @@ engine/build/
 *.pem
 *.key
 engine/.production-build/
+engine/.shorts-cache/
+.remotion/
+engine/public/shorts-media/
+shorts-work/
+.audio-cache/

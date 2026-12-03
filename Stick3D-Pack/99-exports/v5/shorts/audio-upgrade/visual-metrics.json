@@ -1,0 +1,167 @@
+{
+  "samples": [
+    {
+      "frame": 0,
+      "mean_luma": 0.5963338856669429,
+      "contrast_std": 0.1284026184462132,
+      "mean_saturation": 0.24807295981772992,
+      "edge_sharpness": 0.0736709472521403,
+      "dark_fraction": 4.4014084507042256e-05,
+      "bright_fraction": 0.0034110915492957744
+    },
+    {
+      "frame": 48,
+      "mean_luma": 0.5902177402651202,
+      "contrast_std": 0.13768026541741057,
+      "mean_saturation": 0.2610588407898371,
+      "edge_sharpness": 0.08064787006351837,
+      "dark_fraction": 0.0014524647887323944,
+      "bright_fraction": 0.004445422535211268
+    },
+    {
+      "frame": 97,
+      "mean_luma": 0.5805857325324496,
+      "contrast_std": 0.14188831814076228,
+      "mean_saturation": 0.2801914181165424,
+      "edge_sharpness": 0.07670006558961613,
+      "dark_fraction": 0.009264964788732394,
+      "bright_fraction": 0.0005501760563380282
+    },
+    {
+      "frame": 98,
+      "mean_luma": 0.647096106048053,
+      "contrast_std": 0.10979769822754055,
+      "mean_saturation": 0.20775286523059927,
+      "edge_sharpness": 0.04968948494890914,
+      "dark_fraction": 4.4014084507042256e-05,
+      "bright_fraction": 0.003125
+    },
+    {
+      "frame": 188,
+      "mean_luma": 0.6425225248550125,
+      "contrast_std": 0.114036939415083,
+      "mean_saturation": 0.2119525856117095,
+      "edge_sharpness": 0.05773664043082021,
+      "dark_fraction": 0.00022007042253521127,
+      "bright_fraction": 0.004027288732394366
+    },
+    {
+      "frame": 278,
+      "mean_luma": 0.6349953396851699,
+      "contrast_std": 0.11073189108858043,
+      "mean_saturation": 0.2230331745374206,
+      "edge_sharpness": 0.05320060066280033,
+      "dark_fraction": 0.0,
+      "bright_fraction": 0.0002420774647887324
+    },
+    {
+      "frame": 279,
+      "mean_luma": 0.549253659210163,
+      "contrast_std": 0.16163627304641898,
+      "mean_saturation": 0.3271723108257388,
+      "edge_sharpness": 0.08881446768848383,
+      "dark_fraction": 0.019124119718309858,
+      "bright_fraction": 0.0007482394366197183
+    },
+    {
+      "frame": 408,
+      "mean_luma": 0.5620735811930405,
+      "contrast_std": 0.1729913273750389,
+      "mean_saturation": 0.3227163594310964,
+      "edge_sharpness": 0.09877735777409556,
+      "dark_fraction": 0.019102112676056337,
+      "bright_fraction": 0.010673415492957746
+    },
+    {
+      "frame": 537,
+      "mean_luma": 0.5706313863573598,
+      "contrast_std": 0.1763991966601729,
+      "mean_saturation": 0.3196911246893123,
+      "edge_sharpness": 0.10258215962441314,
+      "dark_fraction": 0.01987235915492958,
+      "bright_fraction": 0.011751760563380282
+    },
+    {
+      "frame": 538,
+      "mean_luma": 0.5652231772990887,
+      "contrast_std": 0.20169101081338908,
+      "mean_saturation": 0.3410748066832367,
+      "edge_sharpness": 0.09962467205191937,
+      "dark_fraction": 0.028191021126760564,
+      "bright_fraction": 0.012455985915492958
+    },
+    {
+      "frame": 628,
+      "mean_luma": 0.5786194248826291,
+      "contrast_std": 0.20322335876981432,
+      "mean_saturation": 0.32660927575255455,
+      "edge_sharpness": 0.09835352803093068,
+      "dark_fraction": 0.02640845070422535,
+      "bright_fraction": 0.012147887323943661
+    },
+    {
+      "frame": 719,
+      "mean_luma": 0.5920133423087545,
+      "contrast_std": 0.20494020940393787,
+      "mean_saturation": 0.3205868544600939,
+      "edge_sharpness": 0.09301591411212372,
+      "dark_fraction": 0.02640845070422535,
+      "bright_fraction": 0.017649647887323944
+    },
+    {
+      "frame": 720,
+      "mean_luma": 0.5497915803645402,
+      "contrast_std": 0.1665334829295848,
+      "mean_saturation": 0.32131731565865784,
+      "edge_sharpness": 0.09277055716652859,
+      "dark_fraction": 0.020158450704225353,
+      "bright_fraction": 0.0030149647887323943
+    },
+    {
+      "frame": 787,
+      "mean_luma": 0.5598191970450151,
+      "contrast_std": 0.1762287389771951,
+      "mean_saturation": 0.3176285901684618,
+      "edge_sharpness": 0.10151149544324772,
+      "dark_fraction": 0.020246478873239437,
+      "bright_fraction": 0.012037852112676056
+    },
+    {
+      "frame": 855,
+      "mean_luma": 0.5648079777685722,
+      "contrast_std": 0.1691124980718857,
+      "mean_saturation": 0.32476862399889533,
+      "edge_sharpness": 0.08931562413697874,
+      "dark_fraction": 0.019256161971830985,
+      "bright_fraction": 0.006073943661971831
+    },
+    {
+      "frame": 856,
+      "mean_luma": 0.6077055716652858,
+      "contrast_std": 0.13997696303207408,
+      "mean_saturation": 0.26633526650096656,
+      "edge_sharpness": 0.07232998481082574,
+      "dark_fraction": 0.006756161971830986,
+      "bright_fraction": 0.003279049295774648
+    },
+    {
+      "frame": 952,
+      "mean_luma": 0.6151102941176471,
+      "contrast_std": 0.13573079430971416,
+      "mean_saturation": 0.2565372134769401,
+      "edge_sharpness": 0.07302480323115162,
+      "dark_fraction": 0.003653169014084507,
+      "bright_fraction": 0.004753521126760563
+    },
+    {
+      "frame": 1049,
+      "mean_luma": 0.6231694455951395,
+      "contrast_std": 0.1271891444767353,
+      "mean_saturation": 0.24815451532725766,
+      "edge_sharpness": 0.06552247307373654,
+      "dark_fraction": 0.0012103873239436619,
+      "bright_fraction": 0.0030369718309859154
+    }
+  ],
+  "warnings": []
+}

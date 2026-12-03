@@ -1,0 +1,498 @@
+{
+  "file": "One-Tiny-Gap-Mastered.mp4",
+  "sha256": "9d26bc3cdc357487d2e4011104a79d653da19e799793628e438a56b81488ccee",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "avg_frame_rate": "30/1",
+      "duration": "35.000000",
+      "bit_rate": "3750924",
+      "nb_read_frames": "1050"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "duration": "35.000000",
+      "bit_rate": "192341",
+      "nb_read_frames": "1641"
+    }
+  ],
+  "decodePassed": true,
+  "renderAdapter": {
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/123.0.6312.86 Safari/537.36",
+    "renderer": "ANGLE (Intel, Intel(R) Graphics (0x0000A7AB) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "previewSeconds": 76.217,
+  "coldFinalSeconds": 965.817,
+  "coldPictureSeconds": 878.721,
+  "warmFinalSeconds": 39.261,
+  "warmPictureCacheHits": 6,
+  "byteIdenticalReplay": true,
+  "audioPrepSecondsFromCachedSegments": 17.278,
+  "finalAudioCacheHit": true,
+  "warmFinalAudioSeconds": 0.002,
+  "offlineColdVoicePrepSecondsDuringRender": 182.415,
+  "oneLineEdit": {
+    "segmentCacheHits": 5,
+    "segmentCount": 6,
+    "preparationSecondsDuringRender": 68.065
+  },
+  "mastering": {
+    "integratedLUFS": -14.02,
+    "truePeakDBTP": -1.61,
+    "ok": true
+  },
+  "narrationEngine": "kokoro",
+  "voice": "am_michael",
+  "wordCount": 86,
+  "firstWord": {
+    "word": "Why",
+    "start": 0.0,
+    "end": 0.17
+  },
+  "lastWord": {
+    "word": "flow",
+    "start": 31.72,
+    "end": 32.38
+  },
+  "cues": [
+    {
+      "t": 0.73333,
+      "sfx": "footstep",
+      "db": -15,
+      "source": "foot:engineer:L"
+    },
+    {
+      "t": 1.46667,
+      "sfx": "footstep",
+      "db": -15,
+      "source": "foot:engineer:R"
+    },
+    {
+      "t": 2.2,
+      "sfx": "footstep",
+      "db": -15,
+      "source": "foot:engineer:L"
+    },
+    {
+      "t": 2.93333,
+      "sfx": "footstep",
+      "db": -15,
+      "source": "foot:engineer:R"
+    },
+    {
+      "t": 11.12251,
+      "sfx": "tick",
+      "db": -4,
+      "source": "authored"
+    },
+    {
+      "t": 11.18155,
+      "sfx": "ding",
+      "db": -10,
+      "source": "authored"
+    },
+    {
+      "t": 20.00665,
+      "sfx": "tick",
+      "db": -4,
+      "source": "authored"
+    },
+    {
+      "t": 24.84,
+      "sfx": "ding",
+      "db": -10,
+      "source": "authored"
+    }
+  ],
+  "music": {
+    "title": "Built-in procedural score",
+    "digest": "procedural:science:0",
+    "licenseStatus": "original"
+  },
+  "isolatedNarrationAACRealignment": {
+    "medianMs": 0.0,
+    "maxMs": 60,
+    "edgesBeyond100Ms": 0
+  },
+  "fullMixRealignment": {
+    "medianMs": 0.0,
+    "maxMs": 510,
+    "edgesBeyond100Ms": 3
+  },
+  "audioWaveformOffsetAcrossVoicedWindows": [
+    {
+      "word": "one",
+      "start": 0.37,
+      "offsetMs": 0.0,
+      "correlation": 0.9969
+    },
+    {
+      "word": "tiny",
+      "start": 0.75,
+      "offsetMs": 0.0,
+      "correlation": 0.9882
+    },
+    {
+      "word": "gap",
+      "start": 1.25,
+      "offsetMs": 0.0,
+      "correlation": 0.994
+    },
+    {
+      "word": "turn",
+      "start": 1.56,
+      "offsetMs": 0.0,
+      "correlation": 0.9915
+    },
+    {
+      "word": "whole",
+      "start": 1.9,
+      "offsetMs": 0.0,
+      "correlation": 0.9932
+    },
+    {
+      "word": "lamp",
+      "start": 2.17,
+      "offsetMs": 0.0,
+      "correlation": 0.997
+    },
+    {
+      "word": "Watch",
+      "start": 3.26,
+      "offsetMs": 0.0,
+      "correlation": 0.9955
+    },
+    {
+      "word": "copper",
+      "start": 3.72,
+      "offsetMs": 0.0,
+      "correlation": 0.996
+    },
+    {
+      "word": "switch",
+      "start": 4.18,
+      "offsetMs": 0.0,
+      "correlation": 0.9883
+    },
+    {
+      "word": "battery",
+      "start": 5.3,
+      "offsetMs": 0.0,
+      "correlation": 0.994
+    },
+    {
+      "word": "can",
+      "start": 5.81,
+      "offsetMs": 0.0,
+      "correlation": 0.9944
+    },
+    {
+      "word": "push",
+      "start": 6.02,
+      "offsetMs": 0.0,
+      "correlation": 0.9927
+    },
+    {
+      "word": "charge",
+      "start": 6.35,
+      "offsetMs": 0.0,
+      "correlation": 0.9928
+    },
+    {
+      "word": "open",
+      "start": 7.39,
+      "offsetMs": 0.0,
+      "correlation": 0.9869
+    },
+    {
+      "word": "gap",
+      "start": 7.89,
+      "offsetMs": 0.0,
+      "correlation": 0.9953
+    },
+    {
+      "word": "breaks",
+      "start": 8.2,
+      "offsetMs": 0.0,
+      "correlation": 0.9935
+    },
+    {
+      "word": "path",
+      "start": 8.7,
+      "offsetMs": 0.0,
+      "correlation": 0.9821
+    },
+    {
+      "word": "Close",
+      "start": 9.5,
+      "offsetMs": 0.0,
+      "correlation": 0.9936
+    },
+    {
+      "word": "bridge",
+      "start": 9.89,
+      "offsetMs": 0.0,
+      "correlation": 0.9955
+    },
+    {
+      "word": "lamp",
+      "start": 10.78,
+      "offsetMs": 0.0,
+      "correlation": 0.9963
+    },
+    {
+      "word": "glowing",
+      "start": 12.37,
+      "offsetMs": 0.0,
+      "correlation": 0.9978
+    },
+    {
+      "word": "dots",
+      "start": 12.91,
+      "offsetMs": 0.0,
+      "correlation": 0.9963
+    },
+    {
+      "word": "trace",
+      "start": 13.38,
+      "offsetMs": 0.0,
+      "correlation": 0.9911
+    },
+    {
+      "word": "loop",
+      "start": 13.84,
+      "offsetMs": 0.0,
+      "correlation": 0.9908
+    },
+    {
+      "word": "from",
+      "start": 14.16,
+      "offsetMs": 0.0,
+      "correlation": 0.983
+    },
+    {
+      "word": "battery",
+      "start": 14.47,
+      "offsetMs": 0.0,
+      "correlation": 0.9908
+    },
+    {
+      "word": "through",
+      "start": 15.4,
+      "offsetMs": 0.0,
+      "correlation": 0.9971
+    },
+    {
+      "word": "lamp",
+      "start": 15.81,
+      "offsetMs": 0.0,
+      "correlation": 0.9962
+    },
+    {
+      "word": "Open",
+      "start": 17.16,
+      "offsetMs": 0.0,
+      "correlation": 0.9825
+    },
+    {
+      "word": "that",
+      "start": 17.58,
+      "offsetMs": 0.0,
+      "correlation": 0.9949
+    },
+    {
+      "word": "same",
+      "start": 17.78,
+      "offsetMs": 0.0,
+      "correlation": 0.9936
+    },
+    {
+      "word": "switch",
+      "start": 18.18,
+      "offsetMs": 0.0,
+      "correlation": 0.9948
+    },
+    {
+      "word": "lamp",
+      "start": 19.22,
+      "offsetMs": 0.0,
+      "correlation": 0.9956
+    },
+    {
+      "word": "goes",
+      "start": 19.69,
+      "offsetMs": 0.0,
+      "correlation": 0.9921
+    },
+    {
+      "word": "dark",
+      "start": 20.04,
+      "offsetMs": 0.0,
+      "correlation": 0.9878
+    },
+    {
+      "word": "even",
+      "start": 21.08,
+      "offsetMs": 0.0,
+      "correlation": 0.9957
+    },
+    {
+      "word": "battery",
+      "start": 21.65,
+      "offsetMs": 0.0,
+      "correlation": 0.9944
+    },
+    {
+      "word": "still",
+      "start": 22.36,
+      "offsetMs": 0.0,
+      "correlation": 0.9919
+    },
+    {
+      "word": "connected",
+      "start": 22.69,
+      "offsetMs": 0.0,
+      "correlation": 0.9942
+    },
+    {
+      "word": "on",
+      "start": 23.23,
+      "offsetMs": 0.0,
+      "correlation": 0.9956
+    },
+    {
+      "word": "one",
+      "start": 23.46,
+      "offsetMs": 0.0,
+      "correlation": 0.9968
+    },
+    {
+      "word": "side",
+      "start": 23.7,
+      "offsetMs": 0.0,
+      "correlation": 0.9797
+    },
+    {
+      "word": "Close",
+      "start": 24.49,
+      "offsetMs": 0.0,
+      "correlation": 0.9962
+    },
+    {
+      "word": "again",
+      "start": 24.84,
+      "offsetMs": 0.0,
+      "correlation": 0.9944
+    },
+    {
+      "word": "Same",
+      "start": 25.73,
+      "offsetMs": 0.0,
+      "correlation": 0.9941
+    },
+    {
+      "word": "battery",
+      "start": 26.1,
+      "offsetMs": 0.0,
+      "correlation": 0.9933
+    },
+    {
+      "word": "same",
+      "start": 26.63,
+      "offsetMs": 0.0,
+      "correlation": 0.9966
+    },
+    {
+      "word": "lamp",
+      "start": 27.05,
+      "offsetMs": 0.0,
+      "correlation": 0.9983
+    },
+    {
+      "word": "one",
+      "start": 27.43,
+      "offsetMs": 0.0,
+      "correlation": 0.9955
+    },
+    {
+      "word": "change",
+      "start": 27.72,
+      "offsetMs": 0.0,
+      "correlation": 0.9791
+    },
+    {
+      "word": "circuit",
+      "start": 28.7,
+      "offsetMs": 0.0,
+      "correlation": 0.9955
+    },
+    {
+      "word": "needs",
+      "start": 29.19,
+      "offsetMs": 0.0,
+      "correlation": 0.9955
+    },
+    {
+      "word": "path",
+      "start": 30.13,
+      "offsetMs": 0.0,
+      "correlation": 0.9948
+    },
+    {
+      "word": "steady",
+      "start": 30.78,
+      "offsetMs": 0.0,
+      "correlation": 0.9937
+    },
+    {
+      "word": "current",
+      "start": 31.21,
+      "offsetMs": 0.0,
+      "correlation": 0.9967
+    },
+    {
+      "word": "flow",
+      "start": 31.72,
+      "offsetMs": 0.0,
+      "correlation": 0.9965
+    }
+  ],
+  "alignmentNote": "The recognizer absorbed instrumental/room-tone pauses in three full-mix boundaries. The captions use the clean narration alignment. The waveform comparison measures the timing of voiced material in the exported AAC.",
+  "timelineIssues": 0,
+  "exposureWarnings": 0,
+  "tests": {
+    "node": 85,
+    "python": 37
+  },
+  "sentenceBoundaryRevision": {
+    "finalSeconds": 337.518,
+    "pictureSeconds": 269.08299999999997,
+    "reusedPictureShots": 4,
+    "rerenderedPictureShots": 2,
+    "aacPacketsIdenticalToOriginalBenchmark": true
+  },
+  "captionRecheck": "Re-rendered captions preserve punctuation as group boundaries. The aligned words, audio and action timings are unchanged.",
+  "timingNote": "Cold and warm times refer to the initial benchmark before caption grouping changed. The corrected preview duration includes a host clock jump and is excluded from the comparison.",
+  "chatterboxOfflineCPUIntegration": {
+    "engine": "chatterbox",
+    "voice": "builtin",
+    "duration": 6,
+    "sourceSeconds": 3.310417,
+    "wordCount": 11,
+    "aac": {
+      "integratedLUFS": -14.33,
+      "truePeakDBTP": -1.7,
+      "ok": true
+    },
+    "preparationSeconds": 338.741,
+    "headroomSampleRuntimeSecondsDuringOtherWork": 251.106
+  },
+  "voiceSampleMetricsFile": "voice-sample-metrics.json"
+}

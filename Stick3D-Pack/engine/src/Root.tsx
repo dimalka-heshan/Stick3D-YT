@@ -5,6 +5,7 @@ import {ComparisonV4,ComparisonV5} from './videos/ComparisonV5';
 import {ReleaseV5Preview,ReleaseV5Standard,ReleaseV5Cinematic} from './videos/ReleaseV5';
 import {ScienceV5,HistoryV5,MysteryV5} from './v5/DirectedProduction';
 import { Composition } from "remotion";
+import {JsonShort,defaultJsonShort,jsonShortMetadata} from './v5/JsonShort';
 import "@fontsource/inter/900.css";
 import { Main } from "./Main";
 import { NvidiaV4 } from "./videos/NvidiaV4";
@@ -15,6 +16,7 @@ import { AnimationV5Library, LIBRARY_SECONDS } from "./videos/AnimationV5Library
 import { CinematicV5Showcase, CINEMATIC_SECONDS } from "./videos/CinematicV5Showcase";
 // DURATION: set durationInFrames = ceil(voiceover_seconds * 30). Use --props or edit per video.
 export const Root: React.FC = () => <>
+  <Composition id="Stick3DShort" component={JsonShort} width={1080} height={1920} fps={30} durationInFrames={900} defaultProps={defaultJsonShort} calculateMetadata={jsonShortMetadata}/>
   <Composition id="HybridMotion" component={HybridMotion} width={1080} height={1920} fps={30} durationInFrames={1560}/>
   <Composition id="HybridShort" component={HybridShort} width={1080} height={1920} fps={30} durationInFrames={1080}/>
   <Composition id="HybridShort60" component={HybridShort} width={1080} height={1920} fps={60} durationInFrames={2160}/>

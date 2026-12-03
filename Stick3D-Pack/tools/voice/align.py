@@ -11,9 +11,9 @@ d = Decoder(hmm=os.path.join(mp,'en-us/en-us'), lm=os.path.join(mp,'en-us/en-us.
 over = {}
 p = os.path.join(os.path.dirname(scr),'spoken.json')
 if os.path.exists(p):
-    with open(p, encoding='utf-8') as source:
+    with open(p, encoding='utf-8-sig') as source:
         over = json.load(source)
-with open(scr, encoding='utf-8') as source:
+with open(scr, encoding='utf-8-sig') as source:
     text = source.read()
 disp = re.findall(r"[A-Za-z0-9][A-Za-z0-9'’.-]*", text.replace('(', ' ').replace(')', ' '))
 disp = [w.rstrip('.-') for w in disp]

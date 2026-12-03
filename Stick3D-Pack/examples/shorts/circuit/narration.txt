@@ -1,0 +1,6 @@
+Why does one tiny gap turn the whole lamp off?
+Watch the copper switch. The battery can push charge, but the open gap breaks the path.
+Close the bridge, and the lamp lights. The glowing dots trace the loop from the battery, through the lamp, and back.
+Open that same switch and the lamp goes dark, even though the battery is still connected on one side.
+Close it again. Same battery, same lamp, one change.
+A circuit needs a complete path for steady current to flow.

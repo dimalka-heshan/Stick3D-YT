@@ -22,7 +22,7 @@ const parts=[
 export function CircuitVisual({definition,time}:{definition:StoryScene['concepts'][number];time:number}){
   const state=circuitState(definition.switch,time);
   return <group position={definition.position} scale={definition.scale}>
-    {parts.map((p,i)=><AssetMesh key={i} part={p} materials={{trim:{color:'#f1dfb4'},accent:{color:'#ca6953'},frame:{color:'#354653'}}}/>)}
+    {parts.map((p,i)=><AssetMesh key={i} part={p} materials={{trim:{color:'#e4d4ae',normalScale:.06,roughness:.88},accent:{color:'#ca6953'},frame:{color:'#354653',normalScale:.12}}}/>)}
     <mesh><tubeGeometry args={[path,64,.032,8,false]}/><StudioSurface spec={{kind:'metal',color:'#ac7040',roughness:.5}}/></mesh>
     <group position={[-.5,1.8,.14]} rotation={[0,0,state.angle]}>
       <AssetMesh part={round([.325,0,0],[.65,.075,.075],'metal')} materials={{metal:{color:'#c98445',roughness:.45}}}/>

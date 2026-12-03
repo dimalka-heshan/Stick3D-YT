@@ -1,0 +1,80 @@
+{
+  "topic": "Why a gap in an electrical circuit turns a lamp off",
+  "file": "99-exports/v5/shorts/circuit/One-Tiny-Gap.mp4",
+  "metadata": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 1050,
+    "duration": 35,
+    "audioStreams": 1
+  },
+  "verifiedDecodedFrames": 1050,
+  "sha256": "86a4522d40efba5f806f076605952886b353dc1b348efa6b385b630ab484eb7b",
+  "bytes": 17119593,
+  "webGL": {
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/123.0.6312.86 Safari/537.36",
+    "renderer": "ANGLE (Intel, Intel(R) Graphics (0x0000A7AB) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "renderWorkers": 2,
+  "timingsSeconds": {
+    "localVoiceAlignAndMix": 5.956,
+    "preview": 68.213,
+    "previewPicture": 23.470999999999997,
+    "coldFinal": 776.29,
+    "coldPictureAndEncode": 738.738,
+    "warmFinal": 26.563,
+    "cleanRunTotal": 850.459,
+    "scriptFileCreationToFinalIncludingDevelopmentAndIteration": 1431.576
+  },
+  "cache": {
+    "coldMisses": 6,
+    "warmHits": 6,
+    "warmMisses": 0,
+    "byteIdenticalReplay": true
+  },
+  "visualReview": {
+    "preflightFrames": 1050,
+    "preflightIssues": 0,
+    "previewSamples": 12,
+    "encodedSamples": 18,
+    "cueSamples": 6,
+    "encodedExposureWarnings": 0,
+    "observations": "The main presenter, switch, captions and bulb read at phone size. Wider views are intentionally cool and softer. The secondary student is partly cropped at the side of some demonstration shots."
+  },
+  "audio": {
+    "voice": "Microsoft Zira Desktop (Windows SAPI)",
+    "words": 86,
+    "sfxEvents": 4,
+    "streamSeconds": 35,
+    "decodedEndSeconds": 33.67,
+    "medianReAlignmentDeltaMs": 10,
+    "maxReAlignmentDeltaMs": 40,
+    "integratedLufs": -16.13,
+    "decodedTruePeakDbtp": -1.05
+  },
+  "checks": {
+    "typescript": "passed",
+    "nodeTests": 85,
+    "pythonTests": 27,
+    "injectedDefectsRejected": [
+      "missing texture",
+      "unmet model support"
+    ],
+    "skillValidator": "passed"
+  },
+  "usage": {
+    "scope": "Codex turn through benchmark collection, including development and tool use. Not a separate per-video usage or billing measurement.",
+    "sessionTokenCounterDelta": {
+      "input_tokens": 34512798,
+      "cached_input_tokens": 34094976,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 40059,
+      "reasoning_output_tokens": 10068,
+      "total_tokens": 34552857,
+      "uncached_input_tokens": 417822
+    },
+    "runtimeModelApiCalls": 0,
+    "paidVideoGenerationCalls": 0
+  }
+}

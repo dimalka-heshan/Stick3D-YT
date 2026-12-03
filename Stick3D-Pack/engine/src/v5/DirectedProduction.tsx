@@ -21,7 +21,7 @@ import {ProductionMedia} from './ProductionMedia';
 import type {Quality} from './cinematicTimeline';
 import type {Grade} from './CinemaPost';
 import {COLOR_GRADING_PRESETS} from './colorGrading';
-import type {SkyMode} from './AtmosphericSky';
+import {SceneHybrid} from './SceneHybrid';
 import {WORLD_BIOMES} from './worldBuilder';
 import type {WorldBiome} from './worldBuilder';
 import {WorldBuilder} from './BuiltWorld';
@@ -50,8 +50,9 @@ export function DirectedScene({production,scene,shot,time,fps,aspect,extensions}
   return <CinematicScene camera={view} time={time} lighting={lighting} quality={quality} sky={scene.sky??'auto'}
     lightTarget={production.targetAt(shot.subject,time)} shadowRadius={8}
     grade={{exposure:scene.lightAdjustment?.exposure??-.12,contrast:1.06,saturation:1.05,bloom:.16,vignette:.15,grain:.006,...basePreset,...gradeRest,...extensions?.grade?.(context)}}>
-    {!extensions?.replaceEnvironment&&!builtinBiome&&<ShadowGroup><Environment id={scene.environment} fog={false}/></ShadowGroup>}
+    {!extensions?.replaceEnvironment&&!builtinBiome&&<ShadowGroup><Environment id={scene.environment} fog={false} replaceFloor={scene.hybrid?.floor?.replace} materials={scene.setMaterials}/></ShadowGroup>}
     {World?<WorldResourceBoundary><World {...context}/></WorldResourceBoundary>:builtinBiome?<WorldResourceBoundary><WorldBuilder blueprint={{biome:builtinBiome}} time={time}/></WorldResourceBoundary>:null}
+    {scene.hybrid&&<WorldResourceBoundary><SceneHybrid hybrid={scene.hybrid}/></WorldResourceBoundary>}
     {scene.actors.map(id=>{
       const a=production.actorAt(id,time),identity=spec.actors.find(v=>v.id===id)!,profile=CHARACTERS[identity.profile];
       const p=a.sample.transform.position??identity.position;

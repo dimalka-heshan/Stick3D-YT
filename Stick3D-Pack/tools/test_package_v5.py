@@ -6,8 +6,9 @@ class PackageTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as temp:
    root=Path(temp)/'source';(root/'engine/src').mkdir(parents=True)
    (root/'engine/src/a.ts').write_text('export const a=1;')
-   for folder in ['node_modules','.test-build']:
-    (root/'engine'/folder).mkdir();(root/'engine'/folder/'secret').write_text('excluded')
+   for folder in ['engine/node_modules','engine/.test-build','engine/.shorts-cache','engine/public/shorts-media',
+                  '.audio-cache','shorts-work']:
+    (root/folder).mkdir(parents=True);(root/folder/'secret').write_text('excluded')
    (root/'.env').write_text('excluded')
    output=Path(temp)/'release.zip';report=build(root,output)
    with zipfile.ZipFile(output) as z:

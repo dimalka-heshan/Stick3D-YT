@@ -1,0 +1,13 @@
+{
+  "preset": "CINEMATIC",
+  "mood": "science",
+  "voice": "am_michael",
+  "emotion": "neutral",
+  "anchors": [
+    {"at": 3.6, "word": "Watch"},
+    {"at": 12.21, "word": "lights"},
+    {"at": 20.55, "word": "dark", "offset": -0.12},
+    {"at": 25.66, "word": "again"},
+    {"at": 30.633333333333333, "word": "circuit", "offset": -0.16}
+  ]
+}

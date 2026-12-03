@@ -1,0 +1,110 @@
+[
+  {
+    "file": "engine/src/v5/CinemaPost.tsx",
+    "sha256": "71d75675ea182cbd004a467ef19f40a599f30187a6ea179e248905cac3651c40"
+  },
+  {
+    "file": "engine/src/v5/CinematicLights.tsx",
+    "sha256": "3d360a73e3ca5be0d6a7e3c36c397d9b04d5fababed8f242fda29103325da4a5"
+  },
+  {
+    "file": "engine/src/v5/CinematicScene.tsx",
+    "sha256": "0467babca2312bfbdb9e7a033df5a567347caae7dd4a30e66f18b8cf15d688de"
+  },
+  {
+    "file": "engine/src/v5/DirectedProduction.tsx",
+    "sha256": "ed39d0ef1bcc12e09c146b98b401613cf34eb1650f3de1dcf9a661774af90ef9"
+  },
+  {
+    "file": "engine/src/v5/EnvironmentalEffects.tsx",
+    "sha256": "d672e484418cdfad93287358683df4f1e50a210b792319db3f2cc48d888d765b"
+  },
+  {
+    "file": "engine/src/v5/HybridAssets.tsx",
+    "sha256": "3374e45dc7fb948f6ffb3cdd18ba06fb1bbefd9b312626483bc3a77568a99782"
+  },
+  {
+    "file": "engine/src/v5/ProceduralWorld.tsx",
+    "sha256": "4c6c26d45d2c9bc17cb1ea0c5036e9f9f4909f6d0aa214ba63780574650e2074"
+  },
+  {
+    "file": "engine/src/v5/acting.ts",
+    "sha256": "242d994f9d255793dc8ccde82b9e170e056f22ed02cab95df38befb8ed592a50"
+  },
+  {
+    "file": "engine/src/v5/cinematicEffects.ts",
+    "sha256": "9fd075a6a2e592dfdc8086e896221a01b76b6904a4c3a75fafeb9ea3903bbdf5"
+  },
+  {
+    "file": "engine/src/v5/cinematicLight.ts",
+    "sha256": "785d12ae33ccbc1745f6a550f1850443389376399a99f457cc86daa645db9a30"
+  },
+  {
+    "file": "engine/src/v5/cinematicTimeline.ts",
+    "sha256": "93f9e0ced2dba3faf7ab3a12e6915adb1a1aed978249e29ad82fea7d5cbe448c"
+  },
+  {
+    "file": "engine/src/v5/sceneSpec.ts",
+    "sha256": "2a5e102a8078210971de01377f0184f4d7efed6a7a42c44ccf4aa60a8da2a43e"
+  },
+  {
+    "file": "engine/src/v5/surfaceDefs.ts",
+    "sha256": "898e767edd45908309cfabf2b65083e946bb770a51e5d0a66b0579bab0786309"
+  },
+  {
+    "file": "engine/src/v5/surfaces.tsx",
+    "sha256": "50c9bc5bc56564645f83741294ca4b26d35e5bc39602f307fda7c09e9b0a5e9c"
+  },
+  {
+    "file": "tools/hybrid_assets.py",
+    "sha256": "6db72526787331a2acf93b9119cc9c5acaf2cf9ff61203a70b0f575f14e71674"
+  },
+  {
+    "file": "tools/verify_v5_production.py",
+    "sha256": "eb5811ad6733b8491288d0c12c033818894ba84fa97c91604b43d28e2dacb95d"
+  },
+  {
+    "file": "engine/scripts/hardware-profile.mjs",
+    "sha256": "9eca88d4c90eeb2247cdc545cd7a95470fe5e5baf392668b041dc891c883b5fa"
+  },
+  {
+    "file": "engine/scripts/render-resumable.mjs",
+    "sha256": "0dec98590c5d5b9f54347b0995247ba23e6b582d11a7bcb96a76138431451ec4"
+  },
+  {
+    "file": "engine/src/v5/AtmosphericSky.tsx",
+    "sha256": "3d30c835c716a36293e33ed32ee44556f3cc3fb376d7733481e42966cbde61f3"
+  },
+  {
+    "file": "engine/src/v5/ParametricAssets.tsx",
+    "sha256": "030a6ccd1d6763ffc782ea8986e13648a9744767e9bf120a4f4225c4b75c7d34"
+  },
+  {
+    "file": "engine/src/v5/WorldBuilder.tsx",
+    "sha256": "29bce96c52b7ada2f99f4cecc44b97e6e47a69caf686fbe95ad9c77bdf449d25"
+  },
+  {
+    "file": "engine/src/v5/colorGrading.ts",
+    "sha256": "5f143f593ad3d1d6eba435d69801f60fa9bc1514cf78c16ac4d4cfc68e0eacf9"
+  },
+  {
+    "file": "engine/src/v5/lightingDirector.ts",
+    "sha256": "a62c796f34f0536289a80eaa0f69cd9a9be9499882ae2ec1cd0389b91f09aa5c"
+  },
+  {
+    "file": "engine/src/v5/parametricAssets.ts",
+    "sha256": "01bcbecd8ff84c1770029b13ab9382b2bf15295e7cff7715fc83a670c2c1f688"
+  },
+  {
+    "file": "engine/src/v5/proceduralMaterials.ts",
+    "sha256": "ecf115c664a92f8d89f0f8d7d04a9d5b8190335b2ce59fb009bf8c6380686349"
+  },
+  {
+    "file": "engine/src/v5/storyDirector.ts",
+    "sha256": "52715c8809bf13667514c465535480839185fdceb5d7e08f189aa8434783cec2"
+  },
+  {
+    "file": "engine/src/v5/worldBuilder.ts",
+    "sha256": "edabf992034acb4be93b06eff1afffc734903cbf456783007090b3cb12086a3d"
+  }
+]

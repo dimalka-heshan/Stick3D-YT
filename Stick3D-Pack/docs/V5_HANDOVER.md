@@ -1,5 +1,11 @@
 # V5 handover
 
+## Topic-driven Shorts
+
+Use the repository skill at `.agents/skills/stick3d-video` from the workspace root. `SHORTS_WORKFLOW.md` is the compact runbook. `examples/shorts/circuit` contains the production JSON, narration, audio settings and effects cues. The Shorts command queries the catalogue, prepares local speech and aligned captions from adjacent narration, checks assets, captures a preview, caches absolute-frame picture segments and muxes the mastered soundtrack. Read `SHORTS_AUDIO.md` for voice setup, word anchors, music rights records and AAC measurements.
+
+Preserve the existing director, cinematics, rig and render wrappers. Extend the JSON schema and reuse its corresponding graphics or motion components when future productions need a capability beyond the current JSON vocabulary.
+
 ## Graphics refinement — 2026-12-02
 
 Read V5_GRAPHICS_UPGRADE.md and docs/evidence/graphics-upgrade-delivery.json (when present) for the current look-development pass. Reuse ScenicDetails, the individual-leaf vegetation and the stabilized key shadow projection. CinemaPost now uses filtered quarter-resolution Gaussian bloom; this is not temporal motion blur. Windows component paths are BuiltWorld.tsx and ParametricModels.tsx, with unchanged public component names. Preserve the initial uncommitted source checkpoint and all previous films.

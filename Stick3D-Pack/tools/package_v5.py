@@ -1,11 +1,16 @@
 """Reproducible source/example ZIP; no dependencies, browser caches or private env files."""
-import argparse,hashlib,json,zipfile
+import argparse,hashlib,json,os,zipfile
 from pathlib import Path
-EXCLUDED={'node_modules','.test-build','.git','__pycache__','.cache','.remotion','dist','build'}
+EXCLUDED={'node_modules','.test-build','.git','__pycache__','.cache','.remotion','dist','build',
+          '.audio-cache','.shorts-cache','shorts-work','shorts-media'}
 EXAMPLES={'ScienceV5.mp4','HistoryV5.mp4','MysteryV5.mp4','ReleaseV5Standard.mp4','ReleaseV5Preview.mp4','ReleaseV5Cinematic.mp4','HybridShort.mp4','HybridMotion.mp4','HybridShort60-sample.mp4','Rainforest.mp4','HistoricalCity.mp4','NeonCity.mp4','Interior.mp4','Storm.mp4'}
 def build(root,output):
  root,output=Path(root).resolve(),Path(output).resolve();files=[]
- for path in sorted(root.rglob('*')):
+ paths=[]
+ for directory,subdirectories,names in os.walk(root):
+  subdirectories[:]=[name for name in subdirectories if name not in EXCLUDED]
+  paths.extend(Path(directory)/name for name in names)
+ for path in sorted(paths):
   rel=path.relative_to(root)
   if not path.is_file() or path==output or any(p in EXCLUDED for p in rel.parts):continue
   if path.name.startswith('.env') or path.suffix in {'.zip','.pyc'} or path.name in {'.gl-flag','RELEASE-MANIFEST.json'}:continue

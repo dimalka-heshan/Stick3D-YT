@@ -1,0 +1,47 @@
+[
+  {
+    "file": "af_heart.wav",
+    "seconds": 4.928,
+    "clippedSamples": 0,
+    "peakPcm": 16580,
+    "offlineModeEnforced": false,
+    "unconstrainedASR": "one tiny gap can turn the holy abbas watch what happens when we close the switch",
+    "wordAgreement": 0.848
+  },
+  {
+    "file": "am_adam.wav",
+    "seconds": 4.843,
+    "clippedSamples": 0,
+    "peakPcm": 29582,
+    "offlineModeEnforced": false,
+    "unconstrainedASR": "one tiny gap in turn the whole lamp off watch what happens when we close the switch",
+    "wordAgreement": 0.941
+  },
+  {
+    "file": "am_michael.wav",
+    "seconds": 5.547,
+    "clippedSamples": 0,
+    "peakPcm": 22012,
+    "offlineModeEnforced": false,
+    "unconstrainedASR": "one tiny gap can turn the whole limbaugh watch what happens when we close the switch",
+    "wordAgreement": 0.909
+  },
+  {
+    "file": "chatterbox-builtin.wav",
+    "seconds": 3.64,
+    "clippedSamples": 0,
+    "peakPcm": 32112,
+    "offlineModeEnforced": true,
+    "unconstrainedASR": "watch the switch a tiny gap can stop the entire circuit",
+    "wordAgreement": 1.0
+  },
+  {
+    "file": "chatterbox-michael-suspense.wav",
+    "seconds": 3.42,
+    "clippedSamples": 0,
+    "peakPcm": 23807,
+    "offlineModeEnforced": true,
+    "unconstrainedASR": "the level required then the anti monitor began to glow",
+    "wordAgreement": 0.667
+  }
+]
