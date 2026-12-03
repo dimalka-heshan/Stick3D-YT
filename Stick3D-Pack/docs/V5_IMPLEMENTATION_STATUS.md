@@ -1,5 +1,11 @@
 # V5 implementation status
 
+## Graphics refinement — 2026-12-02
+
+Implemented: reusable beveled set details, framed windows, fabric awnings, masonry arches, instanced broadleaf canopies/botanical margins, terrain-derived plant anchoring, light-space shadow stabilization, filtered Gaussian bloom, bounded CPU procedural-channel reuse, and production-specific environment/light/color refinements. Windows naming and pure-type build integration failures in the pre-existing work were corrected.
+
+Validated source: TypeScript, 81 Node tests, 27 Python tests, asset cache and all 1,080 preflight frames. Visual iteration uses actual matched ANGLE captures; the complete silent 36s film decoded all 1,080 frames, with 216 sampled frames, zero exposure/change warnings and all 12 shot strips inspected. Final timing/hash and six successful seek/FPS comparisons are in graphics-upgrade-delivery.json. The reference-inspired job lock, overwrite-safe export and four-sample temporal blur remain proposed, not implemented. The source folder contained other unfinished work before this pass; this entry does not certify all of it. See V5_GRAPHICS_UPGRADE.md.
+
 ## Ultimate Hybrid upgrade — current
 
 The additive hybrid implementation is in place: external registry/acquisition and offline validation, actual CC0 PBR/HDR/GLB cache, PBR multi-map and model/image-light components, deterministic procedural terrain/scatter/vegetation/water/shafts, custom production world/light/grade hooks, scene-specific quality/grading and Ultra budgets. The Windows voice-alignment dependency/temp defects were corrected and a real English example aligned. No runtime dependencies were upgraded and the old V4 source guard passes.

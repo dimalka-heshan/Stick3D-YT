@@ -1,0 +1,26 @@
+{
+  "composition": "HybridShort",
+  "scale": 0.5,
+  "options": {
+    "chromiumOptions": {
+      "gl": "swangle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 570,
+      "output": "..\\99-exports\\v5\\graphics-upgrade\\software-repeat\\f0570.png",
+      "sha256": "67decae6fdf270829bb55b1fc8fa2a5515fc6b7d855e96662d3b9185a87f647e",
+      "seconds": 8.9397022
+    },
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\graphics-upgrade\\software-repeat\\f0030.png",
+      "sha256": "1a8fb12c0e332fcf6ab7101113b9c0e4cfea63474f7855b1b850d7952d3b3a3e",
+      "seconds": 13.0805519
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

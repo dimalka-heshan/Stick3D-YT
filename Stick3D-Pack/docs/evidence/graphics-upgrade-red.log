@@ -1,0 +1,89 @@
+✖ shadow stabilization snaps only light-space axes and preserves key direction (1.4718ms)
+✖ botanical scatter keeps full plants outside the action corridor and is seek independent (0.4256ms)
+✖ leaf geometry has a raised midrib, continuous UVs and valid indexed triangles (0.4288ms)
+✖ procedural surface recipes reject corrupt inputs and wet stone reduces roughness (51.92ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 0
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 131.6361
+
+✖ failing tests:
+
+test at tests\graphicsQuality.test.cjs:4:1
+✖ shadow stabilization snaps only light-space axes and preserves key direction (1.4718ms)
+  Error: Cannot find module '../.test-build/shadowProjection'
+  Require stack:
+  - C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\graphicsQuality.test.cjs
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1569:15)
+      at wrapResolveFilename (node:internal/modules/cjs/loader:1123:27)
+      at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1147:10)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1174:12)
+      at Module._load (node:internal/modules/cjs/loader:1346:5)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+      at Module.require (node:internal/modules/cjs/loader:1679:12)
+      at require (node:internal/modules/helpers:196:16)
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\graphicsQuality.test.cjs:5:28)
+      at Test.runInAsyncScope (node:async_hooks:226:14) {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: [ 'C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\engine\\tests\\graphicsQuality.test.cjs' ]
+  }
+
+test at tests\graphicsQuality.test.cjs:16:1
+✖ botanical scatter keeps full plants outside the action corridor and is seek independent (0.4256ms)
+  Error: Cannot find module '../.test-build/scenicLayout'
+  Require stack:
+  - C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\graphicsQuality.test.cjs
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1569:15)
+      at wrapResolveFilename (node:internal/modules/cjs/loader:1123:27)
+      at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1147:10)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1174:12)
+      at Module._load (node:internal/modules/cjs/loader:1346:5)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+      at Module.require (node:internal/modules/cjs/loader:1679:12)
+      at require (node:internal/modules/helpers:196:16)
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\graphicsQuality.test.cjs:17:29)
+      at Test.runInAsyncScope (node:async_hooks:226:14) {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: [ 'C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\engine\\tests\\graphicsQuality.test.cjs' ]
+  }
+
+test at tests\graphicsQuality.test.cjs:29:1
+✖ leaf geometry has a raised midrib, continuous UVs and valid indexed triangles (0.4288ms)
+  Error: Cannot find module '../.test-build/scenicLayout'
+  Require stack:
+  - C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\graphicsQuality.test.cjs
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1569:15)
+      at wrapResolveFilename (node:internal/modules/cjs/loader:1123:27)
+      at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1147:10)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1174:12)
+      at Module._load (node:internal/modules/cjs/loader:1346:5)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+      at Module.require (node:internal/modules/cjs/loader:1679:12)
+      at require (node:internal/modules/helpers:196:16)
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\graphicsQuality.test.cjs:30:24)
+      at Test.runInAsyncScope (node:async_hooks:226:14) {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: [ 'C:\\Dimalka\\yt\\Stick3D\\Stick3D-Pack\\engine\\tests\\graphicsQuality.test.cjs' ]
+  }
+
+test at tests\graphicsQuality.test.cjs:42:1
+✖ procedural surface recipes reject corrupt inputs and wet stone reduces roughness (51.92ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\graphicsQuality.test.cjs:44:9)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }

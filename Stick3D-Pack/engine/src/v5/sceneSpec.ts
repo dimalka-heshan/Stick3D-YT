@@ -5,6 +5,7 @@ import {ENVIRONMENTS} from './environments';
 import {GESTURES} from './acting';
 import {LIGHT_RIGS} from './cinematicLight';
 import {SHOT_SIZES} from './camera';
+import {COLOR_GRADING_PRESETS} from './colorGrading';
 
 const n=z.number().finite(),time=n.nonnegative(),id=z.string().min(1).max(120);
 const vec=z.tuple([n,n,n]),color=z.string().regex(/^#[0-9a-fA-F]{6}$/);
@@ -13,8 +14,8 @@ const window={start:time,end:time};
 const owner=z.object({actor:id,socket:z.enum(['handL','handR','hat','chest','back'])}).strict();
 const scalarKeys=z.array(z.object({time,value:n}).strict()).min(1);
 const vectorKeys=z.array(z.object({time,value:vec}).strict()).min(1);
-const quality=z.enum(['preview','standard','cinematic','ultra','cinema','hero']);
-const grade=z.object({exposure:n.min(-3).max(3).optional(),contrast:n.min(.65).max(1.35).optional(),saturation:n.min(0).max(1.6).optional(),warmth:n.min(-1).max(1).optional(),vibrance:n.min(-1).max(1).optional(),whiteBalance:vec.optional(),shadowTint:color.optional(),highlightTint:color.optional(),tintStrength:n.min(0).max(1).optional(),bloom:n.min(0).max(.55).optional(),aperture:n.min(0).max(18).optional(),vignette:n.min(0).max(.5).optional(),grain:n.min(0).max(.045).optional()}).strict();
+const quality=z.enum(['preview','low','medium','standard','cinema','high','cinematic','hero','ultra']);
+const grade=z.object({preset:named(COLOR_GRADING_PRESETS).optional(),exposure:n.min(-3).max(3).optional(),contrast:n.min(.65).max(1.35).optional(),saturation:n.min(0).max(1.6).optional(),warmth:n.min(-1).max(1).optional(),vibrance:n.min(-1).max(1).optional(),whiteBalance:vec.optional(),shadowTint:color.optional(),highlightTint:color.optional(),tintStrength:n.min(0).max(1).optional(),bloom:n.min(0).max(.55).optional(),aperture:n.min(0).max(18).optional(),vignette:n.min(0).max(.5).optional(),grain:n.min(0).max(.045).optional(),ssao:n.min(0).max(1).optional(),godRays:n.min(0).max(1).optional(),sunScreen:z.tuple([n.min(0).max(1),n.min(0).max(1)]).optional(),haze:n.min(0).max(1).optional(),hazeColor:color.optional()}).strict();
 const ref=z.union([
   z.object({actor:id,point:z.enum(['root','body','head','handL','handR']).default('body')}).strict(),
   z.object({object:id,offset:vec.optional()}).strict(),
@@ -51,10 +52,10 @@ export const ProductionSchema=z.object({
     practical:z.object({color,intensity:n.nonnegative().max(20),intensityKeys:scalarKeys.optional(),offset:vec.default([0,-.3,0])}).strict().optional(),
   }).strict()).default([]),
   scenes:z.array(z.object({id,...window,objective:z.string().min(1),environment:named(ENVIRONMENTS),lighting:named(LIGHT_RIGS),
-    actors:z.array(id).min(1),objects:z.array(id).default([]),lightingTo:named(LIGHT_RIGS).optional(),quality:quality.optional(),grade:grade.optional(),customWorld:id.optional(),
+    actors:z.array(id).min(1),objects:z.array(id).default([]),lightingTo:named(LIGHT_RIGS).optional(),quality:quality.optional(),grade:grade.optional(),customWorld:id.optional(),sky:z.enum(['auto','clear','golden','sunset','night','storm','overcast','neon','underwater','space','none']).optional(),
     lightAdjustment:z.object({keyOffset:vec.optional(),fillIntensity:n.min(0).max(4).optional(),ambient:n.min(0).max(3).optional(),exposure:n.min(-3).max(3).optional()}).strict().optional(),
     obstacles:z.array(z.object({id,min:vec,max:vec,camera:z.boolean().default(true)}).strict()).default([]),
-    effects:z.array(z.object({kind:z.enum(['rain','snow','mist','dust','fire','smoke','sparks','splash','debris','wind','impact','motes']),
+    effects:z.array(z.object({kind:z.enum(['rain','snow','mist','dust','fire','smoke','sparks','splash','debris','wind','impact','motes','embers','magic','shockwave','wake','caustics','lensGlint']),
       start:time,duration:n.positive(),origin:vec.default([0,0,0]),extent:vec.default([8,5,10]),count:n.int().min(0).max(1200).default(64),
       strength:n.min(0).max(1).default(.5),seed:n.int().default(19),wind:vec.default([0,0,0])}).strict()).default([]),
     concepts:z.array(z.object({id,kind:z.literal('circuit'),position:vec,scale:n.positive().default(1),switch:scalarKeys}).strict()).default([]),

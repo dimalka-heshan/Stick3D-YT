@@ -10,8 +10,8 @@ import {texturePlan} from './hybridRegistry';
 import type {Vec3} from './rig';
 
 /** Sources remain loader-cached. Each mount owns only its configured texture clones. */
-export function PBRSurface({asset,repeat=[1,1],color='#ffffff',roughness=1,metalness=0,normalScale=1,displacement=0,opacity=1,side='front'}:{
- asset:HybridAssetRecord;repeat?:readonly [number,number];color?:string;roughness?:number;metalness?:number;normalScale?:number;displacement?:number;opacity?:number;side?:'front'|'double';
+export function PBRSurface({asset,repeat=[1,1],color='#ffffff',roughness=1,metalness=0,normalScale=1,displacement=0,opacity=1,side='front',wetness=0,clearcoat=0,clearcoatRoughness=.1,aoIntensity=1}:{
+ asset:HybridAssetRecord;repeat?:readonly [number,number];color?:string;roughness?:number;metalness?:number;normalScale?:number;displacement?:number;opacity?:number;side?:'front'|'double';wetness?:number;clearcoat?:number;clearcoatRoughness?:number;aoIntensity?:number;
 }){
  const names=texturePlan(asset).map(p=>p.channel);
  const signature=names.map(c=>c+':'+asset.files[c].path).join('|');
@@ -21,11 +21,16 @@ export function PBRSurface({asset,repeat=[1,1],color='#ffffff',roughness=1,metal
   t.wrapS=t.wrapT=RepeatWrapping;t.repeat.set(...repeat);t.anisotropy=4;t.needsUpdate=true;return [name,t];
  })),[sources,signature,repeat[0],repeat[1]]);
  useEffect(()=>()=>Object.values(textures).forEach(t=>t.dispose()),[textures]);
- return <meshStandardMaterial color={color} roughness={roughness} metalness={metalness} map={textures.color??null}
-  normalMap={textures.normal??null} normalScale={new Vector2(normalScale,normalScale)} roughnessMap={textures.roughness??null}
-  metalnessMap={textures.metalness??null} aoMap={textures.ao??null} displacementMap={textures.displacement??null} displacementScale={displacement}
-  emissiveMap={textures.emissive??null} emissive={textures.emissive?'#ffffff':'#000000'} alphaMap={textures.alpha??null}
-  transparent={opacity<1||Boolean(textures.alpha)} opacity={opacity} side={side==='double'?DoubleSide:undefined}/>;
+ const wet=Math.max(0,Math.min(1,wetness));
+ const effRoughness=roughness*(1-wet*.68);
+ const effClearcoat=Math.max(clearcoat,wet*.85);
+ const common={color,roughness:effRoughness,metalness,map:textures.color??null,
+  normalMap:textures.normal??null,normalScale:new Vector2(normalScale,normalScale),roughnessMap:textures.roughness??null,
+  metalnessMap:textures.metalness??null,aoMap:textures.ao??null,aoMapIntensity:aoIntensity,displacementMap:textures.displacement??null,displacementScale:displacement,
+  emissiveMap:textures.emissive??null,emissive:textures.emissive?'#ffffff':'#000000',alphaMap:textures.alpha??null,
+  transparent:opacity<1||Boolean(textures.alpha),opacity,side:side==='double'?DoubleSide:undefined};
+ if(effClearcoat>0)return <meshPhysicalMaterial {...common} clearcoat={effClearcoat} clearcoatRoughness={wet>0?.06:clearcoatRoughness} reflectivity={.9}/>;
+ return <meshStandardMaterial {...common}/>;
 }
 
 /** Embedded GLB resources only; CLI validation must run before registering the production. */

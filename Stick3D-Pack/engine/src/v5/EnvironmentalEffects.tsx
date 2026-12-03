@@ -1,5 +1,5 @@
 import React, {useLayoutEffect, useMemo, useRef} from 'react';
-import {Color, InstancedMesh, Object3D, Vector3} from 'three';
+import {AdditiveBlending, Color, InstancedMesh, NormalBlending, Object3D, Vector3} from 'three';
 import {effectColor,sampleArc,sampleParticles} from './cinematicEffects';
 import type {ArcSpec,EffectSpec} from './cinematicEffects';
 import {CINEMA_QUALITY} from './cinematicTimeline';
@@ -46,6 +46,7 @@ export function EnvironmentalParticles({effect,frame,fps,quality='hero',density=
   const mesh=useRef<InstancedMesh>(null);
   const stripe=['rain','sparks','wind'].includes(effect.kind);
   const solid=effect.kind==='debris';
+  const additive=['fire','sparks','embers','magic','shockwave','caustics','lensGlint'].includes(effect.kind);
   useLayoutEffect(()=>{
     const node=mesh.current;
     if(!node)return;
@@ -54,7 +55,7 @@ export function EnvironmentalParticles({effect,frame,fps,quality='hero',density=
     samples.forEach((p,i)=>{
       transform.position.set(...p.position);
       if(stripe)transform.quaternion.setFromUnitVectors(up,new Vector3(...p.velocity).normalize());
-      const length=effect.kind==='rain'?.17:effect.kind==='wind'?.32:.11;
+      const length=effect.kind==='rain'?.58:effect.kind==='wind'?.36:.14;
       transform.scale.set(p.size,stripe?length:p.size,p.size);
       transform.updateMatrix();
       node.setMatrixAt(i,transform.matrix);
@@ -69,8 +70,9 @@ export function EnvironmentalParticles({effect,frame,fps,quality='hero',density=
     {solid?<dodecahedronGeometry args={[.6,0]}><instancedBufferAttribute attach="attributes-alpha" args={[alphaData,1]}/></dodecahedronGeometry>:
       stripe?<boxGeometry><instancedBufferAttribute attach="attributes-alpha" args={[alphaData,1]}/></boxGeometry>:
       <planeGeometry args={[2,2]}><instancedBufferAttribute attach="attributes-alpha" args={[alphaData,1]}/></planeGeometry>}
-    <shaderMaterial transparent depthWrite={false} vertexShader={particleVertex} fragmentShader={particleFragment}
-      uniforms={{tint:{value:new Color(effect.color??effectColor(effect.kind)).multiplyScalar(effect.kind==='fire'?1.9:1)},
+    <shaderMaterial transparent depthWrite={false} blending={additive?AdditiveBlending:NormalBlending}
+      vertexShader={particleVertex} fragmentShader={particleFragment}
+      uniforms={{tint:{value:new Color(effect.color??effectColor(effect.kind)).multiplyScalar(additive?1.85:1)},
         soft:{value:solid||stripe?0:1},billboard:{value:solid||stripe?0:1}}}/>
   </instancedMesh>;
 }

@@ -1,5 +1,7 @@
 # Reference-informed rendering and production upgrades
 
+The user redirected the next implementation on 2026-12-02 toward environment, lighting, texture and color improvements. That work is documented in docs/V5_GRAPHICS_UPGRADE.md. Job locks, overwrite-safe export and temporal motion blur below remain separate proposed work; this proposal does not describe completed features.
+
 Status: proposed design for review; implementation has not started.
 
 ## Intent and boundaries

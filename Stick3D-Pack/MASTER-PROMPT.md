@@ -1,5 +1,9 @@
 # MASTER PROMPT — Stick3D video production
 
+## Environment graphics refinement (current)
+
+For richer environments/light/material/color, read docs/V5_GRAPHICS_UPGRADE.md. Reuse ScenicDetails and the existing renderer/director; keep complete plant envelopes out of action corridors, derive roots from terrain, and author meaningful foreground/middle/background layers. Use coherent per-scene lighting/grades, controlled texture/normal scale and the shared filtered bloom. Validate actual encoded motion and matched captures before claiming visual improvement. Do not change character identity or rebuild the engine to obtain these environment improvements. Source validation does not certify every world-builder biome. The prior temporal-blur/render-lock proposal remains separate.
+
 ## Ultimate Hybrid routing (current)
 
 For new productions, first read docs/V5_CAPABILITY_MANIFEST.md and docs/V5_PRODUCTION_WORKFLOW.md, then only the relevant guides and current implementation status. Build original story-specific worlds with the best combination of excellent existing components, legitimately licensed cached assets, seeded procedural generation and production-owned TypeScript/GLSL. There is no asset-reuse quota or mandatory environment template. Create custom graphics whenever JSON/catalog resources cannot express the intended result. Reuse the core renderer, rig, natural-motion and validation infrastructure; do not regenerate it per video.

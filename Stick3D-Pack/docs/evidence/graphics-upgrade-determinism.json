@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "check": "ANGLE equivalent 30/60 FPS",
+      "time": 1.0,
+      "passed": true
+    },
+    {
+      "check": "software reverse seek",
+      "time": 1.0,
+      "passed": true
+    },
+    {
+      "check": "software equivalent 30/60 FPS",
+      "time": 1.0,
+      "passed": true
+    },
+    {
+      "check": "ANGLE equivalent 30/60 FPS",
+      "time": 19.0,
+      "passed": true
+    },
+    {
+      "check": "software reverse seek",
+      "time": 19.0,
+      "passed": true
+    },
+    {
+      "check": "software equivalent 30/60 FPS",
+      "time": 19.0,
+      "passed": true
+    }
+  ],
+  "scale": 0.5,
+  "dimensions": [
+    540,
+    960
+  ],
+  "limit": "Two timestamps only; no cross-backend or cross-driver byte-identity claim, no complete software/60FPS-film claim."
+}

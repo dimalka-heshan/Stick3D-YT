@@ -1,5 +1,10 @@
 # Stick3D V5 asset and environment library
 
+## Environment detail components — 2026-12-02
+
+`ScenicDetails.tsx` exports BeveledBlock, ArchitecturalWindow, StripedAwning, BotanicalBed, LeafCanopy, MasonryArch and ReadingNook. They reuse existing surfaces/scenes, accept world-unit positions/dimensions and explicit time where animated, and are exercised in Last Light. BotanicalBed accepts a support-height callback and reserves the complete leaf silhouette outside its corridor. Read V5_GRAPHICS_UPGRADE.md for interfaces, evidence and limits. Component modules for the pre-existing parametric/world work are now ParametricModels.tsx and BuiltWorld.tsx to avoid Windows case-resolution conflicts; public component names remain unchanged.
+
+
 Phase 5 places the existing catalog through persistent object IDs with named anchors, materials, ownership and support metadata. Held transforms can explicitly use an upright hanging convention; all other props inherit socket orientation. Free props need a real support, and distant grabs fail preflight. The reusable CircuitVisual concept is a separate educational apparatus built from existing asset-part/material primitives; its switch supplies the exact hand contact target. It is not a new general asset catalog entry. See V5_DIRECTOR.md.
 
 The Phase 4 scene adapter provides its own fog, lighting and post-process. Mount `Environment fog={false}` inside it and wrap selected assets in `ShadowGroup`. Use `GroundOcclusion` for furniture feet and author camera obstacle proxies for the large objects that bound the shot. For practicals, combine the glow material slot with a positioned `PracticalLight`. See [V5_CINEMATICS.md](V5_CINEMATICS.md).

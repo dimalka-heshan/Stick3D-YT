@@ -1,8 +1,10 @@
 import React, {useEffect, useLayoutEffect, useMemo, useRef} from 'react';
-import {BufferAttribute, BufferGeometry, Color, CylinderGeometry, DoubleSide, Euler, IcosahedronGeometry, InstancedMesh, Matrix4, MeshStandardMaterial, Quaternion, ShaderMaterial, Vector3} from 'three';
+import {BufferAttribute, BufferGeometry, Color, CylinderGeometry, DoubleSide, Euler, InstancedMesh, Matrix4, MeshStandardMaterial, Quaternion, ShaderMaterial, Vector2, Vector3} from 'three';
 import {generateTerrain, scatterPoints, waveAt, windAt} from './procedural';
-import type {ScatterParams, TerrainParams, WaveParams, WindParams} from './procedural';
+import type {ScatterParams, ScatterPoint, TerrainParams, WaveParams, WindParams} from './procedural';
 import type {Vec3} from './rig';
+import {leafBladeData} from './scenicLayout';
+import {buildProceduralTextures} from './proceduralMaterials';
 
 function geometryFrom(params:TerrainParams) {
   const data=generateTerrain(params),geometry=new BufferGeometry();
@@ -30,9 +32,11 @@ function segment(a:Vec3,b:Vec3,radius:number) {
   const start=new Vector3(...a),end=new Vector3(...b),delta=end.clone().sub(start);
   return new Matrix4().compose(start.add(end).multiplyScalar(.5),new Quaternion().setFromUnitVectors(new Vector3(0,1,0),delta.clone().normalize()),new Vector3(radius,delta.length(),radius));
 }
-function Instances({items,geometry,roughness=1}:{items:Instance[];geometry:BufferGeometry;roughness?:number}) {
+function Instances({items,geometry,roughness=1,surface='foliage'}:{items:Instance[];geometry:BufferGeometry;roughness?:number;surface?:'bark'|'foliage'}) {
   const ref=useRef<InstancedMesh>(null);
-  const material=useMemo(()=>new MeshStandardMaterial({roughness,side:DoubleSide}),[roughness]);
+  const textures=useMemo(()=>buildProceduralTextures({kind:surface,seed:317,repeat:surface==='bark'?[1,4]:[1,1]}),[surface]);
+  const material=useMemo(()=>new MeshStandardMaterial({roughness,side:DoubleSide,map:textures.map,normalMap:textures.normalMap,normalScale:new Vector2(surface==='bark'?.18:.25,surface==='bark'?.18:.25),roughnessMap:textures.roughnessMap}),[roughness,textures,surface]);
+  useEffect(()=>()=>textures.dispose(),[textures]);
   useEffect(()=>()=>material.dispose(),[material]);
   useLayoutEffect(()=>{
     const mesh=ref.current;if(!mesh)return;
@@ -45,21 +49,16 @@ function Instances({items,geometry,roughness=1}:{items:Instance[];geometry:Buffe
 
 /** A curved, tapered blade with alternating notches, shared by every palm/grass instance. */
 function frondGeometry() {
-  const g=new BufferGeometry(),positions:number[]=[],uvs:number[]=[],indices:number[]=[];
-  for(let i=0;i<=16;i++){
-    const t=i/16,w=Math.sin(Math.PI*t)*.22*(i%2?.56:1),y=Math.sin(t*Math.PI*.72)*.48,z=t*2.1;
-    positions.push(-w,y,z,w,y,z);uvs.push(0,t,1,t);
-    if(i<16){const a=i*2;indices.push(a,a+2,a+1,a+1,a+2,a+3);}
-  }
-  g.setAttribute('position',new BufferAttribute(new Float32Array(positions),3));g.setAttribute('uv',new BufferAttribute(new Float32Array(uvs),2));g.setIndex(indices);g.computeVertexNormals();return g;
+  const g=new BufferGeometry(),data=leafBladeData(12);
+  g.setAttribute('position',new BufferAttribute(data.positions,3));g.setAttribute('uv',new BufferAttribute(data.uvs,2));g.setIndex(new BufferAttribute(data.indices,1));g.computeVertexNormals();return g;
 }
 
-export type VegetationScatterProps={params:ScatterParams;time:number;kind?:'tree'|'plant'|'palm';wind?:WindParams;trunkColor?:string;leafColor?:string};
+export type VegetationScatterProps={params:ScatterParams;placements?:readonly ScatterPoint[];time:number;kind?:'tree'|'plant'|'palm';wind?:WindParams;trunkColor?:string;leafColor?:string};
 /** Three shared instanced meshes at most. The absolute time prop controls every bend. */
-export function VegetationScatter({params,time,kind='tree',wind,trunkColor='#66503b',leafColor='#42744d'}:VegetationScatterProps) {
-  const points=useMemo(()=>scatterPoints(params),[params]);
-  const wood=useMemo(()=>new CylinderGeometry(.72,1,1,7),[]),leaf=useMemo(()=>new IcosahedronGeometry(1,1),[]),blade=useMemo(frondGeometry,[]);
-  useEffect(()=>()=>{wood.dispose();leaf.dispose();blade.dispose();},[wood,leaf,blade]);
+export function VegetationScatter({params,placements,time,kind='tree',wind,trunkColor='#66503b',leafColor='#42744d'}:VegetationScatterProps) {
+  const points=useMemo(()=>placements??scatterPoints(params),[params,placements]);
+  const wood=useMemo(()=>new CylinderGeometry(.72,1,1,9),[]),blade=useMemo(frondGeometry,[]);
+  useEffect(()=>()=>{wood.dispose();blade.dispose();},[wood,blade]);
   const {trunks,branches,leaves}=useMemo(()=>{
     const trunks:Instance[]=[],branches:Instance[]=[],leaves:Instance[]=[];
     for(const point of points){
@@ -75,12 +74,13 @@ export function VegetationScatter({params,time,kind='tree',wind,trunkColor='#665
           const a:Vec3=[x+bend[0]*level,y+h*level,z+bend[2]*level];
           const b:Vec3=[top[0]+Math.cos(angle)*length,y+h*(level+.17),top[2]+Math.sin(angle)*length];
           branches.push({matrix:segment(a,b,.065*s),color:trunkColor});
-          for(let k=0;k<2;k++){
-            const shift=k*.35*s;
-            leaves.push({matrix:compose([b[0]+Math.cos(angle+1)*shift,b[1]+shift,b[2]+Math.sin(angle+1)*shift],[w[0]*.3,angle,w[2]*.3],[.71*s,.63*s,.77*s]),color:shade});
+          for(let k=0;k<12;k++){
+            const a=angle+k*2.39996,ring=.15+(k%3)*.25;
+            const tint=new Color(leafColor).multiplyScalar(.72+((k+j)%5)*.085+point.variation*.16).getStyle();
+            leaves.push({matrix:compose([b[0]+Math.cos(a)*ring*s,b[1]+(k%3)*.16*s,b[2]+Math.sin(a)*ring*s],[-.7+(k%4)*.38+w[0]*.2,a,w[2]*.2],[.95*s,.85*s,.85*s]),color:tint});
           }
         }
-        leaves.push({matrix:compose([top[0],top[1]+.12*s,top[2]],[0,r,0],[.78*s,.84*s,.74*s]),color:shade});
+        for(let j=0;j<10;j++)leaves.push({matrix:compose([top[0],top[1]+(j%3)*.1*s,top[2]],[-.5,r+j*2.39996,0],[s,s,.8*s]),color:shade});
       }else{
         const count=kind==='palm'?9:7;
         for(let j=0;j<count;j++){
@@ -91,36 +91,45 @@ export function VegetationScatter({params,time,kind='tree',wind,trunkColor='#665
     }return {trunks,branches,leaves};
   },[points,time,kind,wind,trunkColor,leafColor]);
   return <group>
-    {trunks.length>0&&<Instances geometry={wood} items={trunks}/>}
-    {branches.length>0&&<Instances geometry={wood} items={branches}/>}
-    {leaves.length>0&&<Instances geometry={kind==='tree'?leaf:blade} items={leaves}/>}
+    {trunks.length>0&&<Instances geometry={wood} items={trunks} surface="bark"/>}
+    {branches.length>0&&<Instances geometry={wood} items={branches} surface="bark"/>}
+    {leaves.length>0&&<Instances geometry={blade} items={leaves}/>}
   </group>;
 }
 
 const waterVertex=`
 uniform float uTime,uAmplitude,uK,uSpeed,uPhase; uniform vec2 uDirection;
-varying vec3 vWorld,vNormal;
+varying vec3 vWorld,vNormal; varying float vCrest;
 void main(){
-  vec3 p=position;vec2 d=uDirection;vec2 e=vec2(-d.y,d.x);
+  vec3 p=position;vec2 d=uDirection;vec2 e=vec2(-d.y,d.x);vec2 g=normalize(d*.65+e*.75);
   float a=dot(p.xz,d)*uK-uTime*uSpeed+uPhase;
   float b=dot(p.xz,e)*uK*1.73-uTime*uSpeed*1.31+uPhase;
-  p.y+=uAmplitude*(.7*sin(a)+.3*sin(b));
-  vec2 slope=uAmplitude*uK*(.7*cos(a)*d+.519*cos(b)*e);
+  float c=dot(p.xz,g)*uK*2.91-uTime*uSpeed*1.92+uPhase*.5;
+  float h=uAmplitude*(.58*sin(a)+.27*sin(b)+.15*sin(c));
+  p.y+=h;
+  vCrest=smoothstep(uAmplitude*.35,uAmplitude*.95,h);
+  vec2 slope=uAmplitude*uK*(.58*cos(a)*d+.467*cos(b)*e+.436*cos(c)*g);
   vWorld=(modelMatrix*vec4(p,1.)).xyz;
   vNormal=normalize(mat3(modelMatrix)*vec3(-slope.x,1.,-slope.y));
   gl_Position=projectionMatrix*viewMatrix*vec4(vWorld,1.);
 }`;
 const waterFragment=`
 uniform float uTime,uOpacity,uSpeed,uK;uniform vec3 uColor,uDeepColor;uniform vec2 uDirection;
-varying vec3 vWorld,vNormal;
+varying vec3 vWorld,vNormal; varying float vCrest;
 void main(){
-  vec3 view=normalize(cameraPosition-vWorld),n=normalize(vNormal);
-  float fresnel=pow(1.-max(dot(view,n),0.),3.);
-  float light=.6+.4*max(dot(n,normalize(vec3(-.3,1.,.5))),0.);
-  float stripe=sin(dot(vWorld.xz,uDirection)*uK*2.-uTime*uSpeed*1.7+sin(vWorld.z*uK));
-  float foam=smoothstep(.93,1.,stripe)*.16;
-  vec3 color=mix(uDeepColor,uColor,.35+fresnel*.65)*light+foam;
-  color+=pow(max(dot(reflect(-normalize(vec3(-.3,1.,.5)),n),view),0.),70.)*.6;
+  vec3 view=normalize(cameraPosition-vWorld);
+  // Micro-ripple normal perturbation for crisp surface sparkle
+  float micro=sin(vWorld.x*3.7+uTime*1.8)*cos(vWorld.z*4.3-uTime*1.5)*.065;
+  vec3 n=normalize(vNormal+vec3(micro,0.,micro*.8));
+  float fresnel=pow(1.-max(dot(view,n),0.),3.2);
+  vec3 sunDir=normalize(vec3(-.35,1.,.45));
+  float light=.58+.42*max(dot(n,sunDir),0.);
+  vec3 skyReflect=mix(uColor*1.25,vec3(.88,.95,1.),fresnel*.65);
+  float stripe=sin(dot(vWorld.xz,uDirection)*uK*2.2-uTime*uSpeed*1.7+sin(vWorld.z*uK));
+  float foam=clamp(smoothstep(.92,1.,stripe)*.18+vCrest*.35,0.,.45);
+  vec3 base=mix(uDeepColor,uColor,.32+fresnel*.55)*light;
+  vec3 color=mix(base,skyReflect,fresnel*.48)+vec3(.92,.97,1.)*foam;
+  color+=pow(max(dot(reflect(-sunDir,n),view),0.),96.)*.85;
   gl_FragColor=vec4(color,uOpacity);
   #include <tonemapping_fragment>
   #include <colorspace_fragment>

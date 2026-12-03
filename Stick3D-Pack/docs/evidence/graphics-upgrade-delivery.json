@@ -1,0 +1,94 @@
+{
+  "status": "implemented and locally validated for the documented environment refinement scope",
+  "video": "99-exports\\v5\\graphics-upgrade\\HybridShort-graphics-final.mp4",
+  "sha256": "48bfbb343e5c4841e313eaf72b2ada962203c5443b73f6d81615d1f580fdff66",
+  "bytes": 55600535,
+  "metadata": {
+    "width": 1080,
+    "height": 1920,
+    "frames": 1080,
+    "fps": 30,
+    "seconds": 36,
+    "audio_streams": 0
+  },
+  "render_seconds": 307.47839389999996,
+  "backend": "angle",
+  "concurrency": 2,
+  "preflight": {
+    "ok": true,
+    "frames": 1080,
+    "issues": 0
+  },
+  "verification": {
+    "typescript": "passed",
+    "node_tests": 81,
+    "python_tests": 27,
+    "asset_files": 17,
+    "assets": 7,
+    "decoded_frames": 1080,
+    "analysis_samples": 216,
+    "heuristic_warnings": 0,
+    "reviewed_shots": 12,
+    "encoded_full_size_hero_frames_reviewed": [
+      210,
+      570,
+      800
+    ]
+  },
+  "visual_review": {
+    "method": "Assistant inspected all 12 encoded temporal strips at 6fps and selected full-size encoded images; no external vision service.",
+    "review_file": "docs/evidence/graphics-upgrade-review.md",
+    "comparison": "99-exports\\v5\\graphics-upgrade\\before-after.jpg"
+  },
+  "determinism": {
+    "checks": [
+      {
+        "check": "ANGLE equivalent 30/60 FPS",
+        "time": 1.0,
+        "passed": true
+      },
+      {
+        "check": "software reverse seek",
+        "time": 1.0,
+        "passed": true
+      },
+      {
+        "check": "software equivalent 30/60 FPS",
+        "time": 1.0,
+        "passed": true
+      },
+      {
+        "check": "ANGLE equivalent 30/60 FPS",
+        "time": 19.0,
+        "passed": true
+      },
+      {
+        "check": "software reverse seek",
+        "time": 19.0,
+        "passed": true
+      },
+      {
+        "check": "software equivalent 30/60 FPS",
+        "time": 19.0,
+        "passed": true
+      }
+    ],
+    "scale": 0.5,
+    "dimensions": [
+      540,
+      960
+    ],
+    "limit": "Two timestamps only; no cross-backend or cross-driver byte-identity claim, no complete software/60FPS-film claim."
+  },
+  "source_hashes_unchanged_during_final_render": true,
+  "character_implementation_changed_by_this_pass": false,
+  "pre_existing_work": "Uncommitted graphics/material/asset/effect/acting additions preserved; starting build failures and integration fixes are recorded separately.",
+  "limitations": [
+    "Stylized visuals, not photoreal/AAA certification",
+    "Other pre-existing generic biomes not all visually verified",
+    "No new temporal motion blur/job-lock implementation",
+    "Silent demonstration; no new narration supplied",
+    "Complete software/60FPS films and Linux/cloud remain unverified",
+    "Existing distributable ZIPs predate this pass"
+  ]
+}

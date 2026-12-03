@@ -1,0 +1,50 @@
+{
+  "composition": "HybridShort",
+  "scale": 0.5,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\graphics-upgrade\\before\\f0030.png",
+      "sha256": "52764ece638179bc9605a5352ee19d536a434b5d371566464a40e568fb19739a",
+      "seconds": 2.962794099999999
+    },
+    {
+      "frame": 210,
+      "output": "..\\99-exports\\v5\\graphics-upgrade\\before\\f0210.png",
+      "sha256": "11ef70ac3168936a066f5a619df4d810065d2ad61ea8e37e2b5ddc189370aee2",
+      "seconds": 3.3079670000000005
+    },
+    {
+      "frame": 390,
+      "output": "..\\99-exports\\v5\\graphics-upgrade\\before\\f0390.png",
+      "sha256": "c1d24d1c04dd41c369a286b2ab98977626146d29a8a7a353c313684b195cf945",
+      "seconds": 2.7343838
+    },
+    {
+      "frame": 570,
+      "output": "..\\99-exports\\v5\\graphics-upgrade\\before\\f0570.png",
+      "sha256": "c049f4b402fd2b79c651f31566c5a1cf27a0fab978095671a444dcea5e517548",
+      "seconds": 3.590028200000001
+    },
+    {
+      "frame": 750,
+      "output": "..\\99-exports\\v5\\graphics-upgrade\\before\\f0750.png",
+      "sha256": "55f52edf1d34583e1ae09867135119f1aa0b27912fbb550a93904aa72287e62c",
+      "seconds": 1.727466199999999
+    },
+    {
+      "frame": 930,
+      "output": "..\\99-exports\\v5\\graphics-upgrade\\before\\f0930.png",
+      "sha256": "9d56ffea4c18bbe2dbad1bfe1401cf9551567e292241cc796d810ca81a285789",
+      "seconds": 2.0240322000000015
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

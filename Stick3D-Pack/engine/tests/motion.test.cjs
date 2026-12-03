@@ -84,7 +84,7 @@ test('idle, crouch, seated transition and jump keep contact and have continuous 
 });
 test('acting is masked, deterministic and includes all requested gestures',()=>{
  const {GESTURES,evaluateActing}=require('../.test-build/acting'),rig=createRig();
- assert.equal(Object.keys(GESTURES).length,17);
+ for(const id of ['talking','pointing','waving','looking','thinking','surprise','fear','anger','happiness','sadness','confusion','exhaustion','celebrating','explaining','listening','reaction','idle'])assert.ok(GESTURES[id],id);
  for(const id of Object.keys(GESTURES)){
   const a=evaluateActing(id,60,30);assert.deepEqual(a,evaluateActing(id,120,60));
   const pose=core().mixLayers(rig,{rotations:{kneeL:[.5,0,0]}},a.layers);near(pose.rotations.kneeL[0],.5);

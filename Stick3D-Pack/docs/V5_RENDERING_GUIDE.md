@@ -1,5 +1,11 @@
 # Rendering and quality
 
+## Graphics refinement — 2026-12-02
+
+CinemaPost now extracts a filtered 4x4 source footprint at quarter resolution and applies separable Gaussian bloom before its existing final grade/depth/AO/haze approximations. Two small color targets and extract/blur materials have explicit disposal. This supersedes earlier descriptions of single-pass/ring-tap bloom; the ordinary quality profiles remain in force. It is not temporal motion blur, path tracing or general physically based volumetrics.
+
+Key shadows use light-space texel snapping with the authored fixed radius; light direction is preserved and fill/rim targets are independent. New procedural material recipes share a bounded cache of CPU pixel channels, with separate owned Texture objects per consumer. See V5_GRAPHICS_UPGRADE.md for validation and integration boundaries.
+
 Active backend: pinned Three0.170 / R3F8 / Remotion4 WebGL in headless Chromium. True3D, MeshStandard/Physical materials, GLB, HDR PMREM, custom GLSL and the existing post target work within this backend. WebGPU would require adapting synchronous renderer initialization and GLSL post passes; no migration or WebGPU quality/performance claim is made. Existing2D/2.5D/V4 remain available.
 
 | Tier | Shadow map | MSAA request | Particles | Post |

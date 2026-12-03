@@ -1,0 +1,57 @@
+✔ shadow stabilization snaps only light-space axes and preserves key direction (96.8339ms)
+✖ botanical scatter keeps full plants outside the action corridor and is seek independent (26.4394ms)
+✖ botanical roots use the authored support surface instead of a fixed floating height (1.9781ms)
+✔ leaf geometry has a raised midrib, continuous UVs and valid indexed triangles (1.73ms)
+✔ procedural surface recipes reject corrupt inputs and wet stone reduces roughness (86.8892ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 3
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 438.8587
+
+✖ failing tests:
+
+test at tests\graphicsQuality.test.cjs:16:1
+✖ botanical scatter keeps full plants outside the action corridor and is seek independent (26.4394ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(Math.abs(p.position[0])-p.scale>=2.5)
+  
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\graphicsQuality.test.cjs:21:10)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests\graphicsQuality.test.cjs:29:1
+✖ botanical roots use the authored support surface instead of a fixed floating height (1.9781ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(plants.every(p=>p.position[1]===2))
+  
+      at TestContext.<anonymous> (C:\Dimalka\yt\Stick3D\Stick3D-Pack\engine\tests\graphicsQuality.test.cjs:33:9)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1382:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:960:18)
+      at Test.postRun (node:internal/test_runner/test:1522:19)
+      at Test.run (node:internal/test_runner/test:1447:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:960:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

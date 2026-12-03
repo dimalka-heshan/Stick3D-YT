@@ -1,5 +1,11 @@
 # Stick3D V5 architecture
 
+## Environment refinement — 2026-12-02
+
+The shared renderer/director/rig remain in place. ScenicDetails adds configurable windows, awnings, masonry arches, beveled props and botanical layers. Pure layout/leaf buffers live in scenicLayout; vegetation consumes explicit placements, including terrain-derived roots and a full rotation-safe leaf exclusion radius. Shadow projection math lives in shadowProjection. Pure sky settings live in skyModel, keeping the evaluator build independent of TSX.
+
+CinemaPost owns its main color/depth target plus two quarter-resolution bloom targets, two bloom materials and its existing final quad/material. HDR highlight extraction filters the full source footprint before separable Gaussian blur; captions remain outside the rendered worlds. The procedural material cache shares at most 48 CPU channel arrays, while GPU Texture lifetime stays per consumer. See V5_GRAPHICS_UPGRADE.md for public interfaces, evidence and limits. These changes do not add temporal motion blur or alter character APIs.
+
 ## Ultimate Hybrid extension
 
 The current system adds a provenance/hash-backed local registry, PBR map roles, embedded GLB cloning, HDR PMREM image lighting, seeded terrain/scatter, explicit-time water/vegetation/shaft components and production-owned world/lighting/grade hooks. The existing rig, motion library, director and CinematicScene remain shared. Per-scene quality/grade and Ultra are additive. See V5_HYBRID_GRAPHICS_GUIDE and V5_CAPABILITY_MANIFEST before older phase history. Actual status is per feature in V5_KNOWN_LIMITATIONS; the broad brief is not claimed completely satisfied by these modules alone.

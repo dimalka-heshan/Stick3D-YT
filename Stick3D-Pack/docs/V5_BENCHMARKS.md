@@ -1,5 +1,19 @@
 # Hybrid benchmark evidence
 
+## Environment graphics refinement — 2026-12-02
+
+| Output/check | Actual result |
+| --- | --- |
+| HybridShort-graphics-final.mp4 | 36.000s, 1080x1920/30, H.264/yuv420p, silent; 55,600,535 bytes |
+| Local render | 307.478s, ANGLE, two workers; includes bundle/encode |
+| Preflight/decode | 1,080 timeline frames, zero preflight issues; all 1,080 encoded frames decoded |
+| Inspection | 216 six-FPS samples, zero exposure/change warnings; 12 shot strips and selected full-size encoded frames reviewed |
+| Fresh source checks | TypeScript; 81 Node and 27 Python tests; 7 assets/17 files validated |
+| Seeking/FPS | ANGLE and software 30/60 timestamp pairs plus software reverse seeks: six matching comparisons at 50% scale |
+
+SHA-256: `48bfbb343e5c4841e313eaf72b2ada962203c5443b73f6d81615d1f580fdff66`. Evidence: graphics-upgrade-delivery.json, graphics-upgrade-source-manifest.json, graphics-upgrade-determinism.json and graphics-upgrade-review.md under docs/evidence. Matched before/after images cover six world windows. The initial working tree already contained unfinished additions; this is not a controlled speed comparison against older releases. No photographic/AAA or complete cloud/software/60FPS-film claim follows.
+
+
 The baseline is documented in V5_BASELINE.md and hybrid-baseline-inventory.json. The original source archive and prior release are preserved. New baseline stills rendered NvidiaV4 frames45/210/480 and MysteryV5 frames225/540 at40% scale in headless ANGLE. Stills measured about0.85–1.07s each after the initial frame; these are staging timings, not full-export throughput. Exact settings/hashes are in the baseline still manifests.
 
 ## Source and asset validation

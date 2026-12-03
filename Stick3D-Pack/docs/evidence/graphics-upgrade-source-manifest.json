@@ -1,0 +1,277 @@
+{
+  "purpose": "Final graphics refinement source checkpoint before encoded-output inspection",
+  "files": [
+    {
+      "path": "engine/src/productions/last-light/index.tsx",
+      "sha256": "f0fe44384bd126af08a2bd0f2fcc5e8e2bb36b693c5adc073a4d3c42756eda5c"
+    },
+    {
+      "path": "engine/src/productions/last-light/Worlds.tsx",
+      "sha256": "eb5e24b266ac233af578288077635d1eb120c4d7f3d52adef48fbd30427da2d5"
+    },
+    {
+      "path": "engine/src/v5/acting.ts",
+      "sha256": "242d994f9d255793dc8ccde82b9e170e056f22ed02cab95df38befb8ed592a50"
+    },
+    {
+      "path": "engine/src/v5/animation.ts",
+      "sha256": "b04809cee9aa0f01848dc8200eb429a37efd95b5cf3ea9e55cff6ae3782b0b0f"
+    },
+    {
+      "path": "engine/src/v5/assetCatalog.ts",
+      "sha256": "0af8e69946858f34175a91d6c48af7a5322adac73c9b622754028e8c28e53205"
+    },
+    {
+      "path": "engine/src/v5/Assets.tsx",
+      "sha256": "c0c95d818bd7777b40884f08e17bd372e72f8316f2e06cce9aad8a193eda547e"
+    },
+    {
+      "path": "engine/src/v5/AtmosphericSky.tsx",
+      "sha256": "f5a55dd915f02b5e29d27757135fb0643627a8e6fe6c984a0aa02b454da85b15"
+    },
+    {
+      "path": "engine/src/v5/BuiltWorld.tsx",
+      "sha256": "07a9acdc2346b5b7a861c817acaeec26ce09ed903aba5fdb83fe528bd8da28bc"
+    },
+    {
+      "path": "engine/src/v5/camera.ts",
+      "sha256": "b0d6d2463893ac52632f66f8965132cc3da4ba80174cf6cc36885d4fc669ebf9"
+    },
+    {
+      "path": "engine/src/v5/Character.tsx",
+      "sha256": "43f6a1d401844f8273ee42e24f93258e6b8010852367aeaa27cd42f453f17dd6"
+    },
+    {
+      "path": "engine/src/v5/characterPresets.ts",
+      "sha256": "e683433537f8727825373784be033423209e5021863db21fa1df7be4964d59db"
+    },
+    {
+      "path": "engine/src/v5/CinemaPost.tsx",
+      "sha256": "3f647ed23f13732a07d3fb6e8171736eeaa3c6511eb83665a6bcbfc7eb941c1a"
+    },
+    {
+      "path": "engine/src/v5/cinematicEffects.ts",
+      "sha256": "9fd075a6a2e592dfdc8086e896221a01b76b6904a4c3a75fafeb9ea3903bbdf5"
+    },
+    {
+      "path": "engine/src/v5/cinematicLight.ts",
+      "sha256": "785d12ae33ccbc1745f6a550f1850443389376399a99f457cc86daa645db9a30"
+    },
+    {
+      "path": "engine/src/v5/CinematicLights.tsx",
+      "sha256": "749006570962f9b843af20a8744d8c5f44f3a1521736a830e19d305c2c9ea813"
+    },
+    {
+      "path": "engine/src/v5/CinematicScene.tsx",
+      "sha256": "0467babca2312bfbdb9e7a033df5a567347caae7dd4a30e66f18b8cf15d688de"
+    },
+    {
+      "path": "engine/src/v5/cinematicTimeline.ts",
+      "sha256": "93f9e0ced2dba3faf7ab3a12e6915adb1a1aed978249e29ad82fea7d5cbe448c"
+    },
+    {
+      "path": "engine/src/v5/colorGrading.ts",
+      "sha256": "5f143f593ad3d1d6eba435d69801f60fa9bc1514cf78c16ac4d4cfc68e0eacf9"
+    },
+    {
+      "path": "engine/src/v5/composition.ts",
+      "sha256": "0d4863d7cba1f4dd917ad9e8e537aa0abc1a63c4dac27a779c30270975c41d0c"
+    },
+    {
+      "path": "engine/src/v5/concepts.ts",
+      "sha256": "f1984a09bd59b126cc9902ba95566ca216c26dab6119231ff931226e83274bf3"
+    },
+    {
+      "path": "engine/src/v5/ConceptVisuals.tsx",
+      "sha256": "5eeaacb1a8bf569fdfd9689967bbc97e8285a499b3c72d7be455bedd39fed324"
+    },
+    {
+      "path": "engine/src/v5/DirectedProduction.tsx",
+      "sha256": "dca4097fb794bf69663d423edac921130de879bd4d1ae5dcd8fe31cdc8d5ab86"
+    },
+    {
+      "path": "engine/src/v5/director.ts",
+      "sha256": "801b4dd3e6c8ae775294d75fd84ddd9cb61caf184df8cfe0ec1122efc11f3c83"
+    },
+    {
+      "path": "engine/src/v5/Environment.tsx",
+      "sha256": "4cb8431e3360ad8e85e5407519976771539b1318c9f0fa8a81fe2941250217f1"
+    },
+    {
+      "path": "engine/src/v5/EnvironmentalEffects.tsx",
+      "sha256": "d672e484418cdfad93287358683df4f1e50a210b792319db3f2cc48d888d765b"
+    },
+    {
+      "path": "engine/src/v5/environments.ts",
+      "sha256": "4aaa040683563ada2d32d96780a06be6ad2acf72f2e3033fdf097e466517f4b3"
+    },
+    {
+      "path": "engine/src/v5/HybridAssets.tsx",
+      "sha256": "3374e45dc7fb948f6ffb3cdd18ba06fb1bbefd9b312626483bc3a77568a99782"
+    },
+    {
+      "path": "engine/src/v5/hybridProduction.ts",
+      "sha256": "1dca29f820b0c341d492124c1212985cac5b0a744a1fe623162aaabb995218c7"
+    },
+    {
+      "path": "engine/src/v5/hybridRegistry.ts",
+      "sha256": "3bc62a68b6078e43d2dc025c3c057aa6bfd4eb4cc814950dd50fb890f25116b1"
+    },
+    {
+      "path": "engine/src/v5/ik.ts",
+      "sha256": "c1df0a30df94aa07b768b083cff7255b6360da78b44714d18b4a3468df62de36"
+    },
+    {
+      "path": "engine/src/v5/interactions.ts",
+      "sha256": "38b81825e9187b7701b2ea784e3109189494ee3a1d78ec5b4426ce87c5aa4581"
+    },
+    {
+      "path": "engine/src/v5/legIK.ts",
+      "sha256": "b6c5d5072c3aa2a6c9a0e7580b1434607db20299856542491f19ba7e0ca1777c"
+    },
+    {
+      "path": "engine/src/v5/lightingDirector.ts",
+      "sha256": "a62c796f34f0536289a80eaa0f69cd9a9be9499882ae2ec1cd0389b91f09aa5c"
+    },
+    {
+      "path": "engine/src/v5/locomotion.ts",
+      "sha256": "0773335b370d7843cf02acb86aba36e2650754ce6bc5a4bf33291869656fec4c"
+    },
+    {
+      "path": "engine/src/v5/materials.tsx",
+      "sha256": "c5952622312c6aa335f7ee0436a6f3bbc3175c59a565c97a873a78be0a6ae334"
+    },
+    {
+      "path": "engine/src/v5/media.ts",
+      "sha256": "e39c7cec37975976a96a898853f36afc107faa4bb739411fe536fe119a25d743"
+    },
+    {
+      "path": "engine/src/v5/motionCore.ts",
+      "sha256": "d4465d80356d8adbc2d047a66dead78f58b7d47d7bf122cb69c6d96bbfa83108"
+    },
+    {
+      "path": "engine/src/v5/motionDiagnostics.ts",
+      "sha256": "2ee918020f1b2e9a1a79663d3f675f1d9b200ebbe6807d4de3f4de8cb1dc0905"
+    },
+    {
+      "path": "engine/src/v5/motions.ts",
+      "sha256": "b981e3c37e3ec0c8899f717640ff4df1c2b3f67fcd46d5d9b622a7d749d012c7"
+    },
+    {
+      "path": "engine/src/v5/motionTimeline.ts",
+      "sha256": "f1b57bfcd768e758c19e8db1944d3e6f3a698d4a93e0a6e48fec00e3072bb25f"
+    },
+    {
+      "path": "engine/src/v5/parametricAssets.ts",
+      "sha256": "01bcbecd8ff84c1770029b13ab9382b2bf15295e7cff7715fc83a670c2c1f688"
+    },
+    {
+      "path": "engine/src/v5/ParametricModels.tsx",
+      "sha256": "c7abc6dca5ba398220eb4e6c545d768260c864ce1e5a5c57fe816b19d7edfdcd"
+    },
+    {
+      "path": "engine/src/v5/PremiumCharacter.tsx",
+      "sha256": "a3ddb21e4af9562063e1ef78e1f3fd13023467b7ed717ce4f46809a99835fb5b"
+    },
+    {
+      "path": "engine/src/v5/procedural.ts",
+      "sha256": "2446dfd53ee59acd3d71e8a050540786aa2fa907e705035038f06d9e236f691e"
+    },
+    {
+      "path": "engine/src/v5/proceduralMaterials.ts",
+      "sha256": "4d9146dc6f3bd8e30bf708bdc49b06b7920701a47d3f289564b2e7e1332e04e7"
+    },
+    {
+      "path": "engine/src/v5/ProceduralWorld.tsx",
+      "sha256": "b76c15a4f43b9dd14614df7c4c19ff06f57284e43ca12ddd60268fd714da77a7"
+    },
+    {
+      "path": "engine/src/v5/ProductionMedia.tsx",
+      "sha256": "c7d69dbc7be31a4ab1835b4c1f5080a903b6077d0612d585abc20c50aed35804"
+    },
+    {
+      "path": "engine/src/v5/productions.ts",
+      "sha256": "0cc3f86329cc6c0b160fba27c35aecefbe125bab54da9a694f3966dd6218d8a6"
+    },
+    {
+      "path": "engine/src/v5/releaseProduction.ts",
+      "sha256": "a8e43d7a3fbbfed97ff9936b23689e9d5df9b6b8fd6a5c481db4944c44bd51c3"
+    },
+    {
+      "path": "engine/src/v5/rig.ts",
+      "sha256": "00489122a89aa30dcc6fef2058673d1244b2e1a51a57c2307480eb9bf870eb98"
+    },
+    {
+      "path": "engine/src/v5/scene.tsx",
+      "sha256": "f971a6cd4156473a1757f1b83e3ae33a7efe652ee6cb392477c1ce051b481889"
+    },
+    {
+      "path": "engine/src/v5/sceneSpec.ts",
+      "sha256": "2a5e102a8078210971de01377f0184f4d7efed6a7a42c44ccf4aa60a8da2a43e"
+    },
+    {
+      "path": "engine/src/v5/sceneValidation.ts",
+      "sha256": "92103e9a8b1dbafd1e34f932252abb9f1fd5d914026f228e59c184a56c5600e3"
+    },
+    {
+      "path": "engine/src/v5/ScenicDetails.tsx",
+      "sha256": "0a192e066fd89c6d1de7ebe8d05a3935ff5132b2983fd81fc7306c71fffcf819"
+    },
+    {
+      "path": "engine/src/v5/scenicLayout.ts",
+      "sha256": "722829622720e68866db491244161a781103d0488c1fe2a923b7505521b619fb"
+    },
+    {
+      "path": "engine/src/v5/shadowProjection.ts",
+      "sha256": "fb311af78d3d60cd4a2f5070769a031532f0b6138fe3951c9437c650cf7590ca"
+    },
+    {
+      "path": "engine/src/v5/skyModel.ts",
+      "sha256": "a0d2ddd2ff20831d2036a8e011a3be569ac698338844fb23e81178e1c2f8969d"
+    },
+    {
+      "path": "engine/src/v5/stairs.ts",
+      "sha256": "49e4425a4398d277ea8d4c7065db86da9ad96d2b06a5793b230c70baa51d1681"
+    },
+    {
+      "path": "engine/src/v5/storyDirector.ts",
+      "sha256": "418e6fcab581759e7f1967b82a1abe0f5118657288817ca38d8651ab6d1ca021"
+    },
+    {
+      "path": "engine/src/v5/surfaceDefs.ts",
+      "sha256": "898e767edd45908309cfabf2b65083e946bb770a51e5d0a66b0579bab0786309"
+    },
+    {
+      "path": "engine/src/v5/surfaces.tsx",
+      "sha256": "50c9bc5bc56564645f83741294ca4b26d35e5bc39602f307fda7c09e9b0a5e9c"
+    },
+    {
+      "path": "engine/src/v5/themes.ts",
+      "sha256": "83e9311ae3f870a6e3bacde25ec7c907f0d0f6caaaf952deabdb0372fce0b4ca"
+    },
+    {
+      "path": "engine/src/v5/torso.ts",
+      "sha256": "0c959b86d6710036c947dcec81a40c9c5b52c81dc1e0d9c81f668a2de08668cb"
+    },
+    {
+      "path": "engine/src/v5/worldBuilder.ts",
+      "sha256": "13ac4c9a7b779417eaf4a01ee1cea5143931aba248a80eeba8d937f54c68dc36"
+    },
+    {
+      "path": "engine/package.json",
+      "sha256": "17cae2de021dcbb9556c2e4d873a376b15347efbea7f817e645ec641a3cabfd9"
+    },
+    {
+      "path": "engine/package-lock.json",
+      "sha256": "f97b3c34cb08e1f7da73366debed9dd764a9fa407a12d6398d08770bbad6d629"
+    },
+    {
+      "path": "engine/scripts/render-demo.mjs",
+      "sha256": "6ec8176e349425595307e06d6a1134ba9bffaff8292737c4006c8f2fc99d5ea7"
+    },
+    {
+      "path": "engine/scripts/render-options.mjs",
+      "sha256": "3d36723226b1426615ddaafe15cd66c961b5a19f79d7259277ac95e86ce58cb7"
+    }
+  ]
+}

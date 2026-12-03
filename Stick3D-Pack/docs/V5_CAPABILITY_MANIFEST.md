@@ -1,5 +1,9 @@
 # V5 compact capability manifest
 
+## Graphics refinement entry point
+
+Read V5_GRAPHICS_UPGRADE.md for ScenicDetails (windows/awnings/arches/beveled blocks/botanical layers), instanced individual-leaf vegetation, terrain-root sampling, stabilized key shadows and filtered Gaussian bloom. Component modules are BuiltWorld.tsx / ParametricModels.tsx; pure blueprints remain worldBuilder.ts / parametricAssets.ts. No character rewrite or dependency upgrade is required.
+
 Read this first for new hybrid productions, then only the relevant guide/source interfaces. This is a programmable studio, not a mandatory asset/style/template list.
 
 | Need | Reuse |

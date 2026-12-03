@@ -7,15 +7,20 @@ import subprocess
 from fractions import Fraction
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageDraw, ImageStat
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageStat
 
 
 def image_metrics(image):
     gray = image.convert("L")
+    hsv = image.convert("HSV")
+    sat = hsv.getchannel("S")
+    edges = gray.filter(ImageFilter.FIND_EDGES)
     histogram = gray.histogram()
     total = image.width * image.height
     return {"mean_luma": ImageStat.Stat(gray).mean[0] / 255,
             "contrast_std": ImageStat.Stat(gray).stddev[0] / 255,
+            "mean_saturation": ImageStat.Stat(sat).mean[0] / 255,
+            "edge_sharpness": ImageStat.Stat(edges).mean[0] / 255,
             "dark_fraction": sum(histogram[:12]) / total,
             "bright_fraction": sum(histogram[244:]) / total}
 
@@ -27,8 +32,9 @@ def validate_metadata(probe, spec):
         raise ValueError("Expected exactly one video stream")
     s = videos[0]
     expected = round(spec["duration"] * spec["fps"])
+    aspect_ok = s["width"] * 16 == s["height"] * 9 and s["width"] >= 1080
     checks = [
-        ((s["width"], s["height"]) == (1080, 1920), "Incorrect dimensions"),
+        (aspect_ok, f"Incorrect dimensions or 9:16 aspect ratio: {s['width']}x{s['height']}"),
         (s["codec_name"] == "h264" and s["pix_fmt"] == "yuv420p", "Incorrect codec/pixel format"),
         (Fraction(s["avg_frame_rate"]) == spec["fps"], "Incorrect FPS"),
         (int(s["nb_read_frames"]) == expected, "Incomplete decoded frame count"),
@@ -37,7 +43,7 @@ def validate_metadata(probe, spec):
     for passed, message in checks:
         if not passed:
             raise ValueError(message)
-    return {"frames": expected, "fps": spec["fps"], "seconds": spec["duration"],
+    return {"width": s["width"], "height": s["height"], "frames": expected, "fps": spec["fps"], "seconds": spec["duration"],
             "audio_streams": sum(s["codec_type"] == "audio" for s in streams)}
 
 
@@ -56,7 +62,7 @@ def inspect_video(video, spec_path, output):
     subprocess.run(["ffmpeg", "-v", "error", "-i", str(video), "-vf",
         f"fps={rate},scale=180:320", "-y", str(output / "sample-%04d.png")], check=True)
     count = round(spec["duration"] * rate)
-    samples, warnings, previous = [], [], None
+    samples, warnings, previous, static_streak = [], [], None, 0
     cuts = [s["start"] for scene in spec["scenes"] for s in scene["shots"]][1:]
     for index in range(count):
         with Image.open(output / f"sample-{index+1:04d}.png") as frame:
@@ -66,6 +72,16 @@ def inspect_video(video, spec_path, output):
             metrics.update(time=index/rate, difference=delta)
             if metrics["dark_fraction"] > .80 or metrics["bright_fraction"] > .65:
                 warnings.append({"time": index/rate, "code": "exposure", "metrics": metrics})
+            if metrics["contrast_std"] < .08:
+                warnings.append({"time": index/rate, "code": "low-contrast", "value": metrics["contrast_std"]})
+            if metrics["edge_sharpness"] < .025:
+                warnings.append({"time": index/rate, "code": "low-detail-or-blur", "value": metrics["edge_sharpness"]})
+            if previous and delta < 1e-4:
+                static_streak += 1
+                if static_streak == rate * 2:
+                    warnings.append({"time": index/rate, "code": "frozen-frames", "streakSamples": static_streak})
+            else:
+                static_streak = 0
             is_cut = any(abs(index/rate-c) <= 1/rate for c in cuts)
             if delta > .28 and not is_cut:
                 warnings.append({"time": index/rate, "code": "large-frame-change", "value": delta})

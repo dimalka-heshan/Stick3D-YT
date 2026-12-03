@@ -1,0 +1,174 @@
+{
+  "comparability": "Same composition, cameras, cast, timeline, frame, scale and ANGLE backend; scenery/light/material/grade changes are intentional.",
+  "metrics_are_not_quality_scores": true,
+  "frames": [
+    {
+      "frame": 30,
+      "scene": "Rainforest",
+      "before": {
+        "path": "99-exports\\v5\\graphics-upgrade\\before\\f0030.png",
+        "sha256": "52764ece638179bc9605a5352ee19d536a434b5d371566464a40e568fb19739a",
+        "metrics": {
+          "mean_luma": 0.4469534086782861,
+          "contrast_std": 0.171643839586505,
+          "mean_saturation": 0.4985396468772694,
+          "edge_sharpness": 0.10397374273783587,
+          "dark_fraction": 0.011722608024691357,
+          "bright_fraction": 0.0002469135802469136
+        }
+      },
+      "after": {
+        "path": "99-exports\\v5\\graphics-upgrade\\final-v4\\f0030.png",
+        "sha256": "431d64b37ee92f33c2c3e70f9869b00a7d120bcb6e0c16fd20da683236c5f3ab",
+        "metrics": {
+          "mean_luma": 0.4098713235294118,
+          "contrast_std": 0.18677798402484158,
+          "mean_saturation": 0.49297867495763736,
+          "edge_sharpness": 0.09206095679012347,
+          "dark_fraction": 0.025775462962962962,
+          "bright_fraction": 0.0002797067901234568
+        }
+      }
+    },
+    {
+      "frame": 210,
+      "scene": "Historical city",
+      "before": {
+        "path": "99-exports\\v5\\graphics-upgrade\\before\\f0210.png",
+        "sha256": "11ef70ac3168936a066f5a619df4d810065d2ad61ea8e37e2b5ddc189370aee2",
+        "metrics": {
+          "mean_luma": 0.49056109295570083,
+          "contrast_std": 0.1909292586607413,
+          "mean_saturation": 0.4402432900629388,
+          "edge_sharpness": 0.0848792286976519,
+          "dark_fraction": 0.014517746913580248,
+          "bright_fraction": 2.3148148148148147e-05
+        }
+      },
+      "after": {
+        "path": "99-exports\\v5\\graphics-upgrade\\final-v4\\f0210.png",
+        "sha256": "3a4984db75d2ddc4875b3cc12154189cb1a6f74e2bda0119fb4ee945cfc6358c",
+        "metrics": {
+          "mean_luma": 0.5206846329581215,
+          "contrast_std": 0.19249914811155544,
+          "mean_saturation": 0.32973183702493347,
+          "edge_sharpness": 0.07760129962478819,
+          "dark_fraction": 0.017586805555555557,
+          "bright_fraction": 0.0
+        }
+      }
+    },
+    {
+      "frame": 390,
+      "scene": "Neon city",
+      "before": {
+        "path": "99-exports\\v5\\graphics-upgrade\\before\\f0390.png",
+        "sha256": "c1d24d1c04dd41c369a286b2ab98977626146d29a8a7a353c313684b195cf945",
+        "metrics": {
+          "mean_luma": 0.28321002027354153,
+          "contrast_std": 0.17375217336563467,
+          "mean_saturation": 0.7710083514887437,
+          "edge_sharpness": 0.050482933914306465,
+          "dark_fraction": 0.06720100308641976,
+          "bright_fraction": 0.001439043209876543
+        }
+      },
+      "after": {
+        "path": "99-exports\\v5\\graphics-upgrade\\final-v4\\f0390.png",
+        "sha256": "a8ad5613e548caf69de63af2226cd1914f083d6c516d979f3cbcfeec153ed88b",
+        "metrics": {
+          "mean_luma": 0.3448457092713629,
+          "contrast_std": 0.22619384057351874,
+          "mean_saturation": 0.6826372775962237,
+          "edge_sharpness": 0.04653311092955701,
+          "dark_fraction": 0.18939814814814815,
+          "bright_fraction": 0.00011574074074074075
+        }
+      }
+    },
+    {
+      "frame": 570,
+      "scene": "Interior",
+      "before": {
+        "path": "99-exports\\v5\\graphics-upgrade\\before\\f0570.png",
+        "sha256": "c049f4b402fd2b79c651f31566c5a1cf27a0fab978095671a444dcea5e517548",
+        "metrics": {
+          "mean_luma": 0.5958328945775841,
+          "contrast_std": 0.1279694558739621,
+          "mean_saturation": 0.24834903019849913,
+          "edge_sharpness": 0.041437235233599615,
+          "dark_fraction": 0.016062885802469135,
+          "bright_fraction": 0.00011188271604938272
+        }
+      },
+      "after": {
+        "path": "99-exports\\v5\\graphics-upgrade\\final-v4\\f0570.png",
+        "sha256": "f9d260524c1b9d843b7a046f7a693e5d33cafc604ef9c466e0036afdbd5a6267",
+        "metrics": {
+          "mean_luma": 0.511123290365529,
+          "contrast_std": 0.1945807498780943,
+          "mean_saturation": 0.3089137618010167,
+          "edge_sharpness": 0.03908092017671266,
+          "dark_fraction": 0.01808449074074074,
+          "bright_fraction": 0.00021797839506172839
+        }
+      }
+    },
+    {
+      "frame": 750,
+      "scene": "Storm",
+      "before": {
+        "path": "99-exports\\v5\\graphics-upgrade\\before\\f0750.png",
+        "sha256": "55f52edf1d34583e1ae09867135119f1aa0b27912fbb550a93904aa72287e62c",
+        "metrics": {
+          "mean_luma": 0.35260344045025416,
+          "contrast_std": 0.17720002631744416,
+          "mean_saturation": 0.5195481194020819,
+          "edge_sharpness": 0.11526209604212055,
+          "dark_fraction": 0.07573109567901234,
+          "bright_fraction": 1.9290123456790124e-06
+        }
+      },
+      "after": {
+        "path": "99-exports\\v5\\graphics-upgrade\\final-v4\\f0750.png",
+        "sha256": "55929d57c1f0410352f94c976ca3ffc27b196409017fe9c14d7a39483f860001",
+        "metrics": {
+          "mean_luma": 0.3563314345800048,
+          "contrast_std": 0.2177705876417685,
+          "mean_saturation": 0.5154994553376907,
+          "edge_sharpness": 0.10046810699588477,
+          "dark_fraction": 0.09424189814814815,
+          "bright_fraction": 1.3503086419753087e-05
+        }
+      }
+    },
+    {
+      "frame": 930,
+      "scene": "Renewal",
+      "before": {
+        "path": "99-exports\\v5\\graphics-upgrade\\before\\f0930.png",
+        "sha256": "9d56ffea4c18bbe2dbad1bfe1401cf9551567e292241cc796d810ca81a285789",
+        "metrics": {
+          "mean_luma": 0.4349831911159525,
+          "contrast_std": 0.15921148323184925,
+          "mean_saturation": 0.6525077009198741,
+          "edge_sharpness": 0.10571524751876059,
+          "dark_fraction": 0.012214506172839507,
+          "bright_fraction": 0.00030092592592592595
+        }
+      },
+      "after": {
+        "path": "99-exports\\v5\\graphics-upgrade\\final-v4\\f0930.png",
+        "sha256": "347ab999e22e91670a6b4c4b30198ed8b51b9ca92c8c8a45043d73349fcd52e4",
+        "metrics": {
+          "mean_luma": 0.3904208121520213,
+          "contrast_std": 0.18368762986851586,
+          "mean_saturation": 0.6360619250786734,
+          "edge_sharpness": 0.09296238804163641,
+          "dark_fraction": 0.0364158950617284,
+          "bright_fraction": 0.00047453703703703704
+        }
+      }
+    }
+  ]
+}

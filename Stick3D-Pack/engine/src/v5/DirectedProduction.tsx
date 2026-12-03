@@ -20,6 +20,11 @@ import {localToWorld} from './rig';
 import {ProductionMedia} from './ProductionMedia';
 import type {Quality} from './cinematicTimeline';
 import type {Grade} from './CinemaPost';
+import {COLOR_GRADING_PRESETS} from './colorGrading';
+import type {SkyMode} from './AtmosphericSky';
+import {WORLD_BIOMES} from './worldBuilder';
+import type {WorldBiome} from './worldBuilder';
+import {WorldBuilder} from './BuiltWorld';
 
 export type WorldContext={production:Compiled;scene:StoryScene;shot:StoryShot;time:number;fps:number;aspect:number};
 /** Production-owned TypeScript; no eval or executable code accepted through JSON. */
@@ -37,13 +42,16 @@ export function DirectedScene({production,scene,shot,time,fps,aspect,extensions}
   const {spec}=production,view=production.shotAt(scene,shot,time,aspect);
   const context={production,scene,shot,time,fps,aspect},lighting=extensions?.lighting?.(context)??production.lightingAt(scene,time);
   const quality=scene.quality??spec.quality;
+  const builtinBiome=scene.customWorld&&(WORLD_BIOMES as readonly string[]).includes(scene.customWorld)?scene.customWorld as WorldBiome:undefined;
   const World=extensions?.world;
-  if(scene.customWorld&&!World)throw new Error('Missing production world extension '+scene.customWorld);
-  return <CinematicScene camera={view} time={time} lighting={lighting} quality={quality}
+  if(scene.customWorld&&!World&&!builtinBiome)throw new Error('Missing production world extension '+scene.customWorld);
+  const {preset,...gradeRest}=scene.grade??{};
+  const basePreset=preset?COLOR_GRADING_PRESETS[preset]:undefined;
+  return <CinematicScene camera={view} time={time} lighting={lighting} quality={quality} sky={scene.sky??'auto'}
     lightTarget={production.targetAt(shot.subject,time)} shadowRadius={8}
-    grade={{exposure:scene.lightAdjustment?.exposure??-.12,contrast:1.06,saturation:1.05,bloom:.16,vignette:.15,grain:.006,...scene.grade,...extensions?.grade?.(context)}}>
-    {!extensions?.replaceEnvironment&&<ShadowGroup><Environment id={scene.environment} fog={false}/></ShadowGroup>}
-    {World&&<WorldResourceBoundary><World {...context}/></WorldResourceBoundary>}
+    grade={{exposure:scene.lightAdjustment?.exposure??-.12,contrast:1.06,saturation:1.05,bloom:.16,vignette:.15,grain:.006,...basePreset,...gradeRest,...extensions?.grade?.(context)}}>
+    {!extensions?.replaceEnvironment&&!builtinBiome&&<ShadowGroup><Environment id={scene.environment} fog={false}/></ShadowGroup>}
+    {World?<WorldResourceBoundary><World {...context}/></WorldResourceBoundary>:builtinBiome?<WorldResourceBoundary><WorldBuilder blueprint={{biome:builtinBiome}} time={time}/></WorldResourceBoundary>:null}
     {scene.actors.map(id=>{
       const a=production.actorAt(id,time),identity=spec.actors.find(v=>v.id===id)!,profile=CHARACTERS[identity.profile];
       const p=a.sample.transform.position??identity.position;

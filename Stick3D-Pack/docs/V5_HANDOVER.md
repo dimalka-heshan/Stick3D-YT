@@ -1,5 +1,11 @@
 # V5 handover
 
+## Graphics refinement — 2026-12-02
+
+Read V5_GRAPHICS_UPGRADE.md and docs/evidence/graphics-upgrade-delivery.json (when present) for the current look-development pass. Reuse ScenicDetails, the individual-leaf vegetation and the stabilized key shadow projection. CinemaPost now uses filtered quarter-resolution Gaussian bloom; this is not temporal motion blur. Windows component paths are BuiltWorld.tsx and ParametricModels.tsx, with unchanged public component names. Preserve the initial uncommitted source checkpoint and all previous films.
+
+Fresh TypeScript and 81 Node tests pass; 27 Python tests and the 7-asset/17-file integrity check passed. Initial build failures and review-driven corrections remain in graphics-upgrade logs. The final silent 36s 1080x1920/30 film decoded all 1,080 frames; all 12 temporal strips and selected full-size encoded images were inspected. Six same-backend seek/FPS comparisons passed at 50% scale. The delivery JSON records actual timings/hashes and limitations. Do not call every pre-existing world-builder biome visually verified. Character source and choreography were not changed in this pass.
+
 ## Ultimate Hybrid continuation
 
 Start with V5_CAPABILITY_MANIFEST, V5_HYBRID_GRAPHICS_GUIDE, V5_PRODUCTION_WORKFLOW, V5_BENCHMARKS and V5_KNOWN_LIMITATIONS. New source examples live in engine/src/productions/last-light and videos/HybridMotion.tsx. Use DirectedFilm/ProductionExtensions for custom worlds; don't regenerate the rig/render infrastructure. Always validate the local registry before importing. Asset files are hash-addressed under public/hybrid and shipped with provenance.

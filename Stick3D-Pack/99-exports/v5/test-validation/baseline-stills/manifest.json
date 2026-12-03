@@ -1,0 +1,32 @@
+{
+  "composition": "HybridShort",
+  "scale": 0.5,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "frames": [
+    {
+      "frame": 30,
+      "output": "..\\99-exports\\v5\\test-validation\\baseline-stills\\f0030.png",
+      "sha256": "cc12e5b91752bf396e18160de68507b2423aff9349aa2bbce448c98a06487619",
+      "seconds": 3.4655513
+    },
+    {
+      "frame": 390,
+      "output": "..\\99-exports\\v5\\test-validation\\baseline-stills\\f0390.png",
+      "sha256": "5710e3401b4f5e7c149987763c613a79dedab9adb24452ba4cf4dedb05c4a0af",
+      "seconds": 5.685091299999999
+    },
+    {
+      "frame": 570,
+      "output": "..\\99-exports\\v5\\test-validation\\baseline-stills\\f0570.png",
+      "sha256": "5a36285df637c2a61069d95bea6b6f9edc6aaf42f9317aa5758cd7973d3c8d02",
+      "seconds": 4.424191499999999
+    }
+  ],
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}

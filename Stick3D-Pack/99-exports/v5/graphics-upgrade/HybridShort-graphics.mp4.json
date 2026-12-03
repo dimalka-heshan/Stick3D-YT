@@ -1,0 +1,18 @@
+{
+  "id": "HybridShort",
+  "output": "../99-exports/v5/graphics-upgrade/HybridShort-graphics.mp4",
+  "width": 1080,
+  "height": 1920,
+  "scale": 1,
+  "fps": 30,
+  "frames": 1080,
+  "concurrency": 2,
+  "options": {
+    "chromiumOptions": {
+      "gl": "angle"
+    }
+  },
+  "muted": true,
+  "audioPipeline": "remotion",
+  "elapsedSeconds": 340.719228
+}

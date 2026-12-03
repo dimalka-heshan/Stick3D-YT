@@ -1,5 +1,14 @@
 # V5 visual standards
 
+## Environment look-development refinements — 2026-12-02
+
+- Use actual leaf silhouettes and branching in hero foliage; retain coarser/conifer shapes only where the intended species/distance supports them. Reserve the complete windy leaf envelope outside the action corridor and sample the actual terrain for roots.
+- Use architectural scale, proud window jambs/sills, cornices, fabric awnings, segmented arches and foreground/middle/background variation. Detail must be visible through the intended lens and support the story.
+- Keep material texture size consistent with world proportions. Reduce bark/metal normal strength when it reads as rippled plastic; wet stone is dielectric and should not acquire arbitrary metalness.
+- Select lighting and color per setting. Warm stone can separate against cooler atmospheric distance; interiors need deliberate warm practicals and restrained material highlights; neon needs readable neutral surfaces as well as colored emitters; storm backgrounds must retain useful shadow detail.
+- Bloom must preserve thin lights without repeated sampling-ring copies. Inspect moving encoded shots, not just static emitter frames. Gaussian bloom does not replace physical glare or motion blur.
+- Compare identical composition, frame, backend, scale and camera for art-direction changes. Numerical brightness/change scores are diagnostics; record subjective judgments separately. Current examples/evidence: V5_GRAPHICS_UPGRADE.md.
+
 ## Hybrid artistic direction
 
 Use the strongest feasible environment/hero-object fidelity for the actual story. Existing stick identity may contrast with realistically stylized surroundings. Select material-specific PBR maps and coherent image/key lighting, avoid giant texture repeats and primitive hero substitutes, and inspect at the intended close-up resolution. Custom worlds and assets are welcome; no fixed environment/asset count or reuse quota applies. Prefer original compositions, meaningful environmental motion and per-production color. Professional realism is an artistic target, not an automatic property of a PBR shader. Correct weak pictures as well as invalid geometry. See V5_PRODUCTION_WORKFLOW and the evidence/limitations matrix.

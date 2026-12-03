@@ -1,0 +1,6 @@
+
+> engine@1.0.0 typecheck
+> tsc --noEmit
+
+src/v5/BuiltWorld.tsx(281,98): error TS2322: Type '{ p: [number, number, number]; s: [number, number, number]; kind: "metal"; color: string; weathering: number; scratches: number; repeat: [number, number]; }' is not assignable to type 'IntrinsicAttributes & { p: Vec3; s: Vec3; color?: string | undefined; kind?: "brick" | "wood" | "marble" | "snow" | "fabric" | "metal" | "glass" | ... 5 more ... | undefined; wetness?: number | undefined; weathering?: number | undefined; repeat?: [...] | undefined; rotation?: Vec3 | undefined; }'.
+  Property 'scratches' does not exist on type 'IntrinsicAttributes & { p: Vec3; s: Vec3; color?: string | undefined; kind?: "brick" | "wood" | "marble" | "snow" | "fabric" | "metal" | "glass" | ... 5 more ... | undefined; wetness?: number | undefined; weathering?: number | undefined; repeat?: [...] | undefined; rotation?: Vec3 | undefined; }'.

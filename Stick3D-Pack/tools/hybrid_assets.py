@@ -15,11 +15,13 @@ import re
 import struct
 import sys
 import tempfile
-from urllib.parse import urlparse
+import zipfile
+from urllib.parse import quote_plus, urlparse
 from urllib.request import Request, urlopen
 
 USER_AGENT = 'Stick3D-HybridAssets/1.0 (local production asset cache)'
 API = 'https://api.polyhaven.com'
+AMBIENTCG_API = 'https://ambientcg.com/api/v2/full_json'
 MAX_BYTES = 128 * 1024 * 1024
 CHANNELS = {'texture': {'color', 'normal', 'roughness', 'metalness', 'ao', 'displacement', 'emissive', 'alpha'}, 'model': {'model'}, 'hdri': {'hdri'}}
 EXTENSIONS = {'texture': {'.png', '.jpg', '.jpeg'}, 'model': {'.glb'}, 'hdri': {'.hdr'}}
@@ -257,12 +259,15 @@ def register(public, spec, base=None):
     return record
 
 
+ALLOWED_HOSTS = {'api.polyhaven.com', 'dl.polyhaven.org', 'ambientcg.com', 'cdn3.ambientcg.com', 'cdn2.ambientcg.com'}
+
+
 def request_bytes(url, limit=MAX_BYTES):
     parsed = urlparse(url)
-    require(parsed.scheme == 'https' and parsed.hostname in {'api.polyhaven.com', 'dl.polyhaven.org'}, 'only documented Poly Haven HTTPS hosts accepted')
+    require(parsed.scheme == 'https' and parsed.hostname in ALLOWED_HOSTS, 'only documented Poly Haven / ambientCG HTTPS hosts accepted')
     with urlopen(Request(url, headers={'User-Agent': USER_AGENT}), timeout=60) as response:
         final = urlparse(response.geturl())
-        require(final.scheme == 'https' and final.hostname in {'api.polyhaven.com', 'dl.polyhaven.org'}, 'unexpected download redirect')
+        require(final.scheme == 'https' and final.hostname in ALLOWED_HOSTS, 'unexpected download redirect')
         data = response.read(limit + 1)
     require(len(data) <= limit, 'response exceeds size limit')
     return data
@@ -270,6 +275,119 @@ def request_bytes(url, limit=MAX_BYTES):
 
 def api_json(path):
     return json.loads(request_bytes(API + path, 20 * 1024 * 1024))
+
+
+SEMANTIC_SYNONYMS = {
+    'road': ['asphalt', 'paving', 'cobblestone', 'street', 'tarmac', 'concrete'],
+    'street': ['asphalt', 'paving', 'cobblestone', 'sidewalk', 'road'],
+    'forest': ['mud', 'leaves', 'soil', 'moss', 'bark', 'wood', 'rock'],
+    'wood': ['walnut', 'oak', 'plank', 'timber', 'veneer', 'bark'],
+    'stone': ['rock', 'cliff', 'cobblestone', 'marble', 'slate', 'granite'],
+    'interior': ['marble', 'wood', 'walnut', 'plaster', 'tile', 'fabric', 'carpet'],
+    'city': ['asphalt', 'concrete', 'brick', 'metal', 'glass', 'cobblestone'],
+    'ocean': ['water', 'sand', 'coral', 'wet'],
+    'industrial': ['metal', 'rust', 'steel', 'concrete', 'grate'],
+}
+
+
+def semantic_score(asset, query):
+    terms = [t for t in re.findall(r'[a-z0-9]+', query.casefold()) if len(t) > 1]
+    if not terms:
+        return 1
+    expanded = set(terms)
+    for t in terms:
+        expanded.update(SEMANTIC_SYNONYMS.get(t, []))
+    haystack = json.dumps([asset.get('id'), asset.get('name'), asset.get('description'), asset.get('tags', []), asset.get('category', '')], ensure_ascii=False).casefold()
+    score = 0
+    for term in terms:
+        if term in haystack:
+            score += 3
+    for syn in expanded - set(terms):
+        if syn in haystack:
+            score += 1
+    return score
+
+
+def ambientcg_search(query, limit=20):
+    print('ambientCG CC0 API - https://ambientcg.com', file=sys.stderr)
+    url = f'{AMBIENTCG_API}?q={quote_plus(query)}&type=Material&limit={max(1, min(limit, 50))}&include=downloadData'
+    data = json.loads(request_bytes(url, 20 * 1024 * 1024))
+    results = []
+    for item in data.get('foundAssets', []):
+        aid = item.get('assetId')
+        if not aid:
+            continue
+        zips = item.get('downloadFolders', {}).get('default', {}).get('downloadFiletypeCategories', {}).get('zip', {}).get('downloads', [])
+        resolutions = [d.get('attribute') for d in zips if d.get('attribute')]
+        results.append({'id': aid, 'tags': item.get('tags', []), 'resolutions': resolutions, 'url': f'https://ambientcg.com/a/{aid}'})
+    return results[:limit]
+
+
+def acquire_ambientcg(public, asset_slug, resolution='1K', asset_id=None):
+    require(re.fullmatch(r'[A-Za-z0-9_-]+', asset_slug), 'invalid ambientCG assetId')
+    res_norm = resolution.upper()
+    require(res_norm in {'1K', '2K', '4K'}, 'resolution must be 1K, 2K, or 4K')
+    print('ambientCG CC0 API - https://ambientcg.com', file=sys.stderr)
+    aid = ('acg_' + re.sub(r'[^a-z0-9]+', '_', asset_slug.lower()).strip('_')) if asset_id is None else asset_id
+    require(isinstance(aid, str) and re.fullmatch(r'[a-z0-9][a-z0-9_-]{0,95}', aid), 'invalid asset id')
+    existing = load_registry(public)
+    for asset in existing['assets']:
+        if asset['id'] == aid:
+            validate_registry(public, existing)
+            require(asset['source']['url'] == f'https://ambientcg.com/a/{asset_slug}' and asset['source']['provider'] == 'ambientCG', 'cached id belongs to a different source; choose a distinct --id')
+            return {'cached': True, 'asset': asset}
+    meta = json.loads(request_bytes(f'{AMBIENTCG_API}?id={quote_plus(asset_slug)}&include=downloadData,tagData', 20 * 1024 * 1024))
+    found = meta.get('foundAssets') or []
+    require(bool(found), 'ambientCG asset not found: ' + asset_slug)
+    item = found[0]
+    downloads = item.get('downloadFolders', {}).get('default', {}).get('downloadFiletypeCategories', {}).get('zip', {}).get('downloads', [])
+    match = next((d for d in downloads if str(d.get('attribute', '')).upper() == f'{res_norm}-JPG'), None)
+    if match is None:
+        match = next((d for d in downloads if str(d.get('attribute', '')).upper() == f'{res_norm}-PNG'), None)
+    require(match is not None and match.get('fullDownloadPath'), f'ambientCG {res_norm} JPG/PNG archive missing for {asset_slug}')
+    zip_bytes = request_bytes(match['fullDownloadPath'])
+    channel_suffixes = [
+        ('color', ('_Color.',)),
+        ('normal', ('_NormalGL.',)),
+        ('roughness', ('_Roughness.',)),
+        ('ao', ('_AmbientOcclusion.',)),
+        ('displacement', ('_Displacement.',)),
+        ('metalness', ('_Metalness.',)),
+    ]
+    with tempfile.TemporaryDirectory(prefix='stick3d-acg-') as folder:
+        zpath = Path(folder) / 'pack.zip'
+        zpath.write_bytes(zip_bytes)
+        files = {}
+        with zipfile.ZipFile(zpath) as zf:
+            for member in zf.infolist():
+                if member.is_dir():
+                    continue
+                name = PurePosixPath(member.filename).name
+                ext = Path(name).suffix.lower()
+                if ext not in {'.jpg', '.jpeg', '.png'}:
+                    continue
+                for channel, suffixes in channel_suffixes:
+                    if channel not in files and any(sfx in name for sfx in suffixes):
+                        out = Path(folder) / (channel + ext)
+                        out.write_bytes(zf.read(member.filename))
+                        info = {'path': str(out), 'sourceUrl': match['fullDownloadPath'], 'resolution': res_norm.lower()}
+                        if channel == 'normal':
+                            info['normalConvention'] = 'OpenGL +Y'
+                        files[channel] = info
+        require('color' in files, 'ambientCG archive missing Color map')
+        spec = {
+            'id': aid, 'type': 'texture', 'name': asset_slug,
+            'description': f'CC0 PBR material {asset_slug} ({res_norm}) from ambientCG',
+            'author': 'ambientCG (Lennart Demes)', 'tags': item.get('tags', []), 'category': item.get('dataType', 'Material'),
+            'source': {'provider': 'ambientCG', 'url': f'https://ambientcg.com/a/{asset_slug}', 'apiUrl': f'{AMBIENTCG_API}?id={asset_slug}', 'licenseUrl': 'https://docs.ambientcg.com/license/'},
+            'license': 'CC0-1.0', 'permission': 'ambientCG releases all materials under Creative Commons CC0 1.0 Universal.',
+            'commercialUse': True, 'modificationAllowed': True, 'attribution': 'ambientCG CC0 material; attribution optional.',
+            'dimensionsMeters': [2.0, 0, 2.0],
+            'normalization': {'metersPerUnit': 1, 'upAxis': 'Y', 'note': 'Standard 2m x 2m PBR material footprint on XZ.'},
+            'files': files,
+        }
+        record = register(public, spec)
+    return {'cached': False, 'asset': record}
 
 
 def polyhaven_selection(kind, files, resolution):
@@ -347,6 +465,18 @@ def main(argv=None):
     get.add_argument('--type', choices=['texture', 'hdri'], required=True)
     get.add_argument('--resolution', choices=['1k', '2k', '4k'], default='1k')
     get.add_argument('--id', dest='asset_id', help='distinct registry id for a resolution variant; default ph_<slug>')
+    acg_s = commands.add_parser('ambientcg-search', help='search CC0 materials on ambientCG documented API')
+    acg_s.add_argument('query')
+    acg_s.add_argument('--limit', type=int, default=20)
+    acg_get = commands.add_parser('acquire-ambientcg', help='download and register CC0 PBR material from ambientCG')
+    acg_get.add_argument('slug')
+    acg_get.add_argument('--resolution', choices=['1K', '2K', '4K', '1k', '2k', '4k'], default='1K')
+    acg_get.add_argument('--id', dest='asset_id')
+    sem = commands.add_parser('semantic-search', help='semantic ranked search across local cache and optional online CC0 providers')
+    sem.add_argument('query')
+    sem.add_argument('--type', choices=['texture', 'hdri', 'model'])
+    sem.add_argument('--include-remote', action='store_true')
+    sem.add_argument('--limit', type=int, default=15)
     args = parser.parse_args(argv)
     try:
         public = args.public_root.resolve()
@@ -361,6 +491,23 @@ def main(argv=None):
             print('Powered by Poly Haven - https://polyhaven.com', file=sys.stderr)
             data = api_json('/assets?t=' + {'texture': 'textures', 'hdri': 'hdris', 'model': 'models'}[args.type])
             result = [{'id': slug, 'name': item.get('name'), 'description': item.get('description'), 'url': 'https://polyhaven.com/a/' + slug} for slug, item in sorted(data.items()) if args.query.casefold() in json.dumps([slug, item]).casefold()][:max(1, min(args.limit, 100))]
+        elif args.command == 'ambientcg-search':
+            result = ambientcg_search(args.query, args.limit)
+        elif args.command == 'acquire-ambientcg':
+            result = acquire_ambientcg(public, args.slug, args.resolution, args.asset_id)
+        elif args.command == 'semantic-search':
+            obj = load_registry(public)
+            local = []
+            for a in obj['assets']:
+                if args.type and a['type'] != args.type:
+                    continue
+                s = semantic_score(a, args.query)
+                if s > 0:
+                    local.append({'score': s, 'cached': True, 'id': a['id'], 'type': a['type'], 'name': a['name'], 'license': a['license'], 'provider': a['source']['provider']})
+            local.sort(key=lambda x: (-x['score'], x['id']))
+            result = {'local': local[:args.limit]}
+            if args.include_remote and (args.type in (None, 'texture')):
+                result['ambientcg'] = ambientcg_search(args.query, min(args.limit, 10))
         else:
             result = acquire(public, args.slug, args.type, args.resolution, args.asset_id)
         print(json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False))

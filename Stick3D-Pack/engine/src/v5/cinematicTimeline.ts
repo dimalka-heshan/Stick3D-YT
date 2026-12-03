@@ -23,11 +23,22 @@ export function transitionAt(spec:TransitionSpec,frame:number,fps:number) {
   }
 }
 
-export type Quality='preview'|'standard'|'cinematic'|'ultra'|'cinema'|'hero';
+export type Quality='preview'|'low'|'medium'|'standard'|'cinema'|'high'|'cinematic'|'hero'|'ultra';
+export type QualityBudget = {
+  postScale:number; samples:number; shadowSize:number; particles:number;
+  depth:boolean; bloom:boolean; motion:boolean; ssao?:number; fxaa?:boolean; godRays?:boolean; maxTextureRes?:1024|2048|4096;
+};
 const legacyQuality = {
   preview:{postScale:0,samples:0,shadowSize:0,particles:.45,depth:false,bloom:false,motion:false},
   cinema:{postScale:1,samples:2,shadowSize:1024,particles:.75,depth:false,bloom:true,motion:false},
   hero:{postScale:1,samples:4,shadowSize:1536,particles:1,depth:true,bloom:true,motion:true},
 } as const;
-export const CINEMA_QUALITY = {...legacyQuality,standard:legacyQuality.cinema,cinematic:legacyQuality.hero,
- ultra:{postScale:1,samples:8,shadowSize:2048,particles:1,depth:true,bloom:true,motion:true}} as const;
+export const CINEMA_QUALITY: Record<Quality, QualityBudget> = {
+  ...legacyQuality,
+  low:{postScale:1,samples:0,shadowSize:512,particles:.5,depth:false,bloom:false,motion:false,ssao:0,fxaa:true,godRays:false,maxTextureRes:1024},
+  medium:{postScale:1,samples:2,shadowSize:1024,particles:.8,depth:true,bloom:true,motion:false,ssao:.22,fxaa:true,godRays:false,maxTextureRes:1024},
+  standard:legacyQuality.cinema,
+  high:{postScale:1,samples:4,shadowSize:1536,particles:1,depth:true,bloom:true,motion:true,ssao:.34,fxaa:true,godRays:true,maxTextureRes:2048},
+  cinematic:legacyQuality.hero,
+  ultra:{postScale:1,samples:8,shadowSize:2048,particles:1,depth:true,bloom:true,motion:true,ssao:.42,fxaa:true,godRays:true,maxTextureRes:4096},
+};
